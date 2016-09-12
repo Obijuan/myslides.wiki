@@ -4,5 +4,6 @@
 
 | Fecha | Título | Evento
 |-------|--------|--------
-|xxx    | [FPGAs libres]() | [Madrid Makerfaire](http://madridmakerfaire.com/). MediaLab Prado
+|xxx    | [FPGAs libres]() | [Madrid Makerfaire](http://madridmakerfaire.com/). MediaLab Prado 
+|
 
