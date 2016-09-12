@@ -2,8 +2,8 @@
 
 [Enlace a la página de las presentaciones dadas hasta el 2013](http://www.iearobotics.com/wiki/index.php?title=Conferencias_y_charlas)
 
-| Fecha | Título | Evento
-|-------|--------|--------
+| Fecha | Título | Evento |
+|-------|--------|--------|
 |xxx    | [FPGAs libres]() | [Madrid Makerfaire](http://madridmakerfaire.com/). MediaLab Prado 
 |
 
