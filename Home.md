@@ -2,7 +2,7 @@
 
 * **2016/Sep/xx**: "FPGAwars: Explorando el lado libre de las FPGAs".  [Madrid Makerfaire](http://madridmakerfaire.com/). MediaLab Prado  
 
-* **2016/Sep/23**: "FPGAs Libres". [Granada geek](http://www.meetup.com/es-ES/Granada-Geek/events/234235812/?eventId=234235812). ETSIIT de la Universidad de Granada
+* **2016/Sep/23**: "FPGAs Libres". [Granada geek](http://www.meetup.com/es-ES/Granada-Geek/events/234235812/?eventId=234235812). ETSIIT de la Universidad de Granada ([Más información](https://github.com/Obijuan/myslides/wiki/2016_09_23-Granada-Geek-FPGAs-Libres))
 
 # Presentaciones anteriores
 
