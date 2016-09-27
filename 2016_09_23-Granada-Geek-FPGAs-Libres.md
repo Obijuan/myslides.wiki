@@ -3,6 +3,7 @@
 ## Ficha
 * **Título**: FPGAs libres
 * **Repositorio**: [2016-09-23-Granada-geek](https://github.com/Obijuan/myslides/tree/master/2016-09-23-Granada-geek)
++ [Transparencias en Slideshare](http://es.slideshare.net/obijuan_cube/fpgas-libres)
 * **Evento**: [Granada geek](http://www.meetup.com/es-ES/Granada-Geek/events/234235812/?eventId=234235812). Oficina de Software Libre de la Universidad de Granada
 * **Lugar**: Sala de juntas. ETSIIT de la Universidad de Granada
 * **Ponente**: [Juan González Gómez](https://github.com/Obijuan)
