@@ -5,7 +5,7 @@
 * **Evento**: [Granada geek](http://www.meetup.com/es-ES/Granada-Geek/events/234235812/?eventId=234235812). Oficina de Software Libre de la Universidad de Granada
 * **Lugar**: Sala de juntas. ETSIIT de la Universidad de Granada
 * **Ponente**: [Juan González Gómez](https://github.com/Obijuan)
-* **Duración**: 40 mimnutos + preguntas
+* **Duración**: 40 minutos + preguntas
 * **Fecha**: 23 de Septiembre de 2016
 
 ## Resumen
