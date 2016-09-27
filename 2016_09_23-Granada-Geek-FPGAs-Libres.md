@@ -18,7 +18,8 @@
 
 | Fichero          |   Descripción  
 |------------------|----------------  
-| hola             |  Adiós         
+| [2016-09-23-Granada-Geek-fpgas-libres.odp](https://github.com/Obijuan/myslides/raw/master/2016-09-23-Granada-geek/2016-09-23-Granada-Geek-fpgas-libres.odp)             |  Presentación. Formato LibreOffice
+| [2016-09-23-Granada-Geek-fpgas-libres.pdf](https://github.com/Obijuan/myslides/raw/master/2016-09-23-Granada-geek/2016-09-23-Granada-Geek-fpgas-libres.pdf) | Presentación. Formato PDF       
 
 ## Fotos
 
