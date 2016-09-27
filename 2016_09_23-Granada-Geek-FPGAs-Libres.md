@@ -25,6 +25,8 @@
 
 ## Fotos
 
+* [Album de fotos de JJmerelo](https://www.flickr.com/photos/atalaya/sets/72157674184002976)
+
 ## Más información
 
 ## Créditos
