@@ -14,6 +14,11 @@
 
  _Por primera vez en 30 años, se dispone de **herramientas libres** para cerrar el ciclo completo de diseño con **FPGAs**, desde el **verilog** hasta la **generación del bitstream**. Es el **proyecto icestorm**. En esta charla/demo se muestran las herramientas **icetools**, **apio**, **apio-ide** y **icestudio** que permiten trabajar con las **FPGAs libres** de **Lattice**, de la familia **ICE40**. Se muestran las alternativas que hay de tarjetas entrenadoras con FPGAs libres y se hace hincapié en la **Icezum Alhambra**: una tarjeta con FPGA compatible con Arduino diseñada en Pinos del Valle, Granada._
 
+## Descargas
+
+| Fichero          |   Descripción  
+|------------------|----------------  
+| hola             |  Adiós         
 
 ## Fotos
 
