@@ -60,7 +60,7 @@
 * Proyecto Icestorm, por [Clifford Wolf](https://github.com/cliffordwolf)
 * Apio, por [Jesús Arroyo](https://github.com/Jesus89)
 * Icestudio, por [Jesús Arroyo](https://github.com/Jesus89)
-* Tarjeta Icezum Alhambra, por Eladio Delgado
+* Tarjeta Icezum Alhambra, por [Eladio Delgado](https://twitter.com/EladioDM)
 * Logo de FPGAwars, por Juanillo Pino
 
 ## Agradecimientos
