@@ -27,7 +27,7 @@
 * [Album de fotos en G+](https://photos.google.com/share/AF1QipMJdrnTo-E4ZGeWtOLOh5iHVU2x3YRnRJrPTOuaciR9q_wo0AMEPKNSsiawmkOEvg?key=Q1VkYmw1VXhmTnl4b2h4ckpfeDd4VDFjVFpzYUF3)
 * [Album de fotos de JJmerelo](https://www.flickr.com/photos/atalaya/sets/72157674184002976)
 
-| [[https://github.com/Obijuan/myslides/raw/master/2016-09-23-Granada-geek/wiki/granada-geek-01.png|width=300px]] | Hola |
+| [[https://github.com/Obijuan/myslides/raw/master/2016-09-23-Granada-geek/wiki/granada-geek-01.png|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2016-09-23-Granada-geek/wiki/granada-geek-02.jpg|width=400px]] |
 |--------|--------|
 |Probando | Probando|
 
