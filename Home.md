@@ -6,5 +6,5 @@
 
 # Presentaciones anteriores
 
-[Presentaciones dadas hasta el 2013](http://www.iearobotics.com/wiki/index.php?title=Conferencias_y_charlas)
+[Presentaciones dadas desde 1995 hasta el 2013](http://www.iearobotics.com/wiki/index.php?title=Conferencias_y_charlas)
 
