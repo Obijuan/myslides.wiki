@@ -57,7 +57,14 @@
 * [Procesador educativo: Simplez-F](https://github.com/Obijuan/simplez-fpga/wiki/Procesador-SIMPLEZ-F)
 
 ## Créditos
+* Proyecto Icestorm, por Clifford Wolf
+* Apio, por Jesús Arroyo
+* Icestudio, por Jesús Arroyo
+* Tarjeta Icezum Alhambra, por Eladio Delgado
+* Logo de FPGAwars, por Juanillo Pino
 
 ## Agradecimientos
+* A la [Oficina de Software Libre de la Universidad de Granada](http://osl.ugr.es/), por la organización de la charla ¡Gracias!
+* A [JJ merelo](https://github.com/JJ), por toda su ayuda y entusiasmo en la difusión de las tecnologías libres ¡Gracias!
 
 
