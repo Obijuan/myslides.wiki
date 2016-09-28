@@ -50,6 +50,11 @@
 * [Tarjeta Entrenadora Icoboard](http://icoboard.org/icoboard-1-0.html)
 * [Tarjeta Entrenadora Mystorm](https://folknologylabs.wordpress.com/2016/08/17/the-lull-before-the-storm/)
 * [Tarjeta entrenadora iCE40HX1K-EVB (Olimex)](http://iCE40HX1K-EVB/)
+* [Kicad: Herramienta libre de diseño de PCBs](http://kicad-pcb.org/)
+* [FPGAwars](http://fpgawars.github.io/)
+* [Tutorial: Diseño digital para FPGAs, con herramientas libres](https://github.com/Obijuan/open-fpga-verilog-tutorial/wiki)
+* [ACC: Apollo CPU Core](https://github.com/Obijuan/ACC/wiki)
+* [Procesador educativo: Simplez-F](https://github.com/Obijuan/simplez-fpga/wiki/Procesador-SIMPLEZ-F)
 
 ## Créditos
 
