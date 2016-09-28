@@ -35,8 +35,21 @@
 | [[https://github.com/Obijuan/myslides/raw/master/2016-09-23-Granada-geek/wiki/granada-geek-05.png|width=400px]] | 
 | [granada-geek-05.png](https://github.com/Obijuan/myslides/raw/master/2016-09-23-Granada-geek/wiki/granada-geek-05.png) | 
 
-
 ## Más información
+
+* [FPGAs ICE40 de Lattice](http://www.latticesemi.com/Products/FPGAandCPLD/iCE40.aspx)
+* [Proyecto Icestorm](http://www.clifford.at/icestorm/)
+* [Repo github del icestorm](https://github.com/cliffordwolf/icestorm)
+* [APIO](https://github.com/FPGAwars/apio)
+* [APIO-ide](https://github.com/FPGAwars/apio-ide)
+* [Icestudio](https://github.com/FPGAwars/icestudio)
+* [Tarjeta entrenadora Icestick](http://www.latticesemi.com/icestick)
+* [Tarjeta entrenadora Go-board](https://www.nandland.com/blog/go-board-introduction.html)
+* [Tarjeta Entrenadora iCE40-HX8K Beakout Board](http://www.latticesemi.com/en/Products/DevelopmentBoardsAndKits/iCE40HX8KBreakoutBoard.aspx)
+* [Tarjeta Entrenadora Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki)
+* [Tarjeta Entrenadora Icoboard](http://icoboard.org/icoboard-1-0.html)
+* [Tarjeta Entrenadora Mystorm](https://folknologylabs.wordpress.com/2016/08/17/the-lull-before-the-storm/)
+* [Tarjeta entrenadora iCE40HX1K-EVB (Olimex)](http://iCE40HX1K-EVB/)
 
 ## Créditos
 
