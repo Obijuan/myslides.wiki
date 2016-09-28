@@ -29,8 +29,8 @@
 
 | [[https://github.com/Obijuan/myslides/raw/master/2016-09-23-Granada-geek/wiki/granada-geek-01.png|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2016-09-23-Granada-geek/wiki/granada-geek-02.jpg|width=400px]] |
 |--------|--------|
-| [[https://github.com/Obijuan/myslides/raw/master/2016-09-23-Granada-geek/wiki/granada-geek-03.png|width=200px]] | [[https://github.com/Obijuan/myslides/raw/master/2016-09-23-Granada-geek/wiki/granada-geek-04.jpg|width=200px]]|
-
+| [[https://github.com/Obijuan/myslides/raw/master/2016-09-23-Granada-geek/wiki/granada-geek-03.png|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2016-09-23-Granada-geek/wiki/granada-geek-04.jpg|width=400px]]|
+| [[https://github.com/Obijuan/myslides/raw/master/2016-09-23-Granada-geek/wiki/granada-geek-05.png|width=400px]]
 
 
 ## Más información
