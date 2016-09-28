@@ -57,9 +57,9 @@
 * [Procesador educativo: Simplez-F](https://github.com/Obijuan/simplez-fpga/wiki/Procesador-SIMPLEZ-F)
 
 ## Créditos
-* Proyecto Icestorm, por Clifford Wolf
-* Apio, por Jesús Arroyo
-* Icestudio, por Jesús Arroyo
+* Proyecto Icestorm, por [Clifford Wolf](https://github.com/cliffordwolf)
+* Apio, por [Jesús Arroyo](https://github.com/Jesus89)
+* Icestudio, por [Jesús Arroyo](https://github.com/Jesus89)
 * Tarjeta Icezum Alhambra, por Eladio Delgado
 * Logo de FPGAwars, por Juanillo Pino
 
