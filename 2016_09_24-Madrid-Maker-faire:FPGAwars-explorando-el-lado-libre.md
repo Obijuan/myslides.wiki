@@ -33,6 +33,7 @@
 
 ## Fotos
 * [Album de fotos en G+]()
+* [Vídeo con las fotos de la Madrid maker faire](https://www.youtube.com/watch?v=sP3Yiv7RLb8), por **Jose Luis V**. ¡Muchas gracias!
 
 | [[https://github.com/Obijuan/myslides/raw/master/2016-09-23-Granada-geek/wiki/granada-geek-01.png|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2016-09-23-Granada-geek/wiki/granada-geek-02.jpg|width=400px]] |
 |--------|--------|
