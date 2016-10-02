@@ -16,7 +16,7 @@
 
 ## Vídeo y Audio
 
-* Vídeo en youtube. Grabado por Julián Carlo Linares. ¡Muchas gracias!. Pinchar en la imagen para ver
+* Vídeo en youtube. Grabado por **Julián Caro Linares**. ¡Muchas gracias!. Pinchar en la imagen para ver
 
 [![Click to see the youtube video](http://img.youtube.com/vi/rdlEpW_Ce5g/0.jpg)](https://www.youtube.com/watch?v=rdlEpW_Ce5g)
 
