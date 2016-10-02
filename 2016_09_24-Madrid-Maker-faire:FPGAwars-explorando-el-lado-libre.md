@@ -35,7 +35,7 @@
 * [Album de fotos en G+](https://goo.gl/photos/6FATTo7BATbypyBV9)
 * [Vídeo con las fotos de la Madrid maker faire](https://www.youtube.com/watch?v=sP3Yiv7RLb8), por **Jose Luis V**. ¡Muchas gracias!
 
-| [[https://github.com/Obijuan/myslides/raw/master/2016-09-23-Granada-geek/wiki/granada-geek-01.png|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2016-09-23-Granada-geek/wiki/granada-geek-02.jpg|width=400px]] |
+| [[https://github.com/Obijuan/myslides/raw/master/2016-09-24-Mini-maker-faire-madrid/wiki/madrid-makerfaire16-01.jpg|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2016-09-23-Granada-geek/wiki/granada-geek-02.jpg|width=400px]] |
 |--------|--------|
 | [(Granada-geek-01.jpg)](https://github.com/Obijuan/myslides/raw/master/2016-09-23-Granada-geek/wiki/granada-geek-01.png) | [(Granada-geek-02.png)](https://github.com/Obijuan/myslides/raw/master/2016-09-23-Granada-geek/wiki/granada-geek-02.jpg)
 | [[https://github.com/Obijuan/myslides/raw/master/2016-09-23-Granada-geek/wiki/granada-geek-03.png|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2016-09-23-Granada-geek/wiki/granada-geek-04.jpg|width=400px]]|
