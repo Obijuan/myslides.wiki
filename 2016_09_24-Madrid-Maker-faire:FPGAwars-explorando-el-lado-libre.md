@@ -2,7 +2,7 @@
 
 ## Ficha
 * **Título**: FPGAwars: Explorando el lado libre de las FPGAs
-* **Repositorio**: [2016-09-24-](https://github.com/Obijuan/myslides/tree/master/2016-09-24-Mini-maker-faire-madrid)
+* **Repositorio**: [2016-09-24-Mini-maker-faire-madrid](https://github.com/Obijuan/myslides/tree/master/2016-09-24-Mini-maker-faire-madrid)
 
 
 * [Transparencias en Slideshare](http://es.slideshare.net/obijuan_cube/fpgas-libres)
