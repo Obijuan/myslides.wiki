@@ -3,10 +3,8 @@
 ## Ficha
 * **Título**: FPGAwars: Explorando el lado libre de las FPGAs
 * **Repositorio**: [2016-09-24-Mini-maker-faire-madrid](https://github.com/Obijuan/myslides/tree/master/2016-09-24-Mini-maker-faire-madrid)
+* [Transparencias en Slideshare](http://es.slideshare.net/obijuan_cube/2016-0924minimakerfairemadrid)
 
-
-* [Transparencias en Slideshare](http://es.slideshare.net/obijuan_cube/fpgas-libres)
-* [Resumen de la charla en tuits](https://storify.com/germaaan/fpga)
 * **Evento**: [Granada geek](http://www.meetup.com/es-ES/Granada-Geek/events/234235812/?eventId=234235812). Oficina de Software Libre de la Universidad de Granada
 * **Lugar**: Sala de juntas. ETSIIT de la Universidad de Granada
 * **Ponente**: [Juan González Gómez](https://github.com/Obijuan)
