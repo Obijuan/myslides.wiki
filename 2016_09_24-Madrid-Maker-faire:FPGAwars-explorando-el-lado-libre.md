@@ -1,9 +1,11 @@
 ![](https://github.com/Obijuan/myslides/raw/master/wiki/2016-09-24-Madrid-maker-faire-fpgawars/2016-09-24-Mini-maker-faire-madrid.png)
 
 ## Ficha
-* **Título**: FPGAs libres
-* **Repositorio**: [2016-09-23-Granada-geek](https://github.com/Obijuan/myslides/tree/master/2016-09-23-Granada-geek)
-+ [Transparencias en Slideshare](http://es.slideshare.net/obijuan_cube/fpgas-libres)
+* **Título**: FPGAwars: Explorando el lado libre de las FPGAs
+* **Repositorio**: [2016-09-24-](https://github.com/Obijuan/myslides/tree/master/2016-09-24-Mini-maker-faire-madrid)
+
+
+* [Transparencias en Slideshare](http://es.slideshare.net/obijuan_cube/fpgas-libres)
 * [Resumen de la charla en tuits](https://storify.com/germaaan/fpga)
 * **Evento**: [Granada geek](http://www.meetup.com/es-ES/Granada-Geek/events/234235812/?eventId=234235812). Oficina de Software Libre de la Universidad de Granada
 * **Lugar**: Sala de juntas. ETSIIT de la Universidad de Granada
