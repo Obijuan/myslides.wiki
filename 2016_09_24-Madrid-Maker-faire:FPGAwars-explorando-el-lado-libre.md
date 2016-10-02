@@ -68,10 +68,15 @@
 * Icestudio, por [Jesús Arroyo](https://github.com/Jesus89)
 * Tarjeta Icezum Alhambra v1.1, por [Eladio Delgado](https://twitter.com/EladioDM)
 * Logo de FPGAwars, por Juanillo Pino
+* Grabación de la charla, por **Julian Caro Linares**
+* Grabación del audio: **Joseba**
+* Composición de la foto madrid-makerfaire16-01.jpg, por [bricogeek](http://blog.bricogeek.com/). La usaron en [este post](http://blog.bricogeek.com/noticias/electronica/fpgawars-explorando-el-lado-libre-de-las-fpgas-por-juan-gonzalez-obijuan/).
 
 ## Agradecimientos
-* A la [Oficina de Software Libre de la Universidad de Granada](http://osl.ugr.es/), por la organización de la charla ¡Gracias!
-* A [JJ merelo](https://github.com/JJ), por toda su ayuda y entusiasmo en la difusión de las tecnologías libres ¡Gracias!
+* A toda la organización de la **Maker Faire Madrid,** por haberme seleccionado para participar ¡Muchas gracias!
+* Al **Medialab Prado**, por la organización y celebración del evento. ¡Es un sitio mítico! ¡Gracias!
+* A **Julian Caro Linares** por toda su ayuda durante la charla. ¡Gracias!
+
 
 
 
