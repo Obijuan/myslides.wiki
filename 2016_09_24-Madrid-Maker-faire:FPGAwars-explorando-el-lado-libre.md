@@ -16,7 +16,13 @@
 
 ## Vídeo y Audio
 
+* Vídeo en youtube. Grabado por Julián Carlo Linares. ¡Muchas gracias!. Pinchar en la imagen para ver
+
+[![Click to see the youtube video](http://img.youtube.com/vi/rdlEpW_Ce5g/0.jpg)](https://www.youtube.com/watch?v=rdlEpW_Ce5g)
+
 * [Audio de la charla](https://cloud.open365.io/sync/d/dcf112e241/files/?p=/20160924.1230.mmf_mad_FPGAwars_el_lado_libre_de_las_fgpa_Obijuan.mp3). Grabado por Joseba. ¡Muchas gracias!
+
+
 
 ## Descargas
 
