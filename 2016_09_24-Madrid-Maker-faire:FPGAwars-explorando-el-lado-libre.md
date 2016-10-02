@@ -4,13 +4,11 @@
 * **Título**: FPGAwars: Explorando el lado libre de las FPGAs
 * **Repositorio**: [2016-09-24-Mini-maker-faire-madrid](https://github.com/Obijuan/myslides/tree/master/2016-09-24-Mini-maker-faire-madrid)
 * [Transparencias en Slideshare](http://es.slideshare.net/obijuan_cube/2016-0924minimakerfairemadrid)
-
-* **Evento**: [Granada geek](http://www.meetup.com/es-ES/Granada-Geek/events/234235812/?eventId=234235812). Oficina de Software Libre de la Universidad de Granada
-* **Lugar**: Sala de juntas. ETSIIT de la Universidad de Granada
+* **Evento**: [Madrid Makerfaire](http://madridmakerfaire.com/)
+* **Lugar**: [MediaLab-Prado](http://medialab-prado.es/). Madrid
 * **Ponente**: [Juan González Gómez](https://github.com/Obijuan)
-* **Duración**: 40 minutos + preguntas
-* **Fecha**: 23 de Septiembre de 2016
-* **Destacado**: Esta ha sido la **primera charla sobre FPGAs libres de España**. El honor ha recaído en **Granada,** provincia donde se ha diseñado la tarjeta [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki)
+* **Duración**: 25 minutos + preguntas
+* **Fecha**: 24 de Septiembre de 2016
 
 ## Resumen
 
@@ -70,8 +68,4 @@
 
 
 
-
-
-
-[Madrid Makerfaire](http://madridmakerfaire.com/)
 
