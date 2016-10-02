@@ -32,7 +32,7 @@
 | [2016-09-24-Mini-maker-faire-madrid.pdf](https://github.com/Obijuan/myslides/raw/master/2016-09-24-Mini-maker-faire-madrid/2016-09-24-Mini-maker-faire-madrid.pdf) | Presentación. Formato PDF       
 
 ## Fotos
-* [Album de fotos en G+]()
+* [Album de fotos en G+](https://goo.gl/photos/6FATTo7BATbypyBV9)
 * [Vídeo con las fotos de la Madrid maker faire](https://www.youtube.com/watch?v=sP3Yiv7RLb8), por **Jose Luis V**. ¡Muchas gracias!
 
 | [[https://github.com/Obijuan/myslides/raw/master/2016-09-23-Granada-geek/wiki/granada-geek-01.png|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2016-09-23-Granada-geek/wiki/granada-geek-02.jpg|width=400px]] |
