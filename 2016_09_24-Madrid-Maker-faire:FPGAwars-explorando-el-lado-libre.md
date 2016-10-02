@@ -9,6 +9,7 @@
 * **Ponente**: [Juan González Gómez](https://github.com/Obijuan)
 * **Duración**: 25 minutos + preguntas
 * **Fecha**: 24 de Septiembre de 2016
+* **Destacado**: Todas las fuentes de las figuras mostradas en la presentación [están disponibles en esta carpeta](https://github.com/Obijuan/myslides/tree/master/2016-09-24-Mini-maker-faire-madrid/images/src) (svg, freecad)
 
 ## Resumen
 
