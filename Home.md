@@ -1,3 +1,5 @@
+![](https://github.com/Obijuan/myslides/raw/master/wiki/Tedx-images-1.jpg)
+
 # Mis presentaciones
 
 * **2016/Sep/24**: "FPGAwars: Explorando el lado libre de las FPGAs".  Madrid Makerfaire. MediaLab Prado  ([Más información](https://github.com/Obijuan/myslides/wiki/2016_09_24-Madrid-Maker-faire:FPGAwars-explorando-el-lado-libre))
