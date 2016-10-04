@@ -12,7 +12,7 @@
 
 # Autor
 
-Juan González Gómez](https://github.com/Obijuan) (Obijuan)
+[Juan González Gómez](https://github.com/Obijuan) (Obijuan)
 
 ## Licencia
 
