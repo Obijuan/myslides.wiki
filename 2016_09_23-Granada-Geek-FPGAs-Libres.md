@@ -56,6 +56,10 @@
 * [ACC: Apollo CPU Core](https://github.com/Obijuan/ACC/wiki)
 * [Procesador educativo: Simplez-F](https://github.com/Obijuan/simplez-fpga/wiki/Procesador-SIMPLEZ-F)
 
+## Otros enlaces sobre la charla
+
+* [Nota de prensa emitida por la Secretaría general de la Universidad de Granada](http://secretariageneral.ugr.es/pages/tablon/*/noticias-canal-ugr/inventando-el-futuro-de-los-dispositivos-electronicos-desde-granada#.V_dnYbUvBhE)
+
 ## Créditos
 * Proyecto Icestorm, por [Clifford Wolf](https://github.com/cliffordwolf)
 * Apio, por [Jesús Arroyo](https://github.com/Jesus89)
