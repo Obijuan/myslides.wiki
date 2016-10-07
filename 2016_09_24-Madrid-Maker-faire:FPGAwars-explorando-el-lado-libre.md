@@ -63,6 +63,9 @@
 * [ACC: Apollo CPU Core](https://github.com/Obijuan/ACC/wiki)
 * [Procesador educativo: Simplez-F](https://github.com/Obijuan/simplez-fpga/wiki/Procesador-SIMPLEZ-F)
 
+## Otros enlaces sobre la charla
+* [TomatesAsesinos: “FPGAwars conferencia de Obijuan”](http://www.tomatesasesinos.com/2016/09/28/fpgawars-conferencia-de-obijuan/)
+
 ## Créditos
 * Proyecto Icestorm, por [Clifford Wolf](https://github.com/cliffordwolf)
 * Apio, por [Jesús Arroyo](https://github.com/Jesus89)
