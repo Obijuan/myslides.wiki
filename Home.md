@@ -2,6 +2,8 @@
 
 # Mis presentaciones
 
+* **2016/Nov/05**: "FPGAs Libres". OSHWDem 2016. Coruña ([Más información](https://github.com/Obijuan/myslides/wiki/2016_10_05:-OSHWdem-2016,-Coru%C3%B1a.-FPGAs-libres))
+
 * **2016/Oct/24**: "FPGAs Libres". EL EVENTO. Universidad Carlos III de Madrid ([Más información](https://github.com/Obijuan/myslides/wiki/2016_10_24:-El-Evento-2016,-UC3M.-FPGAs-libres))
 
 * **2016/Sep/24**: "FPGAwars: Explorando el lado libre de las FPGAs".  Madrid Makerfaire. MediaLab Prado  ([Más información](https://github.com/Obijuan/myslides/wiki/2016_09_24-Madrid-Maker-faire:FPGAwars-explorando-el-lado-libre))
