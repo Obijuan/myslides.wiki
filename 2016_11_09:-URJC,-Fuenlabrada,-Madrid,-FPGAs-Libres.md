@@ -28,9 +28,9 @@ _En esta charla primero se introducen las FPGAs y el proyecto Icestorm, y luego 
 
 ## Fotos
 
-| [[|width=400px]] | [[|width=400px]] |
+| [[https://github.com/Obijuan/myslides/raw/master/2016-11-09-URJC-fpgas-libres/wiki/URJC-foto-1.jpg|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2016-11-09-URJC-fpgas-libres/wiki/URJC-foto-2.jpg|width=400px]] |
 |--------|--------|
-| [[|width=400px]] | [[|width=400px]] |
+| [[https://github.com/Obijuan/myslides/raw/master/2016-11-09-URJC-fpgas-libres/wiki/URJC-foto-3.jpg|width=400px]] |  |
 
 ## Más información
 
