@@ -12,27 +12,16 @@
 * **Ponente**: [Juan González Gómez](https://github.com/Obijuan)
 * **Duración**: 1h + preguntas/demos
 * **Fecha**: 09 de Noviembre de 2016
-* **Destacado**: TODO: El enfoque de la charla se cambió ligeramente con respecto a las anteriores. Se hizo más hincapié en el objetivo: diseño digital de nuestros circuitos, para tenerlos libres. Las demos se centraron en las herramientas que están más alcance de la gente: Icestudio y Apio-ide
-
+* **Destacado**: Se enseñan todas las herramientas libres, empezando por el alto nivel (icestudio) y bajando hasta icestorm (top-down). Se da la noticia de que ya se tienen las primeras Alhambras v1.1 de producción. Se muestra [El vídeo del montaje automatizado](https://www.youtube.com/watch?v=iKmme5JoFnQ)
 
 ## Resumen
 _Por primera vez en 30 años, se dispone de herramientas libres para cerrar el ciclo completo de diseño con FPGAs, desde el verilog hasta la generación del bitstream. Esto nos aproxima a la idea de poder tener nuestros propios chips libres._
 
 _En esta charla primero se introducen las FPGAs y el proyecto Icestorm, y luego se muestran las herramientas apio, apio-ide y icestudio que permiten trabajar con las FPGAs libres de Lattice, de la familia ICE40. Se muestran las alternativas que hay de tarjetas entrenadoras con FPGAs libres y se hace hincapié en la Icezum Alhambra: una tarjeta con FPGA compatible con Arduino diseñada en Pinos del Valle, Granada_
 
-## Entrevista
-
-En la OSHWDem me hicieron esta entrevista, publicada en su web:
-
-[Entrevistas antiguos makers: Obijuan](https://oshwdem.org/2016/11/entrevistas-antiguos-makers-obijuan/)
-
-## Vídeo
-
-* Vídeo en youtube. Grabado por [BricoGeek](http://blog.bricogeek.com/). ¡Muchas gracias!. Pinchar en la imagen para ver
-
-[![Click to see the youtube video](http://img.youtube.com/vi/XWC1B7UKv98/0.jpg)](https://www.youtube.com/watch?v=XWC1B7UKv98)
-
 ## Descargas
+
+TODO
 
 | Fichero          |   Descripción  
 |------------------|----------------  
