@@ -6,7 +6,9 @@
 * **Demos**: [Todas las fuentes de las demos mostradas](https://github.com/Obijuan/myslides/tree/master/2016-11-09-URJC-fpgas-libres/demos), en el repo
 * [Transparencias en Slideshare](http://es.slideshare.net/obijuan_cube/2016-1109urjcfpgaslibres)
 * **Organización**: [Gorka Guardiola](https://lsub.org/who/paurea/) ([twitter](https://twitter.com/paurea))
-* **Lugar**: 
+* **Lugar**: [ETSIT](https://twitter.com/etsit_urjc): Escuela Técnica Superior de Ingenieros de Telecomunicación Universidad Rey Juan Carlos, campus de Fuenlabrada
+* **Incripción**: [Hoja incripción](https://docs.google.com/forms/d/1WZXqOBGV44HtTtVaYDtLYILm1ptUywUraXr4jhmUIpg/viewform?chromeless=1&edit_requested=true)
+* **Créditos**: Créditos de asignatura Reconocimiento Académico de Créditos para alumnos ETSIT: 0,1 ECTS
 * **Ponente**: [Juan González Gómez](https://github.com/Obijuan)
 * **Duración**: 1h + preguntas/demos
 * **Fecha**: 09 de Noviembre de 2016
