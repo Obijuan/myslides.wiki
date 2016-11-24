@@ -63,6 +63,9 @@ _En esta charla primero se introducen las FPGAs y el proyecto Icestorm, y luego 
 * Logo de FPGAwars, por Juanillo Pino
 
 ## Agradecimientos
+* A **Gorka Guardiola**, por haberme invitado a dar la charla sobre FPGAs libres. ¡Muchas gracias!
+* A **Cole**, por las fotos y las cervezas :-)  ¡Muchas gracias!
+
 
 
 
