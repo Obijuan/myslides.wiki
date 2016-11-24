@@ -2,6 +2,8 @@
 
 # Mis presentaciones
 
+* **2016/Nov/09**: "FPGAs Libres". Universidad Rey Juan Carlos (URJC), Campus de Fuenlabrada, Madrid ([Más información](https://github.com/Obijuan/myslides/wiki/2016_11_09:-URJC,-Fuenlabrada,-Madrid,-FPGAs-Libres))
+
 * **2016/Nov/05**: "FPGAs Libres". OSHWDem 2016. Coruña ([Más información](https://github.com/Obijuan/myslides/wiki/2016_11_05:-OSHWdem-2016,-Coru%C3%B1a.-FPGAs-libres))
 
 * **2016/Oct/24**: "FPGAs Libres". EL EVENTO. Universidad Carlos III de Madrid ([Más información](https://github.com/Obijuan/myslides/wiki/2016_10_24:-El-Evento-2016,-UC3M.-FPGAs-libres))
