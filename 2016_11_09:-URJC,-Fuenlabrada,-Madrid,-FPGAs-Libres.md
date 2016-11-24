@@ -25,13 +25,12 @@ TODO
 
 | Fichero          |   Descripción  
 |------------------|----------------  
-| [2016-11-05-OSHWdem16-fpgas-libres.odp](https://github.com/Obijuan/myslides/raw/master/2016-11-05-OSHWdem16-fpgas-libres/2016-11-05-OSHWdem16-fpgas-libres.odp)             |  Presentación. Formato LibreOffice
-| [2016-11-05-OSHWdem16-fpgas-libres.pdf](https://github.com/Obijuan/myslides/raw/master/2016-11-05-OSHWdem16-fpgas-libres/2016-11-05-OSHWdem16-fpgas-libres.pdf) | Presentación. Formato PDF       
+| [2016-11-09-URJC-fpgas-libres.odp](https://github.com/Obijuan/myslides/raw/master/2016-11-09-URJC-fpgas-libres/2016-11-09-URJC-fpgas-libres.odp)             |  Presentación. Formato LibreOffice
+| [2016-11-09-URJC-fpgas-libres.odp](https://github.com/Obijuan/myslides/raw/master/2016-11-09-URJC-fpgas-libres/2016-11-09-URJC-fpgas-libres.odp) | Presentación. Formato PDF       
 
 ## Fotos
-* [Album de fotos en Google](https://goo.gl/photos/DS7WnUE3HyEBPTZt5)
 
-| [[https://github.com/Obijuan/myslides/raw/master/2016-11-05-OSHWdem16-fpgas-libres/wiki/obijuan-jedi-oshwdem-1.jpg|width=400px]] | [[|width=400px]] |
+| [[|width=400px]] | [[|width=400px]] |
 |--------|--------|
 | [[|width=400px]] | [[|width=400px]] |
 
@@ -66,12 +65,7 @@ TODO
 * Logo de FPGAwars, por Juanillo Pino
 
 ## Agradecimientos
-* A toda la gente de [BricoLabs](http://bricolabs.cc/), por la organización de la OSHWdem. ¡Muchas gracias!
-* Al [museo Domus](http://mc2coruna.org/domus/) de Coruña, lugar donde se celebró la OSHWdem. ¡Muchísimas gracias!
-* A **Alejandro Taracino** ([Alex TC](https://twitter.com/TCRobotics)), por toda su ayuda y por invitarme un año más a participar en la OSHWDem. ¡Muchas gracias!
-* A **Milo Barral** por toda su ayuda, estar siempre pendiente de nosotros, y ocuparse de que comiésemos y bebiésemos adecuadamente :-)  ¡Muchas gracias!
-* A **Xoan Sampaiño**, por toda su ayuda, llevarnos a comer, y sacarnos de marcha :-)  ¡Muchas gracias!
-* A [BricoGeek](http://blog.bricogeek.com/), por patrocinar eventos como este, y grabar las charlas para que estén disponibles para todo el mundo. ¡Una labor impagable! ¡Muchas gracias!
+
 
 
 
