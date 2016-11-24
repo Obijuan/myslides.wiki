@@ -5,12 +5,12 @@
 * **Repositorio**: [2016-11-09-URJC-fpgas-libres](https://github.com/Obijuan/myslides/tree/master/2016-11-09-URJC-fpgas-libres)
 * **Demos**: [Todas las fuentes de las demos mostradas](https://github.com/Obijuan/myslides/tree/master/2016-11-09-URJC-fpgas-libres/demos), en el repo
 * [Transparencias en Slideshare](http://es.slideshare.net/obijuan_cube/2016-1109urjcfpgaslibres)
-* **Organización**: Gorka Guardiola ([twitter](https://twitter.com/paurea))
-* **Lugar**: [Museo Domus, Coruña](http://mc2coruna.org/domus/)
+* **Organización**: [Gorka Guardiola](https://lsub.org/who/paurea/) ([twitter](https://twitter.com/paurea))
+* **Lugar**: 
 * **Ponente**: [Juan González Gómez](https://github.com/Obijuan)
-* **Duración**: 45 minutos + preguntas
-* **Fecha**: 05 de Noviembre de 2016
-* **Destacado**: El enfoque de la charla se cambió ligeramente con respecto a las anteriores. Se hizo más hincapié en el objetivo: diseño digital de nuestros circuitos, para tenerlos libres. Las demos se centraron en las herramientas que están más alcance de la gente: Icestudio y Apio-ide
+* **Duración**: 1h + preguntas/demos
+* **Fecha**: 09 de Noviembre de 2016
+* **Destacado**: TODO: El enfoque de la charla se cambió ligeramente con respecto a las anteriores. Se hizo más hincapié en el objetivo: diseño digital de nuestros circuitos, para tenerlos libres. Las demos se centraron en las herramientas que están más alcance de la gente: Icestudio y Apio-ide
 
 
 ## Resumen
