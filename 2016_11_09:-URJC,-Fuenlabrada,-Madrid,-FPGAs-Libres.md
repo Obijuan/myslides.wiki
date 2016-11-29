@@ -24,7 +24,7 @@ _En esta charla primero se introducen las FPGAs y el proyecto Icestorm, y luego 
 | Fichero          |   Descripción  
 |------------------|----------------  
 | [2016-11-09-URJC-fpgas-libres.odp](https://github.com/Obijuan/myslides/raw/master/2016-11-09-URJC-fpgas-libres/2016-11-09-URJC-fpgas-libres.odp)             |  Presentación. Formato LibreOffice
-| [2016-11-09-URJC-fpgas-libres.odp](https://github.com/Obijuan/myslides/raw/master/2016-11-09-URJC-fpgas-libres/2016-11-09-URJC-fpgas-libres.odp) | Presentación. Formato PDF       
+| [2016-11-09-URJC-fpgas-libres.pdf](https://github.com/Obijuan/myslides/raw/master/2016-11-09-URJC-fpgas-libres/2016-11-09-URJC-fpgas-libres.pdf) | Presentación. Formato PDF       
 
 ## Fotos
 
