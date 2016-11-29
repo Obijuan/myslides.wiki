@@ -5,6 +5,7 @@
 * **Repositorio**: [2016-11-18-Maker-faire-Bilbao-FPGAs-libres](https://github.com/Obijuan/myslides/tree/master/2016-11-18-Maker-faire-Bilbao-FPGAs-libres)
 * **Demos**: [Todas las fuentes de las demos mostradas](https://github.com/Obijuan/myslides/tree/master/2016-11-18-Maker-faire-Bilbao-FPGAs-libres/demos), en el repo
 * [Transparencias en Slideshare](http://es.slideshare.net/obijuan_cube/2016-1118makerfairebilbaofpgaslibres)
+* **Evento**: [Maker Faire Bilbao](http://bilbao.makerfaire.com/)
 * **Organización**: [Gorka Guardiola](https://lsub.org/who/paurea/) ([twitter](https://twitter.com/paurea))
 * **Lugar**: [ETSIT](https://twitter.com/etsit_urjc): Escuela Técnica Superior de Ingenieros de Telecomunicación Universidad Rey Juan Carlos, campus de Fuenlabrada
 * **Incripción**: [Hoja incripción](https://docs.google.com/forms/d/1WZXqOBGV44HtTtVaYDtLYILm1ptUywUraXr4jhmUIpg/viewform?chromeless=1&edit_requested=true)
