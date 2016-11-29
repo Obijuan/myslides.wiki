@@ -11,7 +11,7 @@
 * **Ponente**: [Juan González Gómez](https://github.com/Obijuan)
 * **Duración**: 45min + preguntas
 * **Fecha**: 18 de Noviembre de 2016
-* **Destacado**: TODO
+* **Destacado**: En esta charla ha sido la primera vez que se han mostrado las Icezums Alhambra v1.1 financiadas por la comunidad, recién fabricadas. Se entregaron a 6 de los financiadores que estaban entre el público :-)
 
 ## Resumen
 _Por primera vez en 30 años, se dispone de herramientas libres para cerrar el ciclo completo de diseño con FPGAs, desde el verilog hasta la generación del bitstream. Esto nos aproxima a la idea de poder tener nuestros propios chips libres._
