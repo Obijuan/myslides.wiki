@@ -27,6 +27,8 @@ _En esta charla primero se introducen las FPGAs y el proyecto Icestorm, y luego 
 
 ## Fotos
 
+* [Album de fotos en Google+](https://goo.gl/photos/sHkZszxV67kV1M3J8)
+
 | [[|width=400px]] | [[|width=400px]] |
 |--------|--------|
 | [[|width=400px]] | [[|width=400px]]  |
