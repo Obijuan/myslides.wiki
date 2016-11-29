@@ -2,7 +2,7 @@
 
 ## Ficha
 * **Título**: FPGAs libres
-* **Repositorio**: [2016-11-09-URJC-fpgas-libres](https://github.com/Obijuan/myslides/tree/master/2016-11-09-URJC-fpgas-libres)
+* **Repositorio**: [2016-11-18-Maker-faire-Bilbao-FPGAs-libres](https://github.com/Obijuan/myslides/tree/master/2016-11-18-Maker-faire-Bilbao-FPGAs-libres)
 * **Demos**: [Todas las fuentes de las demos mostradas](https://github.com/Obijuan/myslides/tree/master/2016-11-09-URJC-fpgas-libres/demos), en el repo
 * [Transparencias en Slideshare](http://es.slideshare.net/obijuan_cube/2016-1109urjcfpgaslibres)
 * **Organización**: [Gorka Guardiola](https://lsub.org/who/paurea/) ([twitter](https://twitter.com/paurea))
