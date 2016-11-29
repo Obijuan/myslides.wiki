@@ -6,14 +6,12 @@
 * **Demos**: [Todas las fuentes de las demos mostradas](https://github.com/Obijuan/myslides/tree/master/2016-11-18-Maker-faire-Bilbao-FPGAs-libres/demos), en el repo
 * [Transparencias en Slideshare](http://es.slideshare.net/obijuan_cube/2016-1118makerfairebilbaofpgaslibres)
 * **Evento**: [Maker Faire Bilbao](http://bilbao.makerfaire.com/)
-* **Organización**: [Gorka Guardiola](https://lsub.org/who/paurea/) ([twitter](https://twitter.com/paurea))
-* **Lugar**: [ETSIT](https://twitter.com/etsit_urjc): Escuela Técnica Superior de Ingenieros de Telecomunicación Universidad Rey Juan Carlos, campus de Fuenlabrada
-* **Incripción**: [Hoja incripción](https://docs.google.com/forms/d/1WZXqOBGV44HtTtVaYDtLYILm1ptUywUraXr4jhmUIpg/viewform?chromeless=1&edit_requested=true)
-* **Créditos**: Créditos de asignatura Reconocimiento Académico de Créditos para alumnos ETSIT: 0,1 ECTS
+* **Organización**: [Espacio Open, Bilbao](http://espacioopen.com/)
+* **Lugar**: [Espacio Open, Bilbao](http://espacioopen.com/)
 * **Ponente**: [Juan González Gómez](https://github.com/Obijuan)
-* **Duración**: 1h + preguntas/demos
-* **Fecha**: 09 de Noviembre de 2016
-* **Destacado**: Se enseñan todas las herramientas libres, empezando por el alto nivel (icestudio) y bajando hasta icestorm (top-down). Se da la noticia de que ya se tienen las primeras Alhambras v1.1 de producción. Se muestra [El vídeo del montaje automatizado](https://www.youtube.com/watch?v=iKmme5JoFnQ)
+* **Duración**: 45min + preguntas
+* **Fecha**: 18 de Noviembre de 2016
+* **Destacado**: TODO
 
 ## Resumen
 _Por primera vez en 30 años, se dispone de herramientas libres para cerrar el ciclo completo de diseño con FPGAs, desde el verilog hasta la generación del bitstream. Esto nos aproxima a la idea de poder tener nuestros propios chips libres._
