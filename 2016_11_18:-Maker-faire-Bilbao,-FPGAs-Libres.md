@@ -66,8 +66,8 @@ _En esta charla primero se introducen las FPGAs y el proyecto Icestorm, y luego 
 * Logo de FPGAwars, por Juanillo Pino
 
 ## Agradecimientos
-* A **Gorka Guardiola**, por haberme invitado a dar la charla sobre FPGAs libres. ¡Muchas gracias!
-* A **Cole**, por las fotos y las cervezas :-)  ¡Muchas gracias!
+* A Todos los **organizadores de la Maker Faire Bilbao**, por el increíble trabajo realizado. ¡Muchas gracias!
+* A **Karim Asry**, por invitarme a participar en la Maker Faire Bilbao. Fue todo un privilegio. ¡Muchas gracias!
 
 
 
