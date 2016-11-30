@@ -33,7 +33,7 @@ _En esta charla primero se introducen las FPGAs y el proyecto Icestorm, y luego 
 
 | [[|width=400px]] | [[|width=400px]] |
 |--------|--------|
-| [[|width=400px]] | [[|width=400px]]  |
+| [[https://github.com/Obijuan/myslides/raw/master/2016-11-18-Maker-faire-Bilbao-FPGAs-libres/wiki/Bilbao-maker-faire-foto-4.jpg|width=400px]] | [[|width=400px]]  |
 
 ## Más información
 
