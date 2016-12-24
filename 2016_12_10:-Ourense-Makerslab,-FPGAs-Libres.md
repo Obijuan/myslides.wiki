@@ -47,9 +47,9 @@ _Las FPGAs son chips “en blanco” en los que podemos meter cualquier circuito
 
 | [[https://github.com/Obijuan/myslides/raw/master/2016-12-10-Ourense-Makerslab-FPGAs-Libres/wiki/MakersLab-foto-04.jpg|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2016-12-10-Ourense-Makerslab-FPGAs-Libres/wiki/MakersLab-foto-05.jpg|width=400px]] |
 |--------|--------|
-| [[|width=400px]] | [[|width=400px]]  |
-| [[|width=400px]] | [[|width=400px]]  |
-| [[|width=400px]] | [[|width=400px]]  |
+| [[https://github.com/Obijuan/myslides/raw/master/2016-12-10-Ourense-Makerslab-FPGAs-Libres/wiki/MakersLab-foto-06.jpg|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2016-12-10-Ourense-Makerslab-FPGAs-Libres/wiki/MakersLab-foto-07.jpg|width=400px]]  |
+| [[https://github.com/Obijuan/myslides/raw/master/2016-12-10-Ourense-Makerslab-FPGAs-Libres/wiki/MakersLab-foto-08.jpg|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2016-12-10-Ourense-Makerslab-FPGAs-Libres/wiki/MakersLab-foto-09.jpg|width=400px]]  |
+| [[https://github.com/Obijuan/myslides/raw/master/2016-12-10-Ourense-Makerslab-FPGAs-Libres/wiki/MakersLab-foto-10.jpg|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2016-12-10-Ourense-Makerslab-FPGAs-Libres/wiki/MakersLab-foto-11.jpg|width=400px]]  |
 
 # Aparición en Medios
 
