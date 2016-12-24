@@ -45,7 +45,7 @@ _Las FPGAs son chips “en blanco” en los que podemos meter cualquier circuito
 
 * [Album de fotos en Google+](https://goo.gl/photos/ScRdkXoYgLC11xEQA)
 
-| [[https://github.com/Obijuan/myslides/raw/master/2016-12-10-Ourense-Makerslab-FPGAs-Libres/wiki/MakersLab-foto-04.jpg|width=400px]] | [[|width=400px]] |
+| [[https://github.com/Obijuan/myslides/raw/master/2016-12-10-Ourense-Makerslab-FPGAs-Libres/wiki/MakersLab-foto-04.jpg|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2016-12-10-Ourense-Makerslab-FPGAs-Libres/wiki/MakersLab-foto-05.jpg|width=400px]] |
 |--------|--------|
 | [[|width=400px]] | [[|width=400px]]  |
 | [[|width=400px]] | [[|width=400px]]  |
