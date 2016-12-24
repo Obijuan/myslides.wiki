@@ -40,6 +40,10 @@ _Las FPGAs son chips “en blanco” en los que podemos meter cualquier circuito
 |--------|--------|
 | [[|width=400px]] |   |
 
+# Aparición en Medios
+
+TODO
+
 ## Más información
 
 * [FPGAs ICE40 de Lattice](http://www.latticesemi.com/Products/FPGAandCPLD/iCE40.aspx)
