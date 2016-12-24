@@ -60,6 +60,8 @@ _Las FPGAs son chips “en blanco” en los que podemos meter cualquier circuito
 * [Entrevista Obijuan. Faro de vigo](http://www.farodevigo.es/portada-ourense/2016/12/11/juan-gonzalez-obijuan-veian-gente/1586033.html)
 * [A Molinera de Ourense acolle a xornada MakersLab sobre novas tecnoloxías. TV de Galicia](http://www.crtvg.es/informativos/a-molinera-de-ourense-acolle-a-xornada-makerslab-sobre-novas-tecnoloxias-2541895)
 
+![](https://github.com/Obijuan/myslides/raw/master/2016-12-10-Ourense-Makerslab-FPGAs-Libres/wiki/MakersLab-foto-12.jpg)
+
 ## Más información
 
 * [FPGAs ICE40 de Lattice](http://www.latticesemi.com/Products/FPGAandCPLD/iCE40.aspx)
