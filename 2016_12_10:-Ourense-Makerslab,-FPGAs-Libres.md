@@ -4,7 +4,7 @@
 * **Título**: FPGAs libres
 * **Repositorio**: [2016-12-10-Ourense-Makerslab-FPGAs-Libres](https://github.com/Obijuan/myslides/tree/master/2016-12-10-Ourense-Makerslab-FPGAs-Libres)
 * **Demos**: [Todas las fuentes de las demos mostradas](https://github.com/Obijuan/myslides/tree/master/2016-12-10-Ourense-Makerslab-FPGAs-Libres/demos), en el repo
-* [Transparencias en Slideshare]()
+* [Transparencias en Slideshare](http://es.slideshare.net/obijuan_cube/2016-1210ourensemakerslabfpgaslibres)
 * **Evento**: [Maker Faire Bilbao]()
 * **Organización**: []()
 * **Lugar**: []()
