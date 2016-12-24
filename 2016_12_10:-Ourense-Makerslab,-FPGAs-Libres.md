@@ -1,1 +1,76 @@
-TODO
+![]()
+
+## Ficha
+* **Título**: FPGAs libres
+* **Repositorio**: []()
+* **Demos**: [Todas las fuentes de las demos mostradas](), en el repo
+* [Transparencias en Slideshare]()
+* **Evento**: [Maker Faire Bilbao]()
+* **Organización**: []()
+* **Lugar**: []()
+* **Ponente**: [Juan González Gómez](https://github.com/Obijuan)
+* **Duración**: 45min + preguntas
+* **Fecha**: 10 de Diciembre de 2016
+* **Destacado**: 
+
+![]()
+
+## Resumen
+
+
+## Descargas
+
+| Fichero          |   Descripción  
+|------------------|----------------  
+| []()             |  Presentación. Formato LibreOffice
+| []() | Presentación. Formato PDF       
+
+## Fotos
+
+* [Album de fotos en Google+]()
+
+| [[|width=400px]] | [[|width=400px]] |
+|--------|--------|
+| [[|width=400px]] |   |
+
+## Más información
+
+* [FPGAs ICE40 de Lattice](http://www.latticesemi.com/Products/FPGAandCPLD/iCE40.aspx)
+* [Proyecto Icestorm](http://www.clifford.at/icestorm/)
+* [Repo github del icestorm](https://github.com/cliffordwolf/icestorm)
+* [APIO](https://github.com/FPGAwars/apio)
+* [APIO-ide](https://github.com/FPGAwars/apio-ide)
+* [Icestudio](https://github.com/FPGAwars/icestudio)
+* [Lattice_iCE40 para Platformio](http://platformio.org/platforms/lattice_ice40)
+* [Tarjeta entrenadora Icestick](http://www.latticesemi.com/icestick)
+* [Tarjeta entrenadora Go-board](https://www.nandland.com/blog/go-board-introduction.html)
+* [Tarjeta Entrenadora iCE40-HX8K Beakout Board](http://www.latticesemi.com/en/Products/DevelopmentBoardsAndKits/iCE40HX8KBreakoutBoard.aspx)
+* [Tarjeta Entrenadora Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki)
+* [Tarjeta Entrenadora Icoboard](http://icoboard.org/icoboard-1-0.html)
+* [Tarjeta Entrenadora Mystorm](https://folknologylabs.wordpress.com/2016/08/17/the-lull-before-the-storm/)
+* [Tarjeta entrenadora iCE40HX1K-EVB (Olimex)](http://iCE40HX1K-EVB/)
+* [Kicad: Herramienta libre de diseño de PCBs](http://kicad-pcb.org/)
+* [FPGAwars](http://fpgawars.github.io/)
+* [Tutorial: Diseño digital para FPGAs, con herramientas libres](https://github.com/Obijuan/open-fpga-verilog-tutorial/wiki)
+* [ACC: Apollo CPU Core](https://github.com/Obijuan/ACC/wiki)
+* [Procesador educativo: Simplez-F](https://github.com/Obijuan/simplez-fpga/wiki/Procesador-SIMPLEZ-F)
+
+
+## Créditos
+* Proyecto Icestorm, por [Clifford Wolf](https://github.com/cliffordwolf)
+* Apio, por [Jesús Arroyo](https://github.com/Jesus89)
+* Icestudio, por [Jesús Arroyo](https://github.com/Jesus89)
+* Tarjeta Icezum Alhambra v1.1, por [Eladio Delgado](https://twitter.com/EladioDM)
+* Logo de FPGAwars, por Juanillo Pino
+
+## Agradecimientos
+* 
+
+
+
+
+
+
+
+
+
