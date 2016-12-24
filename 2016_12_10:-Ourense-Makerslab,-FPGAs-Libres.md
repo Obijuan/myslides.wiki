@@ -6,8 +6,8 @@
 * **Demos**: [Todas las fuentes de las demos mostradas](https://github.com/Obijuan/myslides/tree/master/2016-12-10-Ourense-Makerslab-FPGAs-Libres/demos), en el repo
 * [Transparencias en Slideshare](http://es.slideshare.net/obijuan_cube/2016-1210ourensemakerslabfpgaslibres)
 * **Evento**: [Ourense MakersLab](http://www.lamolinera.net/ourense-makers-lab-2016/)
-* **Organización**: []()
-* **Lugar**: []()
+* **Organización**: [La Molinera](http://www.lamolinera.net/)
+* **Lugar**: [La Molinera](http://www.lamolinera.net/)
 * **Ponente**: [Juan González Gómez](https://github.com/Obijuan)
 * **Duración**: 45min + preguntas
 * **Fecha**: 10 de Diciembre de 2016
