@@ -1,4 +1,4 @@
-![]()
+![](https://github.com/Obijuan/myslides/raw/master/2016-12-10-Ourense-Makerslab-FPGAs-Libres/wiki/Ourense-MakersLab-Portada.png)
 
 ## Ficha
 * **Título**: FPGAs libres
