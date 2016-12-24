@@ -17,6 +17,7 @@
 
 ![](https://github.com/Obijuan/myslides/raw/master/2016-12-10-Ourense-Makerslab-FPGAs-Libres/wiki/MakersLab-foto-01.jpg)
 
+
 ![](https://github.com/Obijuan/myslides/raw/master/2016-12-10-Ourense-Makerslab-FPGAs-Libres/wiki/MakersLab-foto-02.jpg)
 
 ## Resumen
