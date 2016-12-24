@@ -55,7 +55,10 @@ _Las FPGAs son chips “en blanco” en los que podemos meter cualquier circuito
 
 * [La Molinera se convertirá en referente de la ‘cultura maker'](http://www.laregion.es/articulo/ourense/ourense-makers-lab-punto-ourensano-robotica/20161130204353667919.html)
 * [Anuncio del evento en el Blog de Bricogeek](http://blog.bricogeek.com/noticias/general/ourense-makers-lab-2016-en-la-molinera-ourense/)
+* [15 fotos de la Ourense MakersLab. La región](http://www.laregion.es/album/ourense/quince-fotografias-ourensemakerslab2016/20161210211544670202.html?platform=hootsuite)
+* [La cultura creativa atrapa a decenas de jóvenes ourensanos. La región](http://www.laregion.es/articulo/ourense/cultura-creativa-atrapa-decenas-jovenes-ourensanos/20161210214651670219.html)
 * [Entrevista Obijuan. Faro de vigo](http://www.farodevigo.es/portada-ourense/2016/12/11/juan-gonzalez-obijuan-veian-gente/1586033.html)
+* [A Molinera de Ourense acolle a xornada MakersLab sobre novas tecnoloxías. TV de Galicia](http://www.crtvg.es/informativos/a-molinera-de-ourense-acolle-a-xornada-makerslab-sobre-novas-tecnoloxias-2541895)
 
 ## Más información
 
