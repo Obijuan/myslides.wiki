@@ -36,7 +36,7 @@ _Las FPGAs son chips “en blanco” en los que podemos meter cualquier circuito
 
 ## Fotos
 
-* [Album de fotos en Google+]()
+* [Album de fotos en Google+](https://goo.gl/photos/ScRdkXoYgLC11xEQA)
 
 | [[|width=400px]] | [[|width=400px]] |
 |--------|--------|
