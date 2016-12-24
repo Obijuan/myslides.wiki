@@ -83,7 +83,7 @@ _Las FPGAs son chips “en blanco” en los que podemos meter cualquier circuito
 * [Tutorial: Diseño digital para FPGAs, con herramientas libres](https://github.com/Obijuan/open-fpga-verilog-tutorial/wiki)
 * [ACC: Apollo CPU Core](https://github.com/Obijuan/ACC/wiki)
 * [Procesador educativo: Simplez-F](https://github.com/Obijuan/simplez-fpga/wiki/Procesador-SIMPLEZ-F)
-
+* [Soporte para la Icezum Alhambra](https://github.com/DiegoLale/FPGA_soporte), por Diego Lale
 
 ## Créditos
 * Proyecto Icestorm, por [Clifford Wolf](https://github.com/cliffordwolf)
@@ -91,9 +91,14 @@ _Las FPGAs son chips “en blanco” en los que podemos meter cualquier circuito
 * Icestudio, por [Jesús Arroyo](https://github.com/Jesus89)
 * Tarjeta Icezum Alhambra v1.1, por [Eladio Delgado](https://twitter.com/EladioDM)
 * Logo de FPGAwars, por Juanillo Pino
+* Soporte de la Icezum Alhambra, por Diego Lale
 
 ## Agradecimientos
-* 
+* A la **consejería de Promoción económica**, por apoyar y financiar este tipo de eventos tan innovadores y tan necesarios ¡Muchas gracias!
+* A toda la **gente de La Molinera**, por la ayuda y todo el trabajo realizado en la organización ¡Muchísimas gracias!
+* A todos **los voluntarios**, que se dejaron la piel para que todo saliese perfecto. ¡Muchísimas gracias!
+* A **César Pichel**, Director de La Molinera, por la organización de un evento como este. ¡Muchísimas gracias!
+* A **Diego Lale**, enorme maker de Ourense, por invitarnos a todos los makers a participar de este evento, y hacer que fuese una de las jornadas más épicas en las que hemos estado. Fue increible. ¡Muchísimas gracias por todo! Si tu me dices ven, lo dejo todo  :-)
 
 
 
