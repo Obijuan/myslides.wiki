@@ -11,7 +11,12 @@
 * **Ponente**: [Juan González Gómez](https://github.com/Obijuan)
 * **Duración**: 45min + preguntas
 * **Fecha**: 10 de Diciembre de 2016
-* **Destacado**: Durante la Ourense MakersLakb, #elRepartidorDeLaAlhambra entregó 4 placas: Para Xoan, Aisflow, Rafa Couto y Milo (en representación de Alex TC) ¡Muchas gracias!
+* **Destacado**: 
+  * Durante la Ourense MakersLakb, #elRepartidorDeLaAlhambra entregó 4 placas: Para Xoan, Aisflow, Rafa Couto y Milo (en representación de Alex TC) ¡Muchas gracias!
+  * Además, *Diego Lale* nos regaló estos *20 Soportes para la Icezum Alhambra*, diseñados por él mismo, con herramientas libres y luego cortado por láser en La Molinera. ¡Muchísimas gracias!  :-)
+
+![]()
+![]()
 
 ## Resumen
 
