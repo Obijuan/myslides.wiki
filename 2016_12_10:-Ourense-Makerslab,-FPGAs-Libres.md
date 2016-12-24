@@ -13,7 +13,7 @@
 * **Fecha**: 10 de Diciembre de 2016
 * **Destacado**: 
   * Durante la Ourense MakersLakb, **#elRepartidorDeLaAlhambra** entregó 4 placas: Para **Xoan**, **Aisflow**, **Rafa Couto** y **Milo** (en representación de **Alex TC**) ¡Muchas gracias!
-  * Además, **Diego Lale** nos regaló estos *20 Soportes para la Icezum Alhambra*, diseñados por él mismo, con herramientas libres y luego cortado por láser en La Molinera.  Las fuentes se encuentra en [su repositorio en github](https://github.com/DiegoLale/FPGA_soporte) ¡Muchísimas gracias!  :-)
+  * Además, **Diego Lale** nos regaló estos **20 Soportes para la Icezum Alhambra**, diseñados por él mismo, con herramientas libres y luego cortado por láser en La Molinera.  Las fuentes se encuentra en [su repositorio en github](https://github.com/DiegoLale/FPGA_soporte) ¡Muchísimas gracias!  :-)
 
 ![](https://github.com/Obijuan/myslides/raw/master/2016-12-10-Ourense-Makerslab-FPGAs-Libres/wiki/MakersLab-foto-01.jpg)
 
