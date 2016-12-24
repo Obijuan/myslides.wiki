@@ -2,6 +2,8 @@
 
 # Mis presentaciones
 
+* **2016/Dic/10**: "FPGAs Libres". Ourense MakersLab. La Molinera ([Más información](https://github.com/Obijuan/myslides/wiki/2016_12_10:-Ourense-Makerslab,-FPGAs-Libres))
+
 * **2016/Nov/18**: "FPGAs Libres". Bilbao Maker faire. Espacio Open ([Más información](https://github.com/Obijuan/myslides/wiki/2016_11_18:-Maker-faire-Bilbao,-FPGAs-Libres))
 
 * **2016/Nov/09**: "FPGAs Libres". Universidad Rey Juan Carlos (URJC), Campus de Fuenlabrada, Madrid ([Más información](https://github.com/Obijuan/myslides/wiki/2016_11_09:-URJC,-Fuenlabrada,-Madrid,-FPGAs-Libres))
