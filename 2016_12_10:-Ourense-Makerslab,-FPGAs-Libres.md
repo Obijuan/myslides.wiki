@@ -11,9 +11,7 @@
 * **Ponente**: [Juan González Gómez](https://github.com/Obijuan)
 * **Duración**: 45min + preguntas
 * **Fecha**: 10 de Diciembre de 2016
-* **Destacado**: 
-
-![]()
+* **Destacado**: Durante la Ourense MakersLakb, #elRepartidorDeLaAlhambra entregó 4 placas: Para Xoan, Aisflow, Rafa Couto y Milo (en representación de Alex TC) ¡Muchas gracias!
 
 ## Resumen
 
@@ -25,8 +23,8 @@ _Las FPGAs son chips “en blanco” en los que podemos meter cualquier circuito
 
 | Fichero          |   Descripción  
 |------------------|----------------  
-| []()             |  Presentación. Formato LibreOffice
-| []() | Presentación. Formato PDF       
+| [2016-12-10-Ourense-Makerslab-fpgas-libres.odp](https://github.com/Obijuan/myslides/raw/master/2016-12-10-Ourense-Makerslab-FPGAs-Libres/2016-12-10-Ourense-Makerslab-fpgas-libres.odp)             |  Presentación. Formato LibreOffice
+| [2016-12-10-Ourense-Makerslab-fpgas-libres.pdf](https://github.com/Obijuan/myslides/raw/master/2016-12-10-Ourense-Makerslab-FPGAs-Libres/2016-12-10-Ourense-Makerslab-fpgas-libres.pdf) | Presentación. Formato PDF       
 
 ## Vídeo
 
