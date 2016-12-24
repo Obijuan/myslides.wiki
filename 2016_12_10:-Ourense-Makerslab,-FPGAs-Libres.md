@@ -16,7 +16,7 @@
 ![]()
 
 ## Resumen
-
+_Las FPGAs son chips “en blanco” en los que podemos meter cualquier circuito digital. Por primera vez en 30 años disponemos de herramientas libres para cerrar el ciclo de diseño completo con FPGAs. Esto nos permite independizarnos del fabricante, programar herramientas nuevas y crear circuitos digitales que pertenezcan al patrimonio tecnologico de la humanidad. Se harán demos en vivo de Icestudio, una aplicación libre con la que podemos hacer circuitos gráficamente y sintentizarlos en las FPGAs libres. Usaremos la placa Icezum Alhambra, desarrollada en Pinos del Valle, Granada._
 
 ## Descargas
 
