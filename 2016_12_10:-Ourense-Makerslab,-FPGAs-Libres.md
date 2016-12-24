@@ -32,7 +32,7 @@ _Las FPGAs son chips “en blanco” en los que podemos meter cualquier circuito
 
 * Vídeo Resumen de la Ourense MakersLab 2016:
 
-
+[![Click to see the youtube video](http://img.youtube.com/vi/P9CVr2n7DPs/0.jpg)](https://www.youtube.com/watch?v=P9CVr2n7DPs)
 
 ## Fotos
 
