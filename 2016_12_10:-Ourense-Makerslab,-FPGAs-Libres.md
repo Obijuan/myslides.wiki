@@ -54,6 +54,7 @@ _Las FPGAs son chips “en blanco” en los que podemos meter cualquier circuito
 # Aparición en Medios
 
 * [Anuncio del evento en el Blog de Bricogeek](http://blog.bricogeek.com/noticias/general/ourense-makers-lab-2016-en-la-molinera-ourense/)
+* [Entrevista Obijuan. Faro de vigo](http://www.farodevigo.es/portada-ourense/2016/12/11/juan-gonzalez-obijuan-veian-gente/1586033.html)
 
 ## Más información
 
