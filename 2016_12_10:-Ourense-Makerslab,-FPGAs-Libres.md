@@ -5,7 +5,7 @@
 * **Repositorio**: [2016-12-10-Ourense-Makerslab-FPGAs-Libres](https://github.com/Obijuan/myslides/tree/master/2016-12-10-Ourense-Makerslab-FPGAs-Libres)
 * **Demos**: [Todas las fuentes de las demos mostradas](https://github.com/Obijuan/myslides/tree/master/2016-12-10-Ourense-Makerslab-FPGAs-Libres/demos), en el repo
 * [Transparencias en Slideshare](http://es.slideshare.net/obijuan_cube/2016-1210ourensemakerslabfpgaslibres)
-* **Evento**: [Ourense MakersLab](http://ourensemakerslab.com/portfolios/obijuan/)
+* **Evento**: [Ourense MakersLab](http://www.lamolinera.net/ourense-makers-lab-2016/)
 * **Organización**: []()
 * **Lugar**: []()
 * **Ponente**: [Juan González Gómez](https://github.com/Obijuan)
@@ -16,6 +16,9 @@
 ![]()
 
 ## Resumen
+
+[Descripción, en la web del MakersLab](http://ourensemakerslab.com/portfolios/obijuan/)
+
 _Las FPGAs son chips “en blanco” en los que podemos meter cualquier circuito digital. Por primera vez en 30 años disponemos de herramientas libres para cerrar el ciclo de diseño completo con FPGAs. Esto nos permite independizarnos del fabricante, programar herramientas nuevas y crear circuitos digitales que pertenezcan al patrimonio tecnologico de la humanidad. Se harán demos en vivo de Icestudio, una aplicación libre con la que podemos hacer circuitos gráficamente y sintentizarlos en las FPGAs libres. Usaremos la placa Icezum Alhambra, desarrollada en Pinos del Valle, Granada._
 
 ## Descargas
