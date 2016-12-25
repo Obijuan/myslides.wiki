@@ -3,10 +3,9 @@
 ## Ficha
 * **Título**: Comparto, luego existo
 * **Repositorio**: [2016-12-21-El-Pais-con-tu-Futuro-Comparto-luego-existo](https://github.com/Obijuan/myslides/tree/master/2016-12-21-El-Pais-con-tu-Futuro-Comparto-luego-existo)
-* [Transparencias en Slideshare]()
+* [Transparencias en Slideshare](http://es.slideshare.net/obijuan_cube/2016-dic21elpaiscontufuturoobijuan)
 * **Evento**: [El Pais Con tu Futuro. 2016](http://elpaiscontufuturo.com/)
-* **Organización**: []()
-* **Lugar**: []()
+* **Lugar**: [Kinepolis Madrid](https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen)
 * **Ponente**: [Juan González Gómez](http://elpaiscontufuturo.com/speakers/juan-gonzalez-gomez/)
 * **Mini-bio**: _Madrid, 1973. Apasionado de la robótica y el conocimiento libre, campos en los que es conocido como Obijuan. Juan, es Ingeniero de Telecomunicaciones por la Universidad Politécnica de Madrid y Doctor en robótica por la Universidad Autónoma de Madrid. Es un “Maker” por vocación, impulsor de la comunidad Clone Wars, la comunidad de referencia de los makers españoles creada dentro de la comunidad RepRap, y que utiliza las impresoras 3D desde el 2009 para materializar sus diseños y divulgarlos en la comunidad. Su gran pasión es crear nuevos diseños de robots imprimibles y compartirlos con todo el mundo. Es un firme defensor del movimiento de software libre y de los nuevos ecosistemas que están apareciendo: el hardware libre y la cultura libre. Su convicción es que compartir es la clave para avanzar_
 
