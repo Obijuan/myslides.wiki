@@ -7,12 +7,12 @@
 * **Evento**: [El Pais Con tu Futuro. 2016](http://elpaiscontufuturo.com/)
 * **Organización**: []()
 * **Lugar**: []()
-* **Ponente**: [Juan González Gómez](https://github.com/Obijuan)
-* **Duración**: 10min exactos
+* **Ponente**: [Juan González Gómez](http://elpaiscontufuturo.com/speakers/juan-gonzalez-gomez/)
+* **Duración**: 10 minutos exactos
 * **Fecha**: 21 de Diciembre de 2016
 
 ## Resumen
-
+TODO
 
 ## Descargas
 
@@ -22,7 +22,7 @@
 | []() | Presentación. Formato PDF       
 
 ## Vídeo
-
+TODO
 
 ## Fotos
 
@@ -37,6 +37,8 @@
 * [Vuelve el Pais con tu Futuro](http://elpaiscontufuturo.com/vuelve-pais-futuro/)
 
 ## Más información
+
+TODO
 
 ## Créditos
 
