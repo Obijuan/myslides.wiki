@@ -2,6 +2,8 @@
 
 # Mis presentaciones
 
+* **2016/Dic/21**: "Comparto, luego existo". El Pais con tu Futuro. Kinépolis Madrid. Sala 25 ([Más información](https://github.com/Obijuan/myslides/wiki/2016_12_10:-Comparto,-luego-existo))
+
 * **2016/Dic/10**: "FPGAs Libres". Ourense MakersLab. La Molinera ([Más información](https://github.com/Obijuan/myslides/wiki/2016_12_10:-Ourense-Makerslab,-FPGAs-Libres))
 
 * **2016/Nov/18**: "FPGAs Libres". Bilbao Maker faire. Espacio Open ([Más información](https://github.com/Obijuan/myslides/wiki/2016_11_18:-Maker-faire-Bilbao,-FPGAs-Libres))
