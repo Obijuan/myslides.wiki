@@ -66,11 +66,22 @@ TODO
 * [Modular Snake Robots](http://www.iearobotics.com/wiki/index.php?title=2011-03-08:Saudi_Arabia:_Modular_Snake_Robots). Charla en Arabia Saudi
 * [Training on Modular Robots](http://www.iearobotics.com/wiki/index.php?title=Training_on_modular_robots:_Saudi-arabia_March-5th-2011). Arabaia Saudí
 * [Video del robot gusano construido en Arabia Saudí](https://www.youtube.com/watch?v=7D81t_ITMY0)
+* [Obijuan Academy](http://www.iearobotics.com/wiki/index.php?title=Obijuan_Academy)
+* [Micro-Tutoriales OpenSCAD I](https://www.youtube.com/playlist?list=PL2CED4B0A8EA522CF)
+* [Micro-Tutoriales OpenSCAD II](https://www.youtube.com/playlist?list=PLmnz0JqIMEzXipVqksIcvWfskeEiWFw66)
+* [Micro-Tutoriales Impresora 3D I](https://www.youtube.com/playlist?list=PL5214FB3136B7E69A)
+* [Micro-Tutoriales Impresora 3D II](https://www.youtube.com/playlist?list=PLmnz0JqIMEzW1HyFEGwIQDK1UTiIxHPZd)
+* [Micro-Tutoriales FreeCAD I](https://www.youtube.com/playlist?list=PLmnz0JqIMEzWQV-3ce9tVB_LFH9a91YHf)
+* [Micro-Tutoriales FreeCAD II](https://www.youtube.com/playlist?list=PLmnz0JqIMEzUqEM-nxqhZoDaqszVXijOb)
+* [Prótesis imprimible en 3D, de Sonia Verdú](https://www.thingiverse.com/thing:1489003)
+* [Proyecto enabling the future: Prótesis 3D](http://enablingthefuture.org/)
 
 ## Créditos
+* **Sonia Verdú** es la diseñadora de la prótesis 3D mostrada en la transparencia 9
 
 ## Agradecimientos
-
+* A **Virginia Hachuel**, de Prisa Noticias, por invitarme a participar en el evento. ¡Muchísimas gracias!
+* A **Carlos de Antonio**, de Tech-Talent, por proponerme como ponente. ¡Muchas gracias!
 
 
 
