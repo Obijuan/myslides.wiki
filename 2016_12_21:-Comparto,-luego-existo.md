@@ -32,9 +32,9 @@ Transcripción de la charla en 5 tarjetas, usadas durante los ensayos y en la pr
 | [tarjetas-1-4.svg](https://github.com/Obijuan/myslides/raw/master/2016-12-21-El-Pais-con-tu-Futuro-Comparto-luego-existo/tarjetas/tarjetas-1-4.svg)         | Tarjetas para transparencias 1-4. Formato **SVG**
 | [tarjetas-5-8.svg](https://github.com/Obijuan/myslides/raw/master/2016-12-21-El-Pais-con-tu-Futuro-Comparto-luego-existo/tarjetas/tarjetas-5-8.svg)         | Tarjetas para transparencias 5-8. Formato **SVG**
 | [tarjetas-9-10.svg](https://github.com/Obijuan/myslides/raw/master/2016-12-21-El-Pais-con-tu-Futuro-Comparto-luego-existo/tarjetas/tarjetas-9-10.svg)         | Tarjetas para transparencias 9-10. Formato **SVG**
-| []()         |
-| []()         |
-| []()         |
+| [tarjetas-1-4.pdf](https://github.com/Obijuan/myslides/raw/master/2016-12-21-El-Pais-con-tu-Futuro-Comparto-luego-existo/tarjetas/tarjetas-1-4.pdf)         | Tarjetas para transparencias 1-4. Formato **PDF**
+| [tarjetas-5-8.pdf](https://github.com/Obijuan/myslides/raw/master/2016-12-21-El-Pais-con-tu-Futuro-Comparto-luego-existo/tarjetas/tarjetas-5-8.pdf)         | Tarjetas para transparencias 5-8. Formato **PDF**
+| [tarjetas-9-10.pdf](https://github.com/Obijuan/myslides/raw/master/2016-12-21-El-Pais-con-tu-Futuro-Comparto-luego-existo/tarjetas/tarjetas-9-10.pdf)        | Tarjetas apra transparencias 9-19. Formato **PDF**
 
 ## Vídeo
 TODO
