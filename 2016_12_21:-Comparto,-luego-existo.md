@@ -16,10 +16,25 @@ TODO
 
 ## Descargas
 
+### Presentación
+
 | Fichero          |   Descripción  
 |------------------|----------------  
 | [2016-dic-21-El-pais-con-tu-futuro-Obijuan.odp](https://github.com/Obijuan/myslides/raw/master/2016-12-21-El-Pais-con-tu-Futuro-Comparto-luego-existo/2016-dic-21-El-pais-con-tu-futuro-Obijuan.odp)             |  Presentación. Formato LibreOffice
 | [2016-dic-21-El-pais-con-tu-futuro-Obijuan.pdf](https://github.com/Obijuan/myslides/raw/master/2016-12-21-El-Pais-con-tu-Futuro-Comparto-luego-existo/2016-dic-21-El-pais-con-tu-futuro-Obijuan.pdf) | Presentación. Formato PDF       
+
+### Tarjetas de apoyo
+
+Transcripción de la charla en 5 tarjetas, usadas durante los ensayos y en la propia charla. Imprimir en hojas tamaño Din A4 y cortar por la mitad, por la línea de puntos. Creadas con el programa libre [Inkscape](https://inkscape.org/es/)
+
+| Fichero  | Descripción|
+|----------|------------|
+| [tarjetas/tarjetas-1-4.svg](https://github.com/Obijuan/myslides/raw/master/2016-12-21-El-Pais-con-tu-Futuro-Comparto-luego-existo/tarjetas/tarjetas-1-4.svg)         | Tarjetas para transparencias 1-4. Formato **SVG**
+| [tarjetas-5-8.svg](https://github.com/Obijuan/myslides/raw/master/2016-12-21-El-Pais-con-tu-Futuro-Comparto-luego-existo/tarjetas/tarjetas-5-8.svg)         | Tarjetas para transparencias 5-8. Formato **SVG**
+| [tarjetas/tarjetas-9-10.svg](https://github.com/Obijuan/myslides/raw/master/2016-12-21-El-Pais-con-tu-Futuro-Comparto-luego-existo/tarjetas/tarjetas-9-10.svg)         | Tarjetas para transparencias 9-10. Formato **SVG**
+| []()         |
+| []()         |
+| []()         |
 
 ## Vídeo
 TODO
