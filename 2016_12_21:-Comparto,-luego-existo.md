@@ -18,8 +18,8 @@ TODO
 
 | Fichero          |   Descripción  
 |------------------|----------------  
-| []()             |  Presentación. Formato LibreOffice
-| []() | Presentación. Formato PDF       
+| [2016-dic-21-El-pais-con-tu-futuro-Obijuan.odp](https://github.com/Obijuan/myslides/raw/master/2016-12-21-El-Pais-con-tu-Futuro-Comparto-luego-existo/2016-dic-21-El-pais-con-tu-futuro-Obijuan.odp)             |  Presentación. Formato LibreOffice
+| [2016-dic-21-El-pais-con-tu-futuro-Obijuan.pdf](https://github.com/Obijuan/myslides/raw/master/2016-12-21-El-Pais-con-tu-Futuro-Comparto-luego-existo/2016-dic-21-El-pais-con-tu-futuro-Obijuan.pdf) | Presentación. Formato PDF       
 
 ## Vídeo
 TODO
