@@ -2,9 +2,9 @@
 
 ## Ficha
 * **Título**: Comparto, luego existo
-* **Repositorio**: []()
+* **Repositorio**: [2016-12-21-El-Pais-con-tu-Futuro-Comparto-luego-existo](https://github.com/Obijuan/myslides/tree/master/2016-12-21-El-Pais-con-tu-Futuro-Comparto-luego-existo)
 * [Transparencias en Slideshare]()
-* **Evento**: []()
+* **Evento**: [El Pais Con tu Futuro. 2016](http://elpaiscontufuturo.com/)
 * **Organización**: []()
 * **Lugar**: []()
 * **Ponente**: [Juan González Gómez](https://github.com/Obijuan)
