@@ -43,7 +43,7 @@ TODO
 
 ## Fotos
 
-* [Album de fotos en Google+]()
+* [Album de fotos en Google+](https://goo.gl/photos/4gsW3ofQ7weue2C56)
 
 | [[|width=400px]] | [[|width=400px]] |
 |--------|--------|
