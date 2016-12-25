@@ -56,7 +56,16 @@ TODO
 
 ## Más información
 
-TODO
+* [Sistema Operativo GNU/Linux](https://es.wikipedia.org/wiki/GNU/Linux)
+* [Software Libre](https://es.wikipedia.org/wiki/Software_libre)
+* [Hardware libre](https://es.wikipedia.org/wiki/Hardware_libre)
+* [Impresoras 3D libres](https://es.wikipedia.org/wiki/Proyecto_RepRap)
+* [FPGAs Libres](http://fpgawars.github.io/)
+* [Apuntes de sistemas digitales](http://www.iearobotics.com/personal/juan/docencia/apuntes-ssdd-0.3.7.pdf)
+* [Robots modulares](http://www.iearobotics.com/wiki/index.php?title=Juan_Gonzalez:Tesis)
+* [Modular Snake Robots](http://www.iearobotics.com/wiki/index.php?title=2011-03-08:Saudi_Arabia:_Modular_Snake_Robots). Charla en Arabia Saudi
+* [Training on Modular Robots](http://www.iearobotics.com/wiki/index.php?title=Training_on_modular_robots:_Saudi-arabia_March-5th-2011). Arabaia Saudí
+* [Video del robot gusano construido en Arabia Saudí](https://www.youtube.com/watch?v=7D81t_ITMY0)
 
 ## Créditos
 
