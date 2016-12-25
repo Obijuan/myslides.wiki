@@ -35,6 +35,7 @@ TODO
 # Aparición en Medios
 
 * [Vuelve el Pais con tu Futuro](http://elpaiscontufuturo.com/vuelve-pais-futuro/)
+* [Arranca la II edición de el Pais con tu Futuro](http://www.prisa.com/es/noticias/noticias-1/arranca-la-ii-edicion-de-el-pais-con-tu-futuro)
 
 ## Más información
 
