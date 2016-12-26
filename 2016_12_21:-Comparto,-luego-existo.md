@@ -29,6 +29,8 @@ Robótica, tecnologías libres, patrimonio tecnológico de la humanidad, la impo
 
 Transcripción de la charla en 5 tarjetas, usadas durante los ensayos y en la propia charla. Imprimir en hojas tamaño Din A4 y cortar por la mitad, por la línea de puntos. Creadas con el programa libre [Inkscape](https://inkscape.org/es/)
 
+![](https://github.com/Obijuan/myslides/raw/master/2016-12-21-El-Pais-con-tu-Futuro-Comparto-luego-existo/wiki/comparto-existo-foto-01.jpg)
+
 | Fichero  | Descripción|
 |----------|------------|
 | [tarjetas-1-4.svg](https://github.com/Obijuan/myslides/raw/master/2016-12-21-El-Pais-con-tu-Futuro-Comparto-luego-existo/tarjetas/tarjetas-1-4.svg)         | Tarjetas para transparencias 1-4. Formato **SVG**
