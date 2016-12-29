@@ -1,4 +1,4 @@
-![]()
+![](https://github.com/Obijuan/myslides/raw/master/2016-12-21-El-Pais-con-tu-Futuro-Comparto-luego-existo/wiki/comparto-existo-foto-02.jpg)
 
 ## Ficha
 * **Título**: Comparto, luego existo
@@ -47,7 +47,7 @@ TODO
 
 * [Album de fotos en Google+](https://goo.gl/photos/4gsW3ofQ7weue2C56)
 
-| [[|width=400px]] | [[|width=400px]] |
+| [[https://github.com/Obijuan/myslides/raw/master/2016-12-21-El-Pais-con-tu-Futuro-Comparto-luego-existo/wiki/comparto-existo-foto-03.jpg|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2016-12-21-El-Pais-con-tu-Futuro-Comparto-luego-existo/wiki/comparto-existo-foto-04.jpg|width=400px]] |
 |--------|--------|
 | [[|width=400px]] | [[|width=400px]]  |
 
