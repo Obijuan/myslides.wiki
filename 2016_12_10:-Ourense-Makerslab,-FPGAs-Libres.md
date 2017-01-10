@@ -35,11 +35,14 @@ _Las FPGAs son chips “en blanco” en los que podemos meter cualquier circuito
 | [2016-12-10-Ourense-Makerslab-fpgas-libres.odp](https://github.com/Obijuan/myslides/raw/master/2016-12-10-Ourense-Makerslab-FPGAs-Libres/2016-12-10-Ourense-Makerslab-fpgas-libres.odp)             |  Presentación. Formato LibreOffice
 | [2016-12-10-Ourense-Makerslab-fpgas-libres.pdf](https://github.com/Obijuan/myslides/raw/master/2016-12-10-Ourense-Makerslab-FPGAs-Libres/2016-12-10-Ourense-Makerslab-fpgas-libres.pdf) | Presentación. Formato PDF       
 
-## Vídeo
+## Vídeos
+
+* Vídeo de la charla "FPGAs Libres"
+[![Click to see the youtube video](http://img.youtube.com/vi/P9CVr2n7DPs/0.jpg)](https://www.youtube.com/watch?v=P9CVr2n7DPs)
 
 * Vídeo Resumen de la **Ourense MakersLab 2016**, en youtube:
 
-[![Click to see the youtube video](http://img.youtube.com/vi/P9CVr2n7DPs/0.jpg)](https://www.youtube.com/watch?v=P9CVr2n7DPs)
+[![Click to see the youtube video](http://img.youtube.com/vi/1E76Rr3cxnw/0.jpg)](https://www.youtube.com/watch?v=1E76Rr3cxnw)
 
 ## Fotos
 
