@@ -38,11 +38,11 @@ _Las FPGAs son chips “en blanco” en los que podemos meter cualquier circuito
 ## Vídeos
 
 * Vídeo de la charla "FPGAs Libres"
-[![Click to see the youtube video](http://img.youtube.com/vi/P9CVr2n7DPs/0.jpg)](https://www.youtube.com/watch?v=P9CVr2n7DPs)
+[![Click to see the youtube video](http://img.youtube.com/vi/1E76Rr3cxnw/0.jpg)](https://www.youtube.com/watch?v=1E76Rr3cxnw)
 
 * Vídeo Resumen de la **Ourense MakersLab 2016**, en youtube:
+[![Click to see the youtube video](http://img.youtube.com/vi/P9CVr2n7DPs/0.jpg)](https://www.youtube.com/watch?v=P9CVr2n7DPs)
 
-[![Click to see the youtube video](http://img.youtube.com/vi/1E76Rr3cxnw/0.jpg)](https://www.youtube.com/watch?v=1E76Rr3cxnw)
 
 ## Fotos
 
