@@ -40,10 +40,16 @@ Transcripción de la charla en 5 tarjetas, usadas durante los ensayos y en la pr
 | [tarjetas-5-8.pdf](https://github.com/Obijuan/myslides/raw/master/2016-12-21-El-Pais-con-tu-Futuro-Comparto-luego-existo/tarjetas/tarjetas-5-8.pdf)         | Tarjetas para transparencias 5-8. Formato **PDF**
 | [tarjetas-9-10.pdf](https://github.com/Obijuan/myslides/raw/master/2016-12-21-El-Pais-con-tu-Futuro-Comparto-luego-existo/tarjetas/tarjetas-9-10.pdf)        | Tarjetas apra transparencias 9-19. Formato **PDF**
 
-## Vídeo
-Vídeo resumen del evento: https://www.youtube.com/watch?v=ykXtKCedjEg
+## Vídeos
 
-Vídeo de la charla: "Comparto luego existo": https://www.youtube.com/watch?v=_IZxewoggEU
+Haz Click en la imagen para ver el vídeo:
+
+[![Click to see the youtube video](http://img.youtube.com/vi/_IZxewoggEU/0.jpg)](https://www.youtube.com/watch?v=_IZxewoggEU)
+
+Vídeo resumen del evento: 
+
+[![Click to see the youtube video](http://img.youtube.com/vi/ykXtKCedjEg/0.jpg)](https://www.youtube.com/watch?v=ykXtKCedjEg)
+
 
 ## Fotos
 
