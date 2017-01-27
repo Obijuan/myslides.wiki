@@ -41,7 +41,9 @@ Transcripción de la charla en 5 tarjetas, usadas durante los ensayos y en la pr
 | [tarjetas-9-10.pdf](https://github.com/Obijuan/myslides/raw/master/2016-12-21-El-Pais-con-tu-Futuro-Comparto-luego-existo/tarjetas/tarjetas-9-10.pdf)        | Tarjetas apra transparencias 9-19. Formato **PDF**
 
 ## Vídeo
-TODO
+Vídeo resumen del evento: https://www.youtube.com/watch?v=ykXtKCedjEg
+
+
 
 ## Fotos
 
