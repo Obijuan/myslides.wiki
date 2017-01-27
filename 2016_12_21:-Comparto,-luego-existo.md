@@ -11,10 +11,11 @@
 
 * **Duración**: 10 minutos exactos
 * **Fecha**: 21 de Diciembre de 2016
+* **Audiencia**: Jóvenes de 17 años, que necesitan inspiranción para encontrar un futuro laboral
 
 ## Resumen
 
-Robótica, tecnologías libres, patrimonio tecnológico de la humanidad, la importancia de compartir...
+Relato de mi experiencia personal compartiendo el conocimiento. Robótica. Tecnologías libres. Patrimonio tecnológico de la humanidad. Compartiendo puedes cambiar un poquito el mundo
 
 ## Descargas
 
