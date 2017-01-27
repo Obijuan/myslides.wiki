@@ -43,7 +43,7 @@ Transcripción de la charla en 5 tarjetas, usadas durante los ensayos y en la pr
 ## Vídeo
 Vídeo resumen del evento: https://www.youtube.com/watch?v=ykXtKCedjEg
 
-
+Vídeo de la charla: "Comparto luego existo": https://www.youtube.com/watch?v=_IZxewoggEU
 
 ## Fotos
 
