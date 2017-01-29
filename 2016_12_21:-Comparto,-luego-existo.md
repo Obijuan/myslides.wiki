@@ -43,13 +43,15 @@ Transcripción de la charla en 5 tarjetas, usadas durante los ensayos y en la pr
 
 ## Vídeos
 
-Haz Click en la imagen para ver el vídeo:
+Haz **Click** en la imagen para **ver el vídeo**:
 
-[![Click to see the youtube video](http://img.youtube.com/vi/_IZxewoggEU/0.jpg)](https://www.youtube.com/watch?v=_IZxewoggEU)
+[![Click to see the youtube video](http://img.youtube.com/vi/vI88Za3Pt5g/0.jpg)](https://www.youtube.com/watch?v=vI88Za3Pt5g)
 
-Vídeo resumen del evento: 
+**Vídeo resumen del evento**: 
 
 [![Click to see the youtube video](http://img.youtube.com/vi/ykXtKCedjEg/0.jpg)](https://www.youtube.com/watch?v=ykXtKCedjEg)
+
+[Vídeo en el canal de El País con tu futuro](https://www.youtube.com/watch?v=_IZxewoggEU)
 
 
 ## Fotos
