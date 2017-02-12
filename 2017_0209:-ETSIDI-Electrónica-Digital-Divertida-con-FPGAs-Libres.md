@@ -4,14 +4,12 @@
 * **Título**: Electrónica Digital divertida con FPGAs libres
 * **Repositorio**: [2017-02-09-Electronica-digital-divertida-con-FPGAs-libres-UPM](https://github.com/Obijuan/myslides/tree/master/2017-02-09-Electronica-digital-divertida-con-FPGAs-libres-UPM)
 * **Demos**: [Todas las fuentes de las demostraciones](https://github.com/Obijuan/myslides/tree/master/2017-02-09-Electronica-digital-divertida-con-FPGAs-libres-UPM/demos), en el repo
-* [Transparencias en Slideshare]()
-* **Evento**: []()
-* **Organización**: []()
-* **Lugar**: []()
+* [Transparencias en Slideshare](http://es.slideshare.net/obijuan_cube/electrnica-digital-divertica-con-fpgas-libres)
+* **Lugar**: [Escuela Técnica Superior de Ingeniería y Diseño Industrial, UPM](http://www.etsidi.upm.es/ETSIDI)
 * **Ponente**: [Juan González Gómez](https://github.com/Obijuan)
 * **Duración**: 50min + preguntas
 * **Fecha**:  09 de Febrero de 2017
-* **Destacado**: 
+* **Destacado**: Esta ha sido la primera charla relacionada con FPGAs Libres y electrónica digital accesible dada en España. Es la primera vez que se muestra el Icestudio 0.3-Beta3 en público
 
 ## Resumen
 
