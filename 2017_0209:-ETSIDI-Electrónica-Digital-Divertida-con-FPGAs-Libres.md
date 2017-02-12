@@ -33,6 +33,7 @@ La **electrónica digital** es la **base tecnológica** del mundo digital en el 
 | [[https://github.com/Obijuan/myslides/raw/master/2017-02-09-Electronica-digital-divertida-con-FPGAs-libres-UPM/wiki/picture-03.jpg|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2017-02-09-Electronica-digital-divertida-con-FPGAs-libres-UPM/wiki/picture-04.jpg|width=400px]] |
 
 ## Más información
+* [App Circuit Scramble](https://play.google.com/store/apps/details?id=com.Suborbital.CircuitScramble&hl=es_419)
 
 * [FPGAs ICE40 de Lattice](http://www.latticesemi.com/Products/FPGAandCPLD/iCE40.aspx)
 * [Proyecto Icestorm](http://www.clifford.at/icestorm/)
