@@ -6,6 +6,7 @@
 * **Demos**: [Todas las fuentes de las demostraciones](https://github.com/Obijuan/myslides/tree/master/2017-02-09-Electronica-digital-divertida-con-FPGAs-libres-UPM/demos), en el repo
 * [Transparencias en Slideshare](http://es.slideshare.net/obijuan_cube/electrnica-digital-divertica-con-fpgas-libres)
 * **Lugar**: [Escuela Técnica Superior de Ingeniería y Diseño Industrial, UPM](http://www.etsidi.upm.es/ETSIDI)
+* **Organización**: [Alberto Brunete](http://www.ieef.upm.es/joomla/index.php/webmaster/webmaster2/17-personal/personal-docente/145-alberto-brunete) y [Miguel Hernando](http://www.elai.upm.es/joomla/index.php/webmaster/17-personal/personal-docente/57-webmaster)
 * **Ponente**: [Juan González Gómez](https://github.com/Obijuan)
 * **Duración**: 50min + preguntas
 * **Fecha**:  09 de Febrero de 2017
