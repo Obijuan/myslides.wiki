@@ -33,6 +33,27 @@ La **electrónica digital** es la **base tecnológica** del mundo digital en el 
 |--------|--------|
 | [[https://github.com/Obijuan/myslides/raw/master/2017-02-09-Electronica-digital-divertida-con-FPGAs-libres-UPM/wiki/picture-03.jpg|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2017-02-09-Electronica-digital-divertida-con-FPGAs-libres-UPM/wiki/picture-04.jpg|width=400px]] |
 
+## Probando los ejemplos
+
+Para probar los ejemplos mostrados en la charla, hay que **seguir los siguientes pasos**:
+
+* Instalar Icestudio **0.3-Beta3** o superior
+
+* Descargar esta colección: [ETSIDI-UPM-2017-02-09.zip](https://github.com/Obijuan/myslides/raw/master/2017-02-09-Electronica-digital-divertida-con-FPGAs-libres-UPM/demos/Colletion-examples/ETSIDI-UPM-2017-02-09.zip)
+
+* Abrir Icestudio
+
+* **Añadir la colección a Icestudio**: Ir a la opción Herramientas/Colecciones/Añadir. Seleccionar el archivo descargado previamente (ETSIDI-UPM-2017-02-09.zip)
+
+* **Seleccionar la colección ETSIDI-UPM-2017-02-09**: Ir a la opción Select/Collection/ETSIDI-UPM-2017-02-09
+
+Pantallazo
+
+** **Cargar el primer ejemplo**: Ir a Archivos/Ejemplos/01-ledon
+
+Pantallazo
+
+
 ## Más información
 * [App Circuit Scramble](https://play.google.com/store/apps/details?id=com.Suborbital.CircuitScramble&hl=es_419)
 * [Tarjeta Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki)
