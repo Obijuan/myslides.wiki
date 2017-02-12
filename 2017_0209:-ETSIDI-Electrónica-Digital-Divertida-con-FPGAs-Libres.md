@@ -41,18 +41,16 @@ La **electrónica digital** es la **base tecnológica** del mundo digital en el 
 * [Alhambra LED](https://github.com/FPGAwars/alhambra-led/wiki). Periférico con led para la Icezum Alhambra
 * [Soporte para Servo Futaba 3003](https://github.com/Obijuan/3D-parts/wiki/Soporte-para-servo-Futaba-3003)
 * [Puntero para Servo Futaba 3003](https://github.com/Obijuan/3D-parts/wiki/Puntero-para-Servo-Futaba-3003)
-
+* [Alhambra Button](https://github.com/PCBPrints/Alhambra-button/wiki). Periférico con pulsador para la Icezum Alhambra
+* [APIO-ide](https://github.com/FPGAwars/apio-ide)
+* [APIO](https://github.com/FPGAwars/apio)
 * [FPGAs ICE40 de Lattice](http://www.latticesemi.com/Products/FPGAandCPLD/iCE40.aspx)
 * [Proyecto Icestorm](http://www.clifford.at/icestorm/)
 * [Repo github del icestorm](https://github.com/cliffordwolf/icestorm)
-* [APIO](https://github.com/FPGAwars/apio)
-* [APIO-ide](https://github.com/FPGAwars/apio-ide)
-
 * [Lattice_iCE40 para Platformio](http://platformio.org/platforms/lattice_ice40)
 * [Tarjeta entrenadora Icestick](http://www.latticesemi.com/icestick)
 * [Tarjeta entrenadora Go-board](https://www.nandland.com/blog/go-board-introduction.html)
 * [Tarjeta Entrenadora iCE40-HX8K Beakout Board](http://www.latticesemi.com/en/Products/DevelopmentBoardsAndKits/iCE40HX8KBreakoutBoard.aspx)
-
 * [Tarjeta Entrenadora Icoboard](http://icoboard.org/icoboard-1-0.html)
 * [Tarjeta Entrenadora Mystorm](https://folknologylabs.wordpress.com/2016/08/17/the-lull-before-the-storm/)
 * [Tarjeta entrenadora iCE40HX1K-EVB (Olimex)](http://iCE40HX1K-EVB/)
@@ -61,7 +59,7 @@ La **electrónica digital** es la **base tecnológica** del mundo digital en el 
 * [Tutorial: Diseño digital para FPGAs, con herramientas libres](https://github.com/Obijuan/open-fpga-verilog-tutorial/wiki)
 * [ACC: Apollo CPU Core](https://github.com/Obijuan/ACC/wiki)
 * [Procesador educativo: Simplez-F](https://github.com/Obijuan/simplez-fpga/wiki/Procesador-SIMPLEZ-F)
-* [Soporte para la Icezum Alhambra](https://github.com/DiegoLale/FPGA_soporte), por Diego Lale
+
 
 ## Créditos
 * Proyecto Icestorm, por [Clifford Wolf](https://github.com/cliffordwolf)
