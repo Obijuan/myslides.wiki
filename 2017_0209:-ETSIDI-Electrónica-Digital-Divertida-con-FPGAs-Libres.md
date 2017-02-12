@@ -34,18 +34,25 @@ La **electrónica digital** es la **base tecnológica** del mundo digital en el 
 
 ## Más información
 * [App Circuit Scramble](https://play.google.com/store/apps/details?id=com.Suborbital.CircuitScramble&hl=es_419)
+* [Tarjeta Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki)
+* [Icestudio](https://github.com/FPGAwars/icestudio)
+* [Biblioteca de piezas de FreeCAD](https://github.com/FreeCAD/FreeCAD-library)
+* [Soporte Imprimible para Icezum Alhambra](https://github.com/FPGAwars/Icezum-Alhambra-3D-support/wiki)
+* [Alhambra LED](https://github.com/FPGAwars/alhambra-led/wiki). Periférico con led para la Icezum Alhambra
+* [Soporte para Servo Futaba 3003](https://github.com/Obijuan/3D-parts/wiki/Soporte-para-servo-Futaba-3003)
+* [Puntero para Servo Futaba 3003](https://github.com/Obijuan/3D-parts/wiki/Puntero-para-Servo-Futaba-3003)
 
 * [FPGAs ICE40 de Lattice](http://www.latticesemi.com/Products/FPGAandCPLD/iCE40.aspx)
 * [Proyecto Icestorm](http://www.clifford.at/icestorm/)
 * [Repo github del icestorm](https://github.com/cliffordwolf/icestorm)
 * [APIO](https://github.com/FPGAwars/apio)
 * [APIO-ide](https://github.com/FPGAwars/apio-ide)
-* [Icestudio](https://github.com/FPGAwars/icestudio)
+
 * [Lattice_iCE40 para Platformio](http://platformio.org/platforms/lattice_ice40)
 * [Tarjeta entrenadora Icestick](http://www.latticesemi.com/icestick)
 * [Tarjeta entrenadora Go-board](https://www.nandland.com/blog/go-board-introduction.html)
 * [Tarjeta Entrenadora iCE40-HX8K Beakout Board](http://www.latticesemi.com/en/Products/DevelopmentBoardsAndKits/iCE40HX8KBreakoutBoard.aspx)
-* [Tarjeta Entrenadora Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki)
+
 * [Tarjeta Entrenadora Icoboard](http://icoboard.org/icoboard-1-0.html)
 * [Tarjeta Entrenadora Mystorm](https://folknologylabs.wordpress.com/2016/08/17/the-lull-before-the-storm/)
 * [Tarjeta entrenadora iCE40HX1K-EVB (Olimex)](http://iCE40HX1K-EVB/)
