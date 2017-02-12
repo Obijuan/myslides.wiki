@@ -49,7 +49,7 @@ Para probar los ejemplos mostrados en la charla, hay que **seguir los siguientes
 
 Pantallazo
 
-** **Cargar el primer ejemplo**: Ir a Archivos/Ejemplos/01-ledon
+* **Cargar el primer ejemplo**: Ir a Archivos/Ejemplos/01-ledon
 
 Pantallazo
 
