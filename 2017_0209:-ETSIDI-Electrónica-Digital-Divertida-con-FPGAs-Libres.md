@@ -22,7 +22,8 @@ La **electrónica digital** es la **base tecnológica** del mundo digital en el 
 | Fichero          |   Descripción  
 |------------------|----------------  
 | [2017-02-09-UPM-embajadores-E-digital-divertida-FPGAs-libres.odp](https://github.com/Obijuan/myslides/raw/master/2017-02-09-Electronica-digital-divertida-con-FPGAs-libres-UPM/2017-02-09-UPM-embajadores-E-digital-divertida-FPGAs-libres.odp)             |  Presentación. Formato LibreOffice
-| [2017-02-09-UPM-embajadores-E-digital-divertida-FPGAs-libres.pdf](https://github.com/Obijuan/myslides/raw/master/2017-02-09-Electronica-digital-divertida-con-FPGAs-libres-UPM/2017-02-09-UPM-embajadores-E-digital-divertida-FPGAs-libres.pdf) | Presentación. Formato PDF       
+| [2017-02-09-UPM-embajadores-E-digital-divertida-FPGAs-libres.pdf](https://github.com/Obijuan/myslides/raw/master/2017-02-09-Electronica-digital-divertida-con-FPGAs-libres-UPM/2017-02-09-UPM-embajadores-E-digital-divertida-FPGAs-libres.pdf) | Presentación. Formato PDF    
+| [ETSIDI-UPM-2017-02-09.zip](https://github.com/Obijuan/myslides/raw/master/2017-02-09-Electronica-digital-divertida-con-FPGAs-libres-UPM/demos/Colletion-examples/ETSIDI-UPM-2017-02-09.zip)   | Colección para Icestudio 0.3-beta3 con todos los ejemplos y bloques usados en la charla
 
 ## Fotos
 
