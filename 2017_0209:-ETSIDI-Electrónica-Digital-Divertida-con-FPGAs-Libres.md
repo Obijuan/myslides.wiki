@@ -28,9 +28,9 @@ La **electrónica digital** es la **base tecnológica** del mundo digital en el 
 
 * [Album de fotos en Google+](https://goo.gl/photos/yAk5Z6zbtDW4pSMe9)
 
-| [[|width=400px]] | [[|width=400px]] |
+| [[https://github.com/Obijuan/myslides/raw/master/2017-02-09-Electronica-digital-divertida-con-FPGAs-libres-UPM/wiki/picture-02.jpg|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2017-02-09-Electronica-digital-divertida-con-FPGAs-libres-UPM/wiki/picture-01.jpg|width=400px]] |
 |--------|--------|
-| [[|width=400px]] | [[|width=400px]] |
+| [[https://github.com/Obijuan/myslides/raw/master/2017-02-09-Electronica-digital-divertida-con-FPGAs-libres-UPM/wiki/picture-03.jpg|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2017-02-09-Electronica-digital-divertida-con-FPGAs-libres-UPM/wiki/picture-04.jpg|width=400px]] |
 
 ## Más información
 
