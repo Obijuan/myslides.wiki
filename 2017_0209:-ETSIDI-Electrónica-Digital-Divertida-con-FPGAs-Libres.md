@@ -24,9 +24,6 @@ La **electrónica digital** es la **base tecnológica** del mundo digital en el 
 | [2017-02-09-UPM-embajadores-E-digital-divertida-FPGAs-libres.odp](https://github.com/Obijuan/myslides/raw/master/2017-02-09-Electronica-digital-divertida-con-FPGAs-libres-UPM/2017-02-09-UPM-embajadores-E-digital-divertida-FPGAs-libres.odp)             |  Presentación. Formato LibreOffice
 | [2017-02-09-UPM-embajadores-E-digital-divertida-FPGAs-libres.pdf](https://github.com/Obijuan/myslides/raw/master/2017-02-09-Electronica-digital-divertida-con-FPGAs-libres-UPM/2017-02-09-UPM-embajadores-E-digital-divertida-FPGAs-libres.pdf) | Presentación. Formato PDF       
 
-## Vídeos
-
-
 ## Fotos
 
 * [Album de fotos en Google+](https://goo.gl/photos/yAk5Z6zbtDW4pSMe9)
