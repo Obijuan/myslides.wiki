@@ -2,6 +2,8 @@
 
 # Mis presentaciones
 
+* **2017/Feb/09**: "Electrónica Digital Divertida con FPGAs Libres". Escuela Técnica Superior de Ingeniería y Diseño Industrial (ETSIDI) UPM. Madrid. ([Más información](https://github.com/Obijuan/myslides/wiki/2017_0209:-ETSIDI-Electr%C3%B3nica-Digital-Divertida-con-FPGAs-Libres))
+
 * **2016/Dic/21**: "Comparto, luego existo". El Pais con tu Futuro. Kinépolis Madrid. Sala 25 ([Más información](https://github.com/Obijuan/myslides/wiki/2016_12_21:-Comparto,-luego-existo))
 
 * **2016/Dic/10**: "FPGAs Libres". Ourense MakersLab. La Molinera ([Más información](https://github.com/Obijuan/myslides/wiki/2016_12_10:-Ourense-Makerslab,-FPGAs-Libres))
