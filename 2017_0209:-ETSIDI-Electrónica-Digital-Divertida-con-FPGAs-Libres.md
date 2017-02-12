@@ -47,12 +47,13 @@ Para probar los ejemplos mostrados en la charla, hay que **seguir los siguientes
 
 * **Seleccionar la colección ETSIDI-UPM-2017-02-09**: Ir a la opción Select/Collection/ETSIDI-UPM-2017-02-09
 
-![](https://github.com/Obijuan/myslides/raw/master/2017-02-09-Electronica-digital-divertida-con-FPGAs-libres-UPM/wiki/icestudio-01.png)
-
 * **Cargar el primer ejemplo**: Ir a Archivos/Ejemplos/01-ledon
 
-![](https://github.com/Obijuan/myslides/raw/master/2017-02-09-Electronica-digital-divertida-con-FPGAs-libres-UPM/wiki/icestudio-02.png)
+![](https://github.com/Obijuan/myslides/raw/master/2017-02-09-Electronica-digital-divertida-con-FPGAs-libres-UPM/wiki/icestudio-01.png)
 
+* **¡Ejemplo listo!**
+
+![](https://github.com/Obijuan/myslides/raw/master/2017-02-09-Electronica-digital-divertida-con-FPGAs-libres-UPM/wiki/icestudio-02.png)
 
 ## Más información
 * [App Circuit Scramble](https://play.google.com/store/apps/details?id=com.Suborbital.CircuitScramble&hl=es_419)
