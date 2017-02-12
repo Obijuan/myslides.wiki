@@ -70,6 +70,7 @@ La **electrónica digital** es la **base tecnológica** del mundo digital en el 
 
 
 ## Agradecimientos
+* [Alberto Brunete](http://www.ieef.upm.es/joomla/index.php/webmaster/webmaster2/17-personal/personal-docente/145-alberto-brunete) y [Miguel Hernando](http://www.elai.upm.es/joomla/index.php/webmaster/17-personal/personal-docente/57-webmaster), profesores en la ETS de Ingeniería y Diseño Industrial por invitarme a dar la charla y organizarlo todo. ¡Muchísimas gracias!
 
 
 
