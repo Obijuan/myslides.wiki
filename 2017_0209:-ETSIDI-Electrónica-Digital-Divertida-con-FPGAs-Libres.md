@@ -2,7 +2,7 @@
 
 ## Ficha
 * **Título**: Electrónica Digital divertida con FPGAs libres
-* **Repositorio**: []()
+* **Repositorio**: [https://github.com/Obijuan/myslides/tree/master/2017-02-09-Electronica-digital-divertida-con-FPGAs-libres-UPM](https://github.com/Obijuan/myslides/tree/master/2017-02-09-Electronica-digital-divertida-con-FPGAs-libres-UPM)
 * **Demos**: [](), en el repo
 * [Transparencias en Slideshare]()
 * **Evento**: []()
