@@ -2,6 +2,8 @@
 
 # Mis presentaciones
 
+* **2017/Feb/24**: "Diseño Hardware con FPGAs libres". IV Jornadas de Informática. Universidad de Almería (UAL) ([Más información](https://github.com/Obijuan/myslides/wiki/2017-02-24:-UAL-Dise%C3%B1o-Hardware-con-FPGAs-libres))
+
 * **2017/Feb/09**: "Electrónica Digital Divertida con FPGAs Libres". Escuela Técnica Superior de Ingeniería y Diseño Industrial (ETSIDI) UPM. Madrid. ([Más información](https://github.com/Obijuan/myslides/wiki/2017_0209:-ETSIDI-Electr%C3%B3nica-Digital-Divertida-con-FPGAs-Libres))
 
 * **2016/Dic/21**: "Comparto, luego existo". El Pais con tu Futuro. Kinépolis Madrid. Sala 25 ([Más información](https://github.com/Obijuan/myslides/wiki/2016_12_21:-Comparto,-luego-existo))
