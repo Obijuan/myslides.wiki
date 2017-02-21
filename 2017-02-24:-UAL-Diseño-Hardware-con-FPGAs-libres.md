@@ -2,7 +2,7 @@
 
 ## Ficha
 * **Título**: Diseño Hardware con FPGAs Libres
-* **Repositorio**: [2017-02-24-Dise%C3%B1o-hardware-con-FPGAs-libres-UAL](https://github.com/Obijuan/myslides/tree/master/2017-02-24-Dise%C3%B1o-hardware-con-FPGAs-libres-UAL)
+* **Repositorio**: [2017-02-24-Diseño-hardware-con-FPGAs-libres-UAL](https://github.com/Obijuan/myslides/tree/master/2017-02-24-Dise%C3%B1o-hardware-con-FPGAs-libres-UAL)
 * **Demos**: 
 * [Transparencias en Slideshare]()
 * **Lugar**: []()
