@@ -12,4 +12,18 @@
 * **Fecha**:  24 de Febrero de 2017
 * **Destacado**: 
 
+## Resumen
+
+La **electrónica digital** es la **base tecnológica** del mundo digital en el que vivimos. Con ella se diseñan todos los procesadores, controladores y demás chips digitales con los que se construyen dispositivos como móviles, ordenadores, televisiones, tablets, etc. A pesar de basarse en unos principios simples y fáciles de entender por cualquier persona, **la electrónica digital es poco accesible para el público no técnico**. ¿Sería posible que los niños y los no electrónicos pudiesen diseñar circuitos digitales? En esta charla se hace una demostración del uso de la herramienta libre **Icestudio**, que permite hacer circuitos digitales fácilmente, que se implementan en la placa con FPGA **Icezum Alhambra**. Todo ello es gracias a que por primera vez en 30 años disponemos de **FPGAs libres**
+
+
+## Descargas
+
+| Fichero          |   Descripción  
+|------------------|----------------  
+| [2017-02-24-UAL-Diseno-hw-FPGAs-libres.odp](https://github.com/Obijuan/myslides/raw/master/2017-02-24-Dise%C3%B1o-hardware-con-FPGAs-libres-UAL/2017-02-24-UAL-Diseno-hw-FPGAs-libres.odp)             |  Presentación. Formato LibreOffice
+| [2017-02-24-UAL-Diseno-hw-FPGAs-libres.pdf](https://github.com/Obijuan/myslides/raw/master/2017-02-24-Dise%C3%B1o-hardware-con-FPGAs-libres-UAL/2017-02-24-UAL-Diseno-hw-FPGAs-libres.pdf) | Presentación. Formato PDF    
+| [Charla-UAL-coleccion.zip](https://github.com/Obijuan/myslides/raw/master/2017-02-24-Dise%C3%B1o-hardware-con-FPGAs-libres-UAL/demos/Charla-UAL-coleccion.zip)   | Colección para Icestudio 0.3-beta3 con todos los ejemplos y bloques usados en la charla
+
+
 TODO
