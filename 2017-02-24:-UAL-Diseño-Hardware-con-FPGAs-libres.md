@@ -5,7 +5,8 @@
 * **Repositorio**: [2017-02-24-Diseño-hardware-con-FPGAs-libres-UAL](https://github.com/Obijuan/myslides/tree/master/2017-02-24-Dise%C3%B1o-hardware-con-FPGAs-libres-UAL)
 * **Demos**: [Todas las fuentes de las demostraciones](https://github.com/Obijuan/myslides/tree/master/2017-02-24-Dise%C3%B1o-hardware-con-FPGAs-libres-UAL/demos), en el repo
 * [Transparencias en Slideshare](https://es.slideshare.net/obijuan_cube/diseo-hardware-con-fpgas-libres)
-* **Lugar**: [Universidad de Almería](http://www.ual.es/)
+* **Evento**: IV Jornadas de Informática de la Universidad de Almería
+* **Lugar**: Escuela Superior de Ingeniería, [Universidad de Almería](http://www.ual.es/)
 * **Organización**: [Departamento de Informática](http://cms.ual.es/UAL/universidad/departamentos/informatica/index.htm) y [HackLab Almería](http://hacklabalmeria.net/actividades/2016/02/15/semana-informatica-UAL.html)
 * **Ponente**: [Juan González Gómez](https://github.com/Obijuan)
 * **Duración**: 40min + preguntas
