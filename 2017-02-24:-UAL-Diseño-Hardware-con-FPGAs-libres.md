@@ -33,8 +33,6 @@ La **electrónica digital** es la **base tecnológica** del mundo digital en el 
 |--------|--------|
 | [[https://github.com/Obijuan/myslides/raw/master/2017-02-24-Dise%C3%B1o-hardware-con-FPGAs-libres-UAL/wiki/IV-jornadas-informatica-UAL-07.jpg|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2017-02-24-Dise%C3%B1o-hardware-con-FPGAs-libres-UAL/wiki/IV-jornadas-informatica-UAL-06.jpg|width=400px]] |
 | [[https://github.com/Obijuan/myslides/raw/master/2017-02-24-Dise%C3%B1o-hardware-con-FPGAs-libres-UAL/wiki/IV-jornadas-informatica-UAL-05.jpg|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2017-02-24-Dise%C3%B1o-hardware-con-FPGAs-libres-UAL/wiki/IV-jornadas-informatica-UAL-04.jpg|width=400px]] |
-| [[|width=400px]] | [[|width=400px]] |
-| [[|width=400px]] | [[|width=400px]] |
 
 ## Probando los ejemplos
 
@@ -42,17 +40,17 @@ Para probar los ejemplos mostrados en la charla, hay que **seguir los siguientes
 
 * Instalar Icestudio **0.3-Beta3** o superior
 
-* Descargar esta colección: []()
+* Descargar esta colección: [Charla-UAL-coleccion.zip](https://github.com/Obijuan/myslides/raw/master/2017-02-24-Dise%C3%B1o-hardware-con-FPGAs-libres-UAL/demos/Charla-UAL-coleccion.zip)
 
 * Abrir Icestudio
 
-* **Añadir la colección a Icestudio**: Ir a la opción Herramientas/Colecciones/Añadir. Seleccionar el archivo descargado previamente (xxx)
+* **Añadir la colección a Icestudio**: Ir a la opción **Herramientas/Colecciones/Añadir**. Seleccionar el archivo descargado previamente (Charla-UAL-coleccion.zip)
 
-* **Seleccionar la colección xxx**: Ir a la opción Select/Collection/xxxx
+* **Seleccionar la colección Charla-UAL**: Ir a la opción Select/Collection/Charla-UAL
 
-* **Cargar el primer ejemplo**: Ir a Archivos/Ejemplos/xxxxx
+* **Abrir el primer ejemplo**: Ir a Archivos/Ejemplos/01_ledon
 
-* **¡Ejemplo listo!**
+* **¡Ejemplo listo para cargar en la Icezum Alhambra!**
 
 ## Más información
 * [App Circuit Scramble](https://play.google.com/store/apps/details?id=com.Suborbital.CircuitScramble&hl=es_419)
@@ -92,7 +90,12 @@ Para probar los ejemplos mostrados en la charla, hay que **seguir los siguientes
 
 
 ## Agradecimientos
-* 
+* Al **Departamento de Informática de la Universidad de Almería** por la organización de las jornadas e invitarnos a participar en ellas. ¡Muchas gracias!
+* A **Manuel Torres Gil**, Director del departamento de Informática, por su invitación a participar en ellas. ¡Muchas gracias!
+* A **Ester Martín**, Profesora del Deptartamento de Informática, por toda su ayuda en la organización del taller. ¡Muchas gracias!
+* A **Ismael Olea**, del [HackLab Almería](http://hacklabalmeria.net/), por toda su ayuda en el taller, en la gestión de las jornadas y sacarnos por Almería a tomar tapas :-)  ¡Muchas gracias!
+* A **Jesús Marín**, Presidente de Unia, por toda su ayuda y su propuesta para que diésemos la charla y el taller de FPGAs libres. ¡Muchas gracias!
+
 
 
 
