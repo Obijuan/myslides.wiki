@@ -29,8 +29,11 @@ La **electrónica digital** es la **base tecnológica** del mundo digital en el 
 
 * [Album de fotos en Google+](https://goo.gl/photos/LSQAvoTfUrgzABV98)
 
-| [[|width=400px]] | [[|width=400px]] |
+| [[https://github.com/Obijuan/myslides/raw/master/2017-02-24-Dise%C3%B1o-hardware-con-FPGAs-libres-UAL/wiki/IV-jornadas-informatica-UAL-01.jpg|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2017-02-24-Dise%C3%B1o-hardware-con-FPGAs-libres-UAL/wiki/IV-jornadas-informatica-UAL-02.jpg|width=400px]] |
 |--------|--------|
+| [[https://github.com/Obijuan/myslides/raw/master/2017-02-24-Dise%C3%B1o-hardware-con-FPGAs-libres-UAL/wiki/IV-jornadas-informatica-UAL-07.jpg|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2017-02-24-Dise%C3%B1o-hardware-con-FPGAs-libres-UAL/wiki/IV-jornadas-informatica-UAL-06.jpg|width=400px]] |
+| [[|width=400px]] | [[|width=400px]] |
+| [[|width=400px]] | [[|width=400px]] |
 | [[|width=400px]] | [[|width=400px]] |
 
 ## Probando los ejemplos
