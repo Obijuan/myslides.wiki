@@ -4,11 +4,11 @@
 * **Título**: Diseño Hardware con FPGAs Libres
 * **Repositorio**: [2017-02-24-Diseño-hardware-con-FPGAs-libres-UAL](https://github.com/Obijuan/myslides/tree/master/2017-02-24-Dise%C3%B1o-hardware-con-FPGAs-libres-UAL)
 * **Demos**: [Todas las fuentes de las demostraciones](https://github.com/Obijuan/myslides/tree/master/2017-02-24-Dise%C3%B1o-hardware-con-FPGAs-libres-UAL/demos), en el repo
-* [Transparencias en Slideshare]()
-* **Lugar**: []()
-* **Organización**: 
+* [Transparencias en Slideshare](https://es.slideshare.net/obijuan_cube/diseo-hardware-con-fpgas-libres)
+* **Lugar**: [Universidad de Almería](http://www.ual.es/)
+* **Organización**: [Departamento de Informática](http://cms.ual.es/UAL/universidad/departamentos/informatica/index.htm)
 * **Ponente**: [Juan González Gómez](https://github.com/Obijuan)
-* **Duración**: 50min + preguntas
+* **Duración**: 40min + preguntas
 * **Fecha**:  24 de Febrero de 2017
 * **Destacado**: 
 
