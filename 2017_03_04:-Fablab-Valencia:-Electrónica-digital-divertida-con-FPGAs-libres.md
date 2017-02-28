@@ -20,9 +20,9 @@ La **electrónica digital** es la **base tecnológica** del mundo digital en el 
 
 | Fichero          |   Descripción  
 |------------------|----------------  
-| []()             |  Presentación. Formato LibreOffice
-| []() | Presentación. Formato PDF    
-| []()   | Colección para Icestudio 0.3-beta3 con todos los ejemplos y bloques usados en la charla
+| [2017-03-04-Fablab-Valencia-Elec-Dig-Divertida-con-FPGAs-libres.odp](https://github.com/Obijuan/myslides/raw/master/2017-03-04-Electronica-digital-divertica-con-FPGAs-Libres-FABLAB-Valencia/2017-03-04-Fablab-Valencia-Elec-Dig-Divertida-con-FPGAs-libres.odp)             |  Presentación. Formato LibreOffice
+| [2017-03-04-Fablab-Valencia-Elec-Dig-Divertida-con-FPGAs-libres.pdf](https://github.com/Obijuan/myslides/raw/master/2017-03-04-Electronica-digital-divertica-con-FPGAs-Libres-FABLAB-Valencia/2017-03-04-Fablab-Valencia-Elec-Dig-Divertida-con-FPGAs-libres.pdf) | Presentación. Formato PDF    
+| [Charla-Fablab-Valencia.zip](https://github.com/Obijuan/myslides/raw/master/2017-03-04-Electronica-digital-divertica-con-FPGAs-Libres-FABLAB-Valencia/demos/Charla-Fablab-Valencia.zip)   | Colección para Icestudio 0.3-beta3 con todos los ejemplos y bloques usados en la charla
 
 ## Fotos
 
@@ -38,11 +38,11 @@ Para probar los ejemplos mostrados en la charla, hay que **seguir los siguientes
 
 * Instalar Icestudio **0.3-Beta3** o superior
 
-* Descargar esta colección: []()
+* Descargar esta colección: [Charla-Fablab-Valencia.zip](https://github.com/Obijuan/myslides/raw/master/2017-03-04-Electronica-digital-divertica-con-FPGAs-Libres-FABLAB-Valencia/demos/Charla-Fablab-Valencia.zip) (No descomprimir el archivo)
 
 * Abrir Icestudio
 
-* **Añadir la colección a Icestudio**: Ir a la opción **Herramientas/Colecciones/Añadir**. Seleccionar el archivo descargado previamente ()
+* **Añadir la colección a Icestudio**: Ir a la opción **Herramientas/Colecciones/Añadir**. Seleccionar el archivo descargado previamente (Charla-Fablab-Valencia.zip)
 
 * **Seleccionar la colección Charla-FabLab-Valencia**: Ir a la opción Select/Collection/Charla-Fablab-Valencia
 
