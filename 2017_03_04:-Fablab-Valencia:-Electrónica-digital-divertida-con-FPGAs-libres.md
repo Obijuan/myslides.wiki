@@ -2,11 +2,11 @@
 
 ## Ficha
 * **Título**: Electrónica Digital divertida con FPGAs libres
-* **Repositorio**: []()
-* **Demos**: [Todas las fuentes de las demostraciones](), en el repo
+* **Repositorio**: [2017-03-04-Electronica-digital-divertica-con-FPGAs-Libres-FABLAB-Valencia](https://github.com/Obijuan/myslides/tree/master/2017-03-04-Electronica-digital-divertica-con-FPGAs-Libres-FABLAB-Valencia)
+* **Demos**: [Todas las fuentes de las demostraciones](https://github.com/Obijuan/myslides/tree/master/2017-03-04-Electronica-digital-divertica-con-FPGAs-Libres-FABLAB-Valencia/demos), en el repo
 * [Transparencias en Slideshare]()
-* **Lugar**: []()
-* **Organización**: []() y [)
+* **Lugar**: [FabLab Valencia](http://fablabvalencia.es/), UPV
+* **Organización**: [HackerSpace Valencia](https://www.meetup.com/es-ES/Hackerspace-Valencia/events/237723089/?eventId=237723089)
 * **Ponente**: [Juan González Gómez](https://github.com/Obijuan)
 * **Duración**: 50min + preguntas
 * **Fecha**:  4 de Marzo de 2017
