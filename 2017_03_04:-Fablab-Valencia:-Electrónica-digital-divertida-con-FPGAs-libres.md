@@ -90,6 +90,9 @@ Para probar los ejemplos mostrados en la charla, hay que **seguir los siguientes
 
 
 ## Agradecimientos
+* Al [HackerSpace Valencia](http://makers.com.es/) por la organización de la charla y el taller. ¡Muchas gracias!
+* A [Matthew Venn](https://www.mattvenn.net/) por invitarme a dar la charla y alojarme en su casa. ¡Muchas gracias! :-)
+* A Arturo Sapiña por toda su ayuda en la organización y por esas cervezas ;-) ¡Muchas gracias!
 
 
 
