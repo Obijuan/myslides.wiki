@@ -2,6 +2,8 @@
 
 # Mis presentaciones
 
+* **2017/Abril/27**: "Electrónica digital divertica con FPGAs Libres". Malakabot 2017. IES Politécnico Jesús Marín. Málaga ([Más información]())
+
 * **2017/Mar/04**: "Electrónica digital divertida con FPGAs Libres". Fablab Valencia. Universidad Politécnica de Valencia (UPV) ([Más información](https://github.com/Obijuan/myslides/wiki/2017_03_04:-Fablab-Valencia:-Electr%C3%B3nica-digital-divertida-con-FPGAs-libres))
 
 * **2017/Feb/24**: "Diseño Hardware con FPGAs libres". IV Jornadas de Informática. Universidad de Almería (UAL) ([Más información](https://github.com/Obijuan/myslides/wiki/2017-02-24:-UAL-Dise%C3%B1o-Hardware-con-FPGAs-libres))
