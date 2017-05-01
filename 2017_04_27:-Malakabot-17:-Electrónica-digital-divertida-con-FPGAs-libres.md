@@ -24,3 +24,16 @@ La **electrónica digital** es la **base tecnológica** del mundo digital en el 
 | [2017-04-27-Malakabot-Elec-Dig-Divertida-con-FPGAs-libres.odp](https://github.com/Obijuan/myslides/raw/master/2017-04-27-Electronica-digital-divertica-Malakabot/2017-04-27-Malakabot-Elec-Dig-Divertida-con-FPGAs-libres.odp)             |  Presentación. Formato LibreOffice
 | [2017-04-27-Malakabot-Elec-Dig-Divertida-con-FPGAs-libres.pdf](https://github.com/Obijuan/myslides/raw/master/2017-04-27-Electronica-digital-divertica-Malakabot/2017-04-27-Malakabot-Elec-Dig-Divertida-con-FPGAs-libres.pdf) | Presentación. Formato PDF    
 | [Demo-Malakabot-17.zip](https://github.com/Obijuan/myslides/raw/master/2017-04-27-Electronica-digital-divertica-Malakabot/Demo-Malakabot-17.zip)   | Colección para Icestudio 0.3-RC1 con todos los ejemplos y bloques usados en la charla
+
+## Vídeo
+
+PENDIENTE de su publicación
+
+## Fotos
+
+* [Album de fotos en Google+]()
+
+| [[|width=400px]] | [[|width=400px]] |
+|--------|--------|
+| [[|width=400px]] | [[|width=400px]] |
+
