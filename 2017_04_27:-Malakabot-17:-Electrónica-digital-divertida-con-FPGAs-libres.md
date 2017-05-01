@@ -33,7 +33,7 @@ PENDIENTE de su publicación
 
 * [Album de fotos en Google+](https://goo.gl/photos/wfnpQCDcT1HrQYk47)
 
-| [[|width=400px]] | [[|width=400px]] |
+| [[https://github.com/Obijuan/myslides/raw/master/2017-04-27-Electronica-digital-divertica-Malakabot/wiki/Malakabot-foto-01.jpg|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2017-04-27-Electronica-digital-divertica-Malakabot/wiki/Malakabot-foto-04.jpg|width=400px]] |
 |--------|--------|
-| [[|width=400px]] | [[|width=400px]] |
+| [[https://github.com/Obijuan/myslides/raw/master/2017-04-27-Electronica-digital-divertica-Malakabot/wiki/Malakabot-foto-03.jpg|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2017-04-27-Electronica-digital-divertica-Malakabot/wiki/Malakabot-foto-04.jpg|width=400px]] |
 
