@@ -17,3 +17,10 @@
 
 La **electrónica digital** es la **base tecnológica** del mundo digital en el que vivimos. Con ella se diseñan todos los procesadores, controladores y demás chips digitales con los que se construyen dispositivos como móviles, ordenadores, televisiones, tablets, etc. A pesar de basarse en unos principios simples y fáciles de entender por cualquier persona, **la electrónica digital es poco accesible para el público no técnico**. ¿Sería posible que los niños y los no electrónicos pudiesen diseñar circuitos digitales? En esta charla se hace una demostración del uso de la herramienta libre **Icestudio**, que permite hacer circuitos digitales fácilmente, que se implementan en la placa con FPGA **Icezum Alhambra**. Todo ello es gracias a que por primera vez en 30 años disponemos de **FPGAs libres**
 
+## Descargas
+
+| Fichero          |   Descripción  
+|------------------|----------------  
+| [2017-04-27-Malakabot-Elec-Dig-Divertida-con-FPGAs-libres.odp](https://github.com/Obijuan/myslides/raw/master/2017-04-27-Electronica-digital-divertica-Malakabot/2017-04-27-Malakabot-Elec-Dig-Divertida-con-FPGAs-libres.odp)             |  Presentación. Formato LibreOffice
+| [2017-04-27-Malakabot-Elec-Dig-Divertida-con-FPGAs-libres.pdf](https://github.com/Obijuan/myslides/raw/master/2017-04-27-Electronica-digital-divertica-Malakabot/2017-04-27-Malakabot-Elec-Dig-Divertida-con-FPGAs-libres.pdf) | Presentación. Formato PDF    
+| [Demo-Malakabot-17.zip](https://github.com/Obijuan/myslides/raw/master/2017-04-27-Electronica-digital-divertica-Malakabot/Demo-Malakabot-17.zip)   | Colección para Icestudio 0.3-RC1 con todos los ejemplos y bloques usados en la charla
