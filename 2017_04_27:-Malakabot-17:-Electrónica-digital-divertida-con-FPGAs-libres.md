@@ -31,7 +31,7 @@ PENDIENTE de su publicación
 
 ## Fotos
 
-* [Album de fotos en Google+]()
+* [Album de fotos en Google+](https://goo.gl/photos/wfnpQCDcT1HrQYk47)
 
 | [[|width=400px]] | [[|width=400px]] |
 |--------|--------|
