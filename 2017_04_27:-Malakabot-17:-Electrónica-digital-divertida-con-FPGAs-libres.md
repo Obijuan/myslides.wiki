@@ -37,3 +37,20 @@ PENDIENTE de su publicación
 |--------|--------|
 | [[https://github.com/Obijuan/myslides/raw/master/2017-04-27-Electronica-digital-divertica-Malakabot/wiki/Malakabot-foto-03.jpg|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2017-04-27-Electronica-digital-divertica-Malakabot/wiki/Malakabot-foto-02.jpg|width=400px]] |
 
+## Probando los ejemplos
+
+Para probar los ejemplos mostrados en la charla, hay que **seguir los siguientes pasos**:
+
+* Instalar Icestudio **0.3-RC1** o superior
+
+* Descargar esta colección: [Demo-Malakabot-17.zip](https://github.com/Obijuan/myslides/raw/master/2017-04-27-Electronica-digital-divertica-Malakabot/Demo-Malakabot-17.zip) (No descomprimir el archivo)
+
+* Abrir Icestudio
+
+* **Añadir la colección a Icestudio**: Ir a la opción **Herramientas/Colecciones/Añadir**. Seleccionar el archivo descargado previamente (Demo-Malakabot-17.zip)
+
+* **Seleccionar la colección Demo-Malakabot-17**: Ir a la opción Select/Collection/Demo-Malakabot-17
+
+* **Abrir el primer ejemplo**: Ir a Archivos/Ejemplos/01_ledon
+
+* **¡Ejemplo listo para cargar en la Icezum Alhambra!**
