@@ -5,7 +5,7 @@
 * **Título**: Electrónica Digital divertida con FPGAs libres
 * **Repositorio**: [2017-04-27-Electronica-digital-divertica-Malakabot](https://github.com/Obijuan/myslides/tree/master/2017-04-27-Electronica-digital-divertica-Malakabot)
 * **Demos**: [Todas las fuentes de las demostraciones](https://github.com/Obijuan/myslides/tree/master/2017-04-27-Electronica-digital-divertica-Malakabot/Demo-Malakabot-17/examples/Ejemplos), en el repo
-* Transparencias en Slideshare
+* [Transparencias en Slideshare](https://es.slideshare.net/obijuan_cube/electrnica-digital-divertica-con-fpgas-libres-malakabot-2017)
 * **Evento**: 
 * **Lugar**: [](), UPV
 * **Organización**: []()
