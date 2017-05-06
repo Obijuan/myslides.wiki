@@ -2,7 +2,7 @@
 
 # Mis presentaciones
 
-* **2017/Mayo/05**: "Electrónica digital divertida con FPGAs Libres". PEAC. IES Juan de la Cierva. Madrid ([Más información][https://github.com/Obijuan/myslides/wiki/2017_05_05:-PEAC.-IES-Juan-de-la-Cierva:-Electr%C3%B3nica-digital-divertida-con-FPGAs-libres])
+* **2017/Mayo/05**: "Electrónica digital divertida con FPGAs Libres". PEAC. IES Juan de la Cierva. Madrid ([Más información](https://github.com/Obijuan/myslides/wiki/2017_05_05:-PEAC.-IES-Juan-de-la-Cierva:-Electr%C3%B3nica-digital-divertida-con-FPGAs-libres))
 
 * **2017/Abril/27**: "Electrónica digital divertica con FPGAs Libres". Malakabot 2017. IES Politécnico Jesús Marín. Málaga ([Más información](https://github.com/Obijuan/myslides/wiki/2017_04_27:-Malakabot-17:-Electr%C3%B3nica-digital-divertida-con-FPGAs-libres))
 
