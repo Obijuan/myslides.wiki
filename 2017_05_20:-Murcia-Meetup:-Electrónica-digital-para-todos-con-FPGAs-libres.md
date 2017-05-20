@@ -19,9 +19,9 @@ La **electrónica digital** es la **base tecnológica** del mundo digital en el 
 
 | Fichero          |   Descripción  
 |------------------|----------------  
-| []()             |  Presentación. Formato LibreOffice
-| []() | Presentación. Formato PDF   
-| []()   | Colección para Icestudio 0.3-RC1 con todos los ejemplos y bloques usados en la charla 
+| [2017-05-20-Murcia-Meetup-day-Elec-Dig-para-todos-con-FPGAs-libres.odp](https://github.com/Obijuan/myslides/raw/master/2017-05-20-Murcia-Meetup-Day-Electronica-digital-para-todos-con-FPGAs-libres/2017-05-20-Murcia-Meetup-day-Elec-Dig-para-todos-con-FPGAs-libres.odp)             |  Presentación. Formato LibreOffice
+| [2017-05-20-Murcia-Meetup-day-Elec-Dig-para-todos-con-FPGAs-libres.pdf](https://github.com/Obijuan/myslides/raw/master/2017-05-20-Murcia-Meetup-Day-Electronica-digital-para-todos-con-FPGAs-libres/2017-05-20-Murcia-Meetup-day-Elec-Dig-para-todos-con-FPGAs-libres.pdf) | Presentación. Formato PDF   
+| [Demo-Murcia-17.zip](https://github.com/Obijuan/myslides/raw/master/2017-05-20-Murcia-Meetup-Day-Electronica-digital-para-todos-con-FPGAs-libres/Demo-Murcia-17.zip)   | Colección para Icestudio 0.3-RC1 con todos los ejemplos y bloques usados en la charla 
 
 ## Fotos
 
