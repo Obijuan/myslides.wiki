@@ -1,4 +1,4 @@
-![]()
+![](https://github.com/Obijuan/myslides/raw/master/2017-05-20-Murcia-Meetup-Day-Electronica-digital-para-todos-con-FPGAs-libres/wiki/meetup-murcial-portada.png)
 
 ## Ficha
 * **Título**: Electrónica Digital para todos con FPGAs libres
