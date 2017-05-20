@@ -4,7 +4,7 @@
 * **Título**: Electrónica Digital para todos con FPGAs libres
 * **Repositorio**: [2017-05-20-Murcia-Meetup-Day-Electronica-digital-para-todos-con-FPGAs-libres](https://github.com/Obijuan/myslides/tree/master/2017-05-20-Murcia-Meetup-Day-Electronica-digital-para-todos-con-FPGAs-libres)
 * **Demos**: [Todas las fuentes de las demostraciones](https://github.com/Obijuan/myslides/tree/master/2017-05-20-Murcia-Meetup-Day-Electronica-digital-para-todos-con-FPGAs-libres/Demo-Murcia-17/examples)
-* [Transparencias en Slideshare]()
+* [Transparencias en Slideshare](https://es.slideshare.net/obijuan_cube/2017-0520murciameetupdayelecdigparatodosconfpg-aslibres)
 * **Evento**:
 * **Lugar**: 
 * **Ponente**: [Juan González Gómez](https://github.com/Obijuan)
