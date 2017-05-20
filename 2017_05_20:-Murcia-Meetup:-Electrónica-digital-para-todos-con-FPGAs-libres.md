@@ -88,8 +88,8 @@ Para probar los ejemplos mostrados en la charla, hay que **seguir los siguientes
 
 
 ## Agradecimientos
-* A toda la *organización del Meetup Murcia Day*. ¡Muchas gracias!
-* A *Roy Petter Torgersen*, por invitarme a participar al Meetup Murcia Day
+* A toda la **organización del Meetup Murcia Day**. ¡Muchas gracias!
+* A **Roy Petter Torgersen**, por invitarme a participar al Meetup Murcia Day
 
 
 
