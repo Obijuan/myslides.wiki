@@ -6,7 +6,7 @@
 * **Demos**: [Todas las fuentes de las demostraciones](https://github.com/Obijuan/myslides/tree/master/2017-05-20-Murcia-Meetup-Day-Electronica-digital-para-todos-con-FPGAs-libres/Demo-Murcia-17/examples)
 * [Transparencias en Slideshare](https://es.slideshare.net/obijuan_cube/2017-0520murciameetupdayelecdigparatodosconfpg-aslibres)
 * **Evento**: [Murcia Meetup day 2017](http://www.murciameetupday.es/)
-* **Lugar**: 
+* **Lugar**: [CEEIM: Centro Europeo de Emprendimiento de Innovación de Murcia](https://www.ceeim.es/)
 * **Ponente**: [Juan González Gómez](https://github.com/Obijuan)
 * **Duración**: 40min
 * **Fecha**:  20 de Mayo de 2017
