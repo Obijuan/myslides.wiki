@@ -37,15 +37,15 @@ Para probar los ejemplos mostrados en la charla, hay que **seguir los siguientes
 
 * Instalar Icestudio **0.3-RC1** o superior
 
-* Descargar esta colección: []() (No descomprimir el archivo)
+* Descargar esta colección: [Demo-Murcia-17.zip](ttps://github.com/Obijuan/myslides/raw/master/2017-05-20-Murcia-Meetup-Day-Electronica-digital-para-todos-con-FPGAs-libres/Demo-Murcia-17.zip) (No descomprimir el archivo)
 
 * Abrir Icestudio
 
-* **Añadir la colección a Icestudio**: Ir a la opción **Herramientas/Colecciones/Añadir**. Seleccionar el archivo descargado previamente ()
+* **Añadir la colección a Icestudio**: Ir a la opción **Herramientas/Colecciones/Añadir**. Seleccionar el archivo descargado previamente (Demo-Murcia-17.zip)
 
-* **Seleccionar la colección xxxx**: Ir a la opción Select/Collection/xxxx
+* **Seleccionar la colección Demo-Murcia-17**: Ir a la opción Select/Collection/Demo-Murcia-17
 
-* **Abrir el primer ejemplo**: Ir a Archivos/Ejemplos/xxxxx/01_ledon
+* **Abrir el primer ejemplo**: Ir a Archivos/Ejemplos/Ejemplos/01_demo_alarm/01_ledon
 
 * **¡Ejemplo listo para cargar en la Icezum Alhambra!**
 
@@ -76,7 +76,7 @@ Para probar los ejemplos mostrados en la charla, hay que **seguir los siguientes
 * [Tutorial: Diseño digital para FPGAs, con herramientas libres](https://github.com/Obijuan/open-fpga-verilog-tutorial/wiki)
 * [ACC: Apollo CPU Core](https://github.com/Obijuan/ACC/wiki)
 * [Procesador educativo: Simplez-F](https://github.com/Obijuan/simplez-fpga/wiki/Procesador-SIMPLEZ-F)
-* TODO: Latuino!
+* [Lattuino](https://github.com/INTI-CMNB/Lattuino_IP_Core/tree/10d74d61bc24e0ba2cc1f88758146afeb41382af)
 
 ## Créditos
 * Proyecto Icestorm, por [Clifford Wolf](https://github.com/cliffordwolf)
@@ -84,7 +84,7 @@ Para probar los ejemplos mostrados en la charla, hay que **seguir los siguientes
 * Icestudio, por [Jesús Arroyo](https://github.com/Jesus89)
 * Tarjeta Icezum Alhambra v1.1, por [Eladio Delgado](https://twitter.com/EladioDM)
 * Logo de FPGAwars, por Juanillo Pino
-* Lattuino, por Salvador Tropea
+* [Lattuino](https://github.com/INTI-CMNB/Lattuino_IP_Core/tree/10d74d61bc24e0ba2cc1f88758146afeb41382af), por Salvador Tropea
 
 
 ## Agradecimientos
