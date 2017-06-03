@@ -55,6 +55,7 @@ Para probar los ejemplos mostrados en la charla, hay que **seguir los siguientes
 * [Éxito de público con la celebración del Murcia MEET DAY en CEEIM](https://www.ceeim.es/exito-publico-la-celebracion-del-murcia-meet-day-ceeim/)
 * [Vídeo en Youtube con entrevista a Obijuan](https://www.youtube.com/watch?v=IMuHCUzYNQo)
 * [Así fue Murcia Meetup day](https://www.youtube.com/watch?v=uvAzURddOR0)
+* [Murcia Meetup Day - Juan Manuel Amuedo](https://www.youtube.com/watch?v=DWm9OB0mvsw)
 
 ## Más información
 * [App Circuit Scramble](https://play.google.com/store/apps/details?id=com.Suborbital.CircuitScramble&hl=es_419)
