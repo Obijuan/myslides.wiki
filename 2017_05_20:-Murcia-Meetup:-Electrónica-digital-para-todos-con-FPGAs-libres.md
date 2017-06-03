@@ -50,6 +50,10 @@ Para probar los ejemplos mostrados en la charla, hay que **seguir los siguientes
 
 * **¡Ejemplo listo para cargar en la Icezum Alhambra!**
 
+## Aparición en medios
+
+* [Éxito de público con la celebración del Murcia MEET DAY en CEEIM](https://www.ceeim.es/exito-publico-la-celebracion-del-murcia-meet-day-ceeim/)
+
 ## Más información
 * [App Circuit Scramble](https://play.google.com/store/apps/details?id=com.Suborbital.CircuitScramble&hl=es_419)
 * [Tarjeta Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki)
