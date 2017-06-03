@@ -26,7 +26,7 @@ La **electrónica digital** es la **base tecnológica** del mundo digital en el 
 
 ## Fotos
 
-* [Album de fotos en Google+]()
+* [Album de fotos en Google+](https://goo.gl/photos/9JsLb7xG6NTu5HHb6)
 
 | [[|width=400px]] | [[|width=400px]] |
 |--------|--------|
