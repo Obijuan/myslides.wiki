@@ -10,6 +10,7 @@
 * **Ponente**: [Juan González Gómez](https://github.com/Obijuan)
 * **Duración**: 40min
 * **Fecha**:  20 de Mayo de 2017
+* **Destacado**: Es la primera charla en la que se hace una demo en directo de **Lattuino**, descargándose un programa de ejemplo desde el ide de Arduino en la icezum Alhambra
 
 ## Resumen
 
