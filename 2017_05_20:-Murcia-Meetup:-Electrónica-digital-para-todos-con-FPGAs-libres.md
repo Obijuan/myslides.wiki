@@ -91,7 +91,14 @@ Bye.
 
 * Se nos abrirá esta ventana:
 
+![](https://github.com/Obijuan/myslides/raw/master/2017-05-20-Murcia-Meetup-Day-Electronica-digital-para-todos-con-FPGAs-libres/wiki/Lattuino-03.png)
+
+* Buscamos la placa **Lattuino**. Para ello ponemos la cadena **latt** en la caja superior de búsqueda:
+
 ![](https://github.com/Obijuan/myslides/raw/master/2017-05-20-Murcia-Meetup-Day-Electronica-digital-para-todos-con-FPGAs-libres/wiki/Lattuino-04.png)
+
+
+TODO
 
 ## Enlaces a noticias
 
