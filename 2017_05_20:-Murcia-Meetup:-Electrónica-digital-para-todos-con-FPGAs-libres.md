@@ -90,6 +90,7 @@ Para probar los ejemplos mostrados en la charla, hay que **seguir los siguientes
 * [ACC: Apollo CPU Core](https://github.com/Obijuan/ACC/wiki)
 * [Procesador educativo: Simplez-F](https://github.com/Obijuan/simplez-fpga/wiki/Procesador-SIMPLEZ-F)
 * [Lattuino](https://github.com/INTI-CMNB/Lattuino_IP_Core/tree/10d74d61bc24e0ba2cc1f88758146afeb41382af)
+* [Core AVR para ICE40](https://github.com/INTI-CMNB/AVR_for_iCE40_IP_Core)
 
 ## Créditos
 * Proyecto Icestorm, por [Clifford Wolf](https://github.com/cliffordwolf)
