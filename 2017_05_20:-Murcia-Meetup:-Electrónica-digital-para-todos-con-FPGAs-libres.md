@@ -62,7 +62,7 @@ Para probar los ejemplos mostrados en la charla, hay que **seguir los siguientes
 Para probar Lattuino en la **Icezum Alhambra**, seguimos los siguientes pasos:
 
 * Descargar el Bitstream con Lattuino: [Lattuino_Stick_t26.bin](https://github.com/Obijuan/myslides/raw/master/2017-05-20-Murcia-Meetup-Day-Electronica-digital-para-todos-con-FPGAs-libres/demo-lattuino/Lattuino_Stick_t26.bin)
-* Cargar el Bitstream con Lattuino en la Alhambra, usando iceprog:
+* Cargar el Bitstream con Lattuino en la Alhambra, usando **iceprog**:
 ```bash
 $ iceprog Lattuino_Stick_t26.bin 
 init..
