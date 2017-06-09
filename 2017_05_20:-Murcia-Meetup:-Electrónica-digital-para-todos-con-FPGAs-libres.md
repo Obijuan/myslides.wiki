@@ -89,7 +89,9 @@ Bye.
 
 ![](https://github.com/Obijuan/myslides/raw/master/2017-05-20-Murcia-Meetup-Day-Electronica-digital-para-todos-con-FPGAs-libres/wiki/Lattuino-02.png)
 
-TODO
+* Se nos abrirá esta ventana:
+
+![](https://github.com/Obijuan/myslides/raw/master/2017-05-20-Murcia-Meetup-Day-Electronica-digital-para-todos-con-FPGAs-libres/wiki/Lattuino-04.png)
 
 ## Enlaces a noticias
 
