@@ -58,7 +58,27 @@ Para probar los ejemplos mostrados en la charla, hay que **seguir los siguientes
 * **¡Ejemplo listo para cargar en la Icezum Alhambra!**
 
 ## Probando Lattuino
-TODO
+
+Para probar Lattuino en la Icezum Alhambra, seguimos los siguientes pasos:
+
+* Descargar el Bitstream con Lattuino: [Lattuino_Stick_t26.bin](https://github.com/Obijuan/myslides/raw/master/2017-05-20-Murcia-Meetup-Day-Electronica-digital-para-todos-con-FPGAs-libres/demo-lattuino/Lattuino_Stick_t26.bin)
+* Cargar el Bitstream con Lattuino en la Alhambra, usando iceprog:
+```bash
+$ iceprog Lattuino_Stick_t26.bin 
+init..
+cdone: high
+reset..
+cdone: low
+flash ID: 0x20 0xBA 0x16 0x10 0x00 0x00 0x23 0x54 0x82 0x46 0x15 0x00 0x78 0x00 0x19 0x19 0x01 0x16 0xDE 0x49
+file size: 32300
+erase 64kB sector at 0x000000..
+programming..
+reading..
+VERIFY OK
+cdone: high
+Bye.
+```
+
 
 ## Enlaces a noticias
 
