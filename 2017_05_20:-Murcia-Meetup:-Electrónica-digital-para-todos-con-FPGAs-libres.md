@@ -78,7 +78,7 @@ VERIFY OK
 cdone: high
 Bye.
 ```
-
+* Instalar [Arduino IDE 1.8.2](https://www.arduino.cc/en/Main/Software) o superior
 
 ## Enlaces a noticias
 
