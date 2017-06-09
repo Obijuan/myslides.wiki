@@ -37,15 +37,13 @@ La **electrónica digital** es la **base tecnológica** del mundo digital en el 
 | [[https://github.com/Obijuan/myslides/raw/master/2017-05-20-Murcia-Meetup-Day-Electronica-digital-para-todos-con-FPGAs-libres/wiki/murcia-meetup-17-05.jpg|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2017-05-20-Murcia-Meetup-Day-Electronica-digital-para-todos-con-FPGAs-libres/wiki/murcia-meetup-17-06.jpg|width=400px]] |
 | [[https://github.com/Obijuan/myslides/raw/master/2017-05-20-Murcia-Meetup-Day-Electronica-digital-para-todos-con-FPGAs-libres/wiki/murcia-meetup-17-07.jpg|width=400px]] |  |
 
-
-
 ## Probando los ejemplos
 
 Para probar los ejemplos mostrados en la charla, hay que **seguir los siguientes pasos**:
 
 * Instalar Icestudio **0.3-RC1** o superior
 
-* Descargar esta colección: [Demo-Murcia-17.zip](ttps://github.com/Obijuan/myslides/raw/master/2017-05-20-Murcia-Meetup-Day-Electronica-digital-para-todos-con-FPGAs-libres/Demo-Murcia-17.zip) (No descomprimir el archivo)
+* Descargar esta colección: [Demo-Murcia-17.zip](https://github.com/Obijuan/myslides/raw/master/2017-05-20-Murcia-Meetup-Day-Electronica-digital-para-todos-con-FPGAs-libres/Demo-Murcia-17.zip) (No descomprimir el archivo)
 
 * Abrir Icestudio
 
