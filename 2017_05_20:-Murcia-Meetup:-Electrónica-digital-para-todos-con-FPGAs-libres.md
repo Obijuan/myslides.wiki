@@ -129,10 +129,9 @@ Bye.
 
 ![](https://github.com/Obijuan/myslides/raw/master/2017-05-20-Murcia-Meetup-Day-Electronica-digital-para-todos-con-FPGAs-libres/wiki/Lattuino-10.png)
 
-* Veremos un **contador binario** en los leds del 1 al 4 de la Icezum Alhambra
+* Veremos un **contador binario** en los **leds del 1 al 4** de la **Icezum Alhambra**
 
-FOTO
-
+![](https://github.com/Obijuan/myslides/raw/master/2017-05-20-Murcia-Meetup-Day-Electronica-digital-para-todos-con-FPGAs-libres/wiki/Lattuino-11.png)
 
 ## Enlaces a noticias
 
