@@ -79,6 +79,9 @@ cdone: high
 Bye.
 ```
 * Instalar [Arduino IDE 1.8.2](https://www.arduino.cc/en/Main/Software) o superior
+* Ir a la ventana **File/preferences**
+![](https://github.com/Obijuan/myslides/raw/master/2017-05-20-Murcia-Meetup-Day-Electronica-digital-para-todos-con-FPGAs-libres/wiki/Lattuino-01.png)
+* Añadir la URL  [http://fpgalibre.sf.net/Lattuino/package_lattuino_index.json](http://fpgalibre.sf.net/Lattuino/package_lattuino_index.json) en el campo **Additional boards Manager URLs** 
 
 ## Enlaces a noticias
 
