@@ -99,11 +99,11 @@ Bye.
 
 * Pinchamos en la opción de **More options**. Nos aparecerá un botón de instalación
 
-![](https://github.com/Obijuan/myslides/raw/master/2017-05-20-Murcia-Meetup-Day-Electronica-digital-para-todos-con-FPGAs-libres/wiki/Lattuino-05png)
+![](https://github.com/Obijuan/myslides/raw/master/2017-05-20-Murcia-Meetup-Day-Electronica-digital-para-todos-con-FPGAs-libres/wiki/Lattuino-05.png)
 
 * Pinchamos en Instalar y al cabo de unos segudos ya tendremos la **placa Lattuino instalada**:
 
-![](https://github.com/Obijuan/myslides/raw/master/2017-05-20-Murcia-Meetup-Day-Electronica-digital-para-todos-con-FPGAs-libres/wiki/Lattuino-06png)
+![](https://github.com/Obijuan/myslides/raw/master/2017-05-20-Murcia-Meetup-Day-Electronica-digital-para-todos-con-FPGAs-libres/wiki/Lattuino-06.png)
 
 
 TODO
