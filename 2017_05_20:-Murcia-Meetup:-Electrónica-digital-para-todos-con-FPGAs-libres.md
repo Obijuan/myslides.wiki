@@ -56,6 +56,9 @@ Para probar los ejemplos mostrados en la charla, hay que **seguir los siguientes
 
 * **¡Ejemplo listo para cargar en la Icezum Alhambra!**
 
+## Probando Lattuino
+TODO
+
 ## Enlaces a noticias
 
 * [Éxito de público con la celebración del Murcia MEET DAY en CEEIM](https://www.ceeim.es/exito-publico-la-celebracion-del-murcia-meet-day-ceeim/)
