@@ -105,7 +105,7 @@ Bye.
 
 ![](https://github.com/Obijuan/myslides/raw/master/2017-05-20-Murcia-Meetup-Day-Electronica-digital-para-todos-con-FPGAs-libres/wiki/Lattuino-06.png)
 
-* Cerramos la ventana y nos vamos a Tool/Board y seleccionamos la placa Lattuino Stick (2k)
+* Cerramos la ventana y nos vamos a **Tool/Board** y seleccionamos la placa **Lattuino Stick (2k)**
 
 ![](https://github.com/Obijuan/myslides/raw/master/2017-05-20-Murcia-Meetup-Day-Electronica-digital-para-todos-con-FPGAs-libres/wiki/Lattuino-07.png)
 
