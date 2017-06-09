@@ -109,8 +109,22 @@ Bye.
 
 ![](https://github.com/Obijuan/myslides/raw/master/2017-05-20-Murcia-Meetup-Day-Electronica-digital-para-todos-con-FPGAs-libres/wiki/Lattuino-07.png)
 
+* En la parte inferior de la ventana podremos leer: **Lattuino Stick (2k) on /dev/ttyUSB1**
 
-TODO
+![](https://github.com/Obijuan/myslides/raw/master/2017-05-20-Murcia-Meetup-Day-Electronica-digital-para-todos-con-FPGAs-libres/wiki/Lattuino-08.png)
+
+* Bajamos el ejemplo hola mundo del contador: [Lattuino_Counter.ino](https://github.com/Obijuan/myslides/raw/master/2017-05-20-Murcia-Meetup-Day-Electronica-digital-para-todos-con-FPGAs-libres/demo-lattuino/Lattuino_Counter/Lattuino_Counter.ino)
+
+![](https://github.com/Obijuan/myslides/raw/master/2017-05-20-Murcia-Meetup-Day-Electronica-digital-para-todos-con-FPGAs-libres/wiki/Lattuino-09.png)
+
+* Pinchamos en el **botón de descarga**. En pocos segundo se compila el ejemplo y se envía al lattuino de nuestra Icezum Alhambra para que se ejecute
+
+![](https://github.com/Obijuan/myslides/raw/master/2017-05-20-Murcia-Meetup-Day-Electronica-digital-para-todos-con-FPGAs-libres/wiki/Lattuino-10.png)
+
+* Veremos un contador binario en los leds del 1 al 4 de la Icezum Alhambra
+
+FOTO
+
 
 ## Enlaces a noticias
 
