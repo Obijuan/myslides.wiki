@@ -28,12 +28,12 @@ La **electrónica digital** es la **base tecnológica** del mundo digital en el 
 
 * [Album de fotos en Google+](https://goo.gl/photos/9JsLb7xG6NTu5HHb6)
 
-| [[https://github.com/Obijuan/myslides/raw/master/2017-05-20-Murcia-Meetup-Day-Electronica-digital-para-todos-con-FPGAs-libres/wiki/murcia-meetup-17-01.jpg|width=400px]] | [[|width=400px]] |
+| [[https://github.com/Obijuan/myslides/raw/master/2017-05-20-Murcia-Meetup-Day-Electronica-digital-para-todos-con-FPGAs-libres/wiki/murcia-meetup-17-01.jpg|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2017-05-20-Murcia-Meetup-Day-Electronica-digital-para-todos-con-FPGAs-libres/wiki/murcia-meetup-17-02.jpg|width=400px]] |
 |--------|--------|
-| [[|width=400px]] | [[|width=400px]] |
-| [[|width=400px]] | [[|width=400px]] |
-| [[|width=400px]] | [[|width=400px]] |
-| [[|width=400px]] | [[|width=400px]] |
+| [[https://github.com/Obijuan/myslides/raw/master/2017-05-20-Murcia-Meetup-Day-Electronica-digital-para-todos-con-FPGAs-libres/wiki/murcia-meetup-17-03.jpg|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2017-05-20-Murcia-Meetup-Day-Electronica-digital-para-todos-con-FPGAs-libres/wiki/murcia-meetup-17-04.jpg|width=400px]] |
+| [[https://github.com/Obijuan/myslides/raw/master/2017-05-20-Murcia-Meetup-Day-Electronica-digital-para-todos-con-FPGAs-libres/wiki/murcia-meetup-17-05.jpg|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2017-05-20-Murcia-Meetup-Day-Electronica-digital-para-todos-con-FPGAs-libres/wiki/murcia-meetup-17-06.jpg|width=400px]] |
+| [[https://github.com/Obijuan/myslides/raw/master/2017-05-20-Murcia-Meetup-Day-Electronica-digital-para-todos-con-FPGAs-libres/wiki/murcia-meetup-17-07.jpg|width=400px]] |  |
+
 
 
 ## Probando los ejemplos
