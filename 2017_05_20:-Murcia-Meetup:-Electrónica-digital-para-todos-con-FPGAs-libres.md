@@ -83,7 +83,7 @@ VERIFY OK
 cdone: high
 Bye.
 ```
-* Nuestra icezum Alhambra se ha "convertido" ahora en un arduino. Veremos que el **led 5 parpadea**, indicando que está listo para que le descarguemos un programa
+* Nuestra icezum Alhambra se ha "convertido" ahora en un arduino. Veremos que el **led 4 parpadea**, indicando que está listo para que le descarguemos un programa
 
 * Instalar [Arduino IDE 1.8.2](https://www.arduino.cc/en/Main/Software) o superior
 
