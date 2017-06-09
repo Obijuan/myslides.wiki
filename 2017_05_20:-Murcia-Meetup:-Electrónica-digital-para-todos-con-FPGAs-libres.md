@@ -29,7 +29,8 @@ La **electrónica digital** es la **base tecnológica** del mundo digital en el 
 
 ## Fotos
 
-* [Album de fotos en Google+](https://goo.gl/photos/9JsLb7xG6NTu5HHb6)
+* [Album de fotos en Google](https://goo.gl/photos/9JsLb7xG6NTu5HHb6)
+* [Album de fotos en Google, de Cole](https://photos.google.com/share/AF1QipPwQaQfFCTXg_OVibXFwwhV27cjTQEw_jTvqaQm65mgCiJC9LoYYmTI51JVwel_sQ?key=bFdLcUY4UWFWTVpialgwQ3ZDVXMyTjZyaTF1UENn)
 
 | [[https://github.com/Obijuan/myslides/raw/master/2017-05-20-Murcia-Meetup-Day-Electronica-digital-para-todos-con-FPGAs-libres/wiki/murcia-meetup-17-01.jpg|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2017-05-20-Murcia-Meetup-Day-Electronica-digital-para-todos-con-FPGAs-libres/wiki/murcia-meetup-17-02.jpg|width=400px]] |
 |--------|--------|
