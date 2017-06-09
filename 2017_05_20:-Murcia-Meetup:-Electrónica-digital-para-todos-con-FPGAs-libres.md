@@ -11,7 +11,7 @@
 * **Duración**: 40min
 * **Fecha**:  20 de Mayo de 2017
 * **Destacado**: 
-** Es la primera charla en la que se hace una demo en directo de **Lattuino**, descargándose un programa de ejemplo desde el **ide de Arduino** en la icezum Alhambra
+  * Es la primera charla en la que se hace una demo en directo de **Lattuino**, descargándose un programa de ejemplo desde el **ide de Arduino** en la icezum Alhambra
 ** Es la primera charla que doy después de haber recibido el [O'Reilly Open Source Award 2017](https://en.wikipedia.org/wiki/O%27Reilly_Open_Source_Award) :-)
 ** En este evento, **Juan Manuel Amuedo** (Cole) me entregó un libro creado por la comunidad, con testimonios sobre mi. Fue muy emocionante. ¡Muchísimas gracias!
 
