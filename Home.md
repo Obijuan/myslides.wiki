@@ -2,7 +2,7 @@
 
 # Mis presentaciones
 
-* **2017/Junio/01**: "Nosotros compartimos". Fuerteventura Makers 2017. Aula 3i ([Más información](https://github.com/Obijuan/myslides/wiki/2017_06_01:-Fuerteventura-Makers:-Nosotros-compartimos))
+* **2017/Junio/01**: "Nosotros compartimos". Fuerteventura Maker 2017. Aula 3i ([Más información](https://github.com/Obijuan/myslides/wiki/2017_06_01:-Fuerteventura-Makers:-Nosotros-compartimos))
 
 * **2017/Mayo/20**: "Eelectrónica digital para todos con FPGAs Libres". Murcia Meetup 2017. CEEIM ([Más información](https://github.com/Obijuan/myslides/wiki/2017_05_20:-Murcia-Meetup:-Electr%C3%B3nica-digital-para-todos-con-FPGAs-libres))
 
