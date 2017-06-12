@@ -7,7 +7,7 @@
 * [Transparencias en Slideshare](https://es.slideshare.net/obijuan_cube/nosotros-compartimos)
 * **Evento**: Fuerteventura Maker. programa de fomento de la innovación y la introducción de las nuevas tecnologías, pretende la difusión del Movimiento Maker en la sociedad majorera, especialmente en el ámbito educativo
 * **Organiza**: [Aula 3i](http://aula3i.com/)
-* **Lugares**: []()
+* **Lugares**: Auditorio Insular. Puerto del Rosario (Mañana) y Parque Tecnológico de Fuerteventura (Tarde)
 * **Ponente**: [Juan González Gómez](https://github.com/Obijuan)
 * **Duración**: 40min
 * **Fecha**:  01 de Junio de 2017
