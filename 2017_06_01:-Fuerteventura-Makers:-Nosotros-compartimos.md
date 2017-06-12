@@ -22,10 +22,9 @@ Compartir es muy importante. Es un elemento clave para avanzar. Y es algo de lo 
 |------------------|----------------  
 | [2017-06-01-Aula3i-Fuerteventura-Nosotros-compartimos.odp](https://github.com/Obijuan/myslides/raw/master/2017-06-01-Aula3i-Fuerteventura-Nosotros-compartimos/2017-06-01-Aula3i-Fuerteventura-Nosotros-compartimos.odp)             |  **Presentación**. Formato LibreOffice
 | [2017-06-01-Aula3i-Fuerteventura-Nosotros-compartimos.pdf](https://github.com/Obijuan/myslides/raw/master/2017-06-01-Aula3i-Fuerteventura-Nosotros-compartimos/2017-06-01-Aula3i-Fuerteventura-Nosotros-compartimos.pdf) | **Presentación**. Formato PDF   
-| []()   |
-| []()   |
-| []()   |
-| []()   |
+| [03-prusa-hephestos-assembly.fcstd](https://github.com/Obijuan/myslides/raw/master/2017-06-01-Aula3i-Fuerteventura-Nosotros-compartimos/demos/03-prusa-hephestos-assembly.fcstd)   | Planos en FreeCAD de la Impresora 3D Prusa i3 Hephestos (Ensamblaje)
+| [04-x-axis-idler-end.fcstd](https://github.com/Obijuan/myslides/raw/master/2017-06-01-Aula3i-Fuerteventura-Nosotros-compartimos/demos/04-x-axis-idler-end.fcstd)   | Detalle de la pieza del extremo derecho el eje x
+| [05-zowi.fcstd](https://github.com/Obijuan/myslides/raw/master/2017-06-01-Aula3i-Fuerteventura-Nosotros-compartimos/demos/05-zowi.fcstd)   | Planos del printbot humanoide Zowi, en FreeCAD
 
 ## Fotos
 
