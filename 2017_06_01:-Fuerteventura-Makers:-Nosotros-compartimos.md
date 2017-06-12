@@ -28,7 +28,7 @@ Compartir es muy importante. Es un elemento clave para avanzar. Y es algo de lo 
 
 ## Fotos
 
-* [Album de fotos en Google]()
+* [Album de fotos en Google](https://photos.google.com/share/AF1QipNv8TjplwS_duJE0Zqgk9hdKVPcziT5u94sdeCleh_VefpXoJnEk7G--_kJwSw5vw?key=Q1dmZVk3QjRzUTVyd0pyT1BNeFZIQ0tQeE0zWDRn)
 
 | [[|width=400px]] | [[|width=400px]] |
 |--------|--------|
