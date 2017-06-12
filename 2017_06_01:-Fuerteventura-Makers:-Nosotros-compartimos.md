@@ -1,10 +1,10 @@
 ![](https://github.com/Obijuan/myslides/raw/master/2017-06-01-Aula3i-Fuerteventura-Nosotros-compartimos/wiki/nosotros-compartimos-portada.png)
 
 ## Ficha
-* **Título**: Electrónica Digital para todos con FPGAs libres
-* **Repositorio**: [2017-05-20-Murcia-Meetup-Day-Electronica-digital-para-todos-con-FPGAs-libres](https://github.com/Obijuan/myslides/tree/master/2017-05-20-Murcia-Meetup-Day-Electronica-digital-para-todos-con-FPGAs-libres)
-* **Demos**: [Todas las fuentes de las demostraciones](https://github.com/Obijuan/myslides/tree/master/2017-05-20-Murcia-Meetup-Day-Electronica-digital-para-todos-con-FPGAs-libres/Demo-Murcia-17/examples)
-* [Transparencias en Slideshare](https://es.slideshare.net/obijuan_cube/2017-0520murciameetupdayelecdigparatodosconfpg-aslibres)
+* **Título**: Nosotros compartimos
+* **Repositorio**: [2017-06-01-Aula3i-Fuerteventura-Nosotros-compartimos](https://github.com/Obijuan/myslides/tree/master/2017-06-01-Aula3i-Fuerteventura-Nosotros-compartimos)
+* **Demos**: [Ficheros mostrados en las demos](https://github.com/Obijuan/myslides/tree/master/2017-06-01-Aula3i-Fuerteventura-Nosotros-compartimos/demos)
+* [Transparencias en Slideshare]()
 * **Evento**: [Murcia Meetup day 2017](http://www.murciameetupday.es/)
 * **Lugar**: [CEEIM: Centro Europeo de Emprendimiento de Innovación de Murcia](https://www.ceeim.es/)
 * **Ponente**: [Juan González Gómez](https://github.com/Obijuan)
