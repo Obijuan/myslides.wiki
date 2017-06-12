@@ -20,8 +20,11 @@ Compartir es muy importante. Es un elemento clave para avanzar. Y es algo de lo 
 
 | Fichero          |   Descripción  
 |------------------|----------------  
-| []()             |  **Presentación**. Formato LibreOffice
-| []() | **Presentación**. Formato PDF   
+| [2017-06-01-Aula3i-Fuerteventura-Nosotros-compartimos.odp](https://github.com/Obijuan/myslides/raw/master/2017-06-01-Aula3i-Fuerteventura-Nosotros-compartimos/2017-06-01-Aula3i-Fuerteventura-Nosotros-compartimos.odp)             |  **Presentación**. Formato LibreOffice
+| [2017-06-01-Aula3i-Fuerteventura-Nosotros-compartimos.pdf](https://github.com/Obijuan/myslides/raw/master/2017-06-01-Aula3i-Fuerteventura-Nosotros-compartimos/2017-06-01-Aula3i-Fuerteventura-Nosotros-compartimos.pdf) | **Presentación**. Formato PDF   
+| []()   |
+| []()   |
+| []()   |
 | []()   |
 
 ## Fotos
