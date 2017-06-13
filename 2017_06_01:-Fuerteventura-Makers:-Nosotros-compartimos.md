@@ -34,11 +34,11 @@ Compartir es muy importante. Es un elemento clave para avanzar. Y es algo de lo 
 
 * [Album de fotos en Google](https://goo.gl/photos/aMgKA4qivgCJGyU37)
 
-| [[|width=400px]] | [[|width=400px]] |
+| [[https://github.com/Obijuan/myslides/raw/master/2017-06-01-Aula3i-Fuerteventura-Nosotros-compartimos/wiki/Fuerteventura-maker-01.jpg|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2017-06-01-Aula3i-Fuerteventura-Nosotros-compartimos/wiki/Fuerteventura-maker-02.jpg|width=400px]] |
 |--------|--------|
-| [[|width=400px]] | [[|width=400px]] |
-| [[|width=400px]] | [[|width=400px]] |
-| [[|width=400px]] | [[|width=400px]] |
+| [[https://github.com/Obijuan/myslides/raw/master/2017-06-01-Aula3i-Fuerteventura-Nosotros-compartimos/wiki/Fuerteventura-maker-03.jpg|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2017-06-01-Aula3i-Fuerteventura-Nosotros-compartimos/wiki/Fuerteventura-maker-04.jpg|width=400px]] |
+| [[https://github.com/Obijuan/myslides/raw/master/2017-06-01-Aula3i-Fuerteventura-Nosotros-compartimos/wiki/Fuerteventura-maker-05.jpg|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2017-06-01-Aula3i-Fuerteventura-Nosotros-compartimos/wiki/Fuerteventura-maker-06.jpg|width=400px]] |
+| [[https://github.com/Obijuan/myslides/raw/master/2017-06-01-Aula3i-Fuerteventura-Nosotros-compartimos/wiki/Fuerteventura-maker-07.jpg|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2017-06-01-Aula3i-Fuerteventura-Nosotros-compartimos/wiki/Fuerteventura-maker-08.jpg|width=400px]] |
 
 
 ## Más información
