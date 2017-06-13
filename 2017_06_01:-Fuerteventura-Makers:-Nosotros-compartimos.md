@@ -42,6 +42,8 @@ Compartir es muy importante. Es un elemento clave para avanzar. Y es algo de lo 
 
 
 ## Más información
+* [Yo, Maker](https://www.youtube.com/watch?v=94_uaafCR0w). Charla en TEDxValladolid
+
 * [Tarjeta Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki)
 * [Icestudio](https://github.com/FPGAwars/icestudio)
 * [Biblioteca de piezas de FreeCAD](https://github.com/FreeCAD/FreeCAD-library)
