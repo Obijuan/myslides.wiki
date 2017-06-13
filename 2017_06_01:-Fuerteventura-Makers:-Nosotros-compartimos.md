@@ -50,6 +50,7 @@ Compartir es muy importante. Es un elemento clave para avanzar. Y es algo de lo 
 * [CloneWars](http://www.reprap.org/wiki/Proyecto_Clone_Wars)
 * [Prusa i3 Hephestos](https://github.com/bq/prusa-i3-hephestos)
 * [Printbot Miniskybot](http://www.iearobotics.com/wiki/index.php?title=Mini-Skybot)
+* [Zowi](https://github.com/JavierIH/zowi)
 * [Tarjeta Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki)
 * [Icestudio](https://github.com/FPGAwars/icestudio)
 * [Biblioteca de piezas de FreeCAD](https://github.com/FreeCAD/FreeCAD-library)
