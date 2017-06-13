@@ -70,7 +70,7 @@ Compartir es muy importante. Es un elemento clave para avanzar. Y es algo de lo 
 
 ## Agradecimientos
 * A **Marta Cabrera**, de Aula 3i, por invitarme a Fuerteventura a participar de los eventos, acojerme en su casa y enseñarme la Isla. ¡Muchas gracias!
-* A xxx de Aula 3i, por toda su ayuda en las charlas, y enseñarme la Isla ¡Muchas gracias!
+* A **Rayco León** de Aula 3i, por toda su ayuda en las charlas, y enseñarme la Isla ¡Muchas gracias!
 * A **Pedro Monserrat Cabrera**, por enseñarme la Isla y poder disfrutar de su compañía ¡Muchas gracias!
 
 
