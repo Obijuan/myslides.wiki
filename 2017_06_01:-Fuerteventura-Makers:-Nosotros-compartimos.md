@@ -48,6 +48,7 @@ Compartir es muy importante. Es un elemento clave para avanzar. Y es algo de lo 
 * [Hardware Libre](https://es.wikipedia.org/wiki/Hardware_libre)
 * [Reprap](http://reprap.org/wiki/RepRap/es)
 * [CloneWars](http://www.reprap.org/wiki/Proyecto_Clone_Wars)
+* [Prusa i3 Hephestos](https://github.com/bq/prusa-i3-hephestos)
 * [Tarjeta Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki)
 * [Icestudio](https://github.com/FPGAwars/icestudio)
 * [Biblioteca de piezas de FreeCAD](https://github.com/FreeCAD/FreeCAD-library)
