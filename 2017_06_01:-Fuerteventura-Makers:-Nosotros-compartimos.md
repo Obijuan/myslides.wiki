@@ -34,6 +34,7 @@ Compartir es muy importante. Es un elemento clave para avanzar. Y es algo de lo 
 |--------|--------|
 | [[|width=400px]] | [[|width=400px]] |
 | [[|width=400px]] | [[|width=400px]] |
+| [[|width=400px]] | [[|width=400px]] |
 
 
 ## Más información
