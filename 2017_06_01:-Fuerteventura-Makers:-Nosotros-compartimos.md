@@ -11,6 +11,9 @@
 * **Ponente**: [Juan González Gómez](https://github.com/Obijuan)
 * **Duración**: 40min
 * **Fecha**:  01 de Junio de 2017
+* **Destacado**: Es la primera vez que doy una charla en las Islas :-)
+
+![](https://github.com/Obijuan/myslides/raw/master/2017-06-01-Aula3i-Fuerteventura-Nosotros-compartimos/wiki/Fuerteventura-maker-00.jpg)
 
 ## Resumen
 Compartir es muy importante. Es un elemento clave para avanzar. Y es algo de lo que normalmente no se habla. En esta charla se trata la importancia de compartir, y se explica cómo entre todos estamos creando el **Patrimonio Tecnológico de la Humanidad**, del que podemos disfrutar y aprender. El significado de compartir es muy claro: poner a disposición de todos, mediante una licencia libre, tanto el código como los ficheros fuentes de los planos de los diseños.
