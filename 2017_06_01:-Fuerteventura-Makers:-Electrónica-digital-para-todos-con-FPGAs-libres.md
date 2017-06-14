@@ -17,6 +17,9 @@
 La **electrónica digital** es la **base tecnológica** del mundo digital en el que vivimos. Con ella se diseñan todos los procesadores, controladores y demás chips digitales con los que se construyen dispositivos como móviles, ordenadores, televisiones, tablets, etc. A pesar de basarse en unos principios simples y fáciles de entender por cualquier persona, **la electrónica digital es poco accesible para el público no técnico**. ¿Sería posible que los niños y los no electrónicos pudiesen diseñar circuitos digitales? En esta charla se hace una demostración del uso de la herramienta libre **Icestudio**, que permite hacer circuitos digitales fácilmente, que se implementan en la placa con FPGA **Icezum Alhambra**. Todo ello es gracias a que por primera vez en 30 años disponemos de **FPGAs libres**
 
 
+![](https://github.com/Obijuan/myslides/raw/master/2017-06-01-Aula3i-Fuerteventura-Nosotros-compartimos/wiki/Fuerteventura-maker-00.jpg)
+
+
 ## Descargas
 
 | Fichero          |   Descripción  
