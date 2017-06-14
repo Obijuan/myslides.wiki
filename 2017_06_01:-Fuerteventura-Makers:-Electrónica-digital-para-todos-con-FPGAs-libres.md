@@ -41,6 +41,75 @@ La **electrónica digital** es la **base tecnológica** del mundo digital en el 
 | [[https://github.com/Obijuan/myslides/raw/master/2017-06-01-Aula3i-Fuerteventura-Nosotros-compartimos/wiki/Fuerteventura-maker-05.jpg|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2017-06-01-Aula3i-Fuerteventura-Nosotros-compartimos/wiki/Fuerteventura-maker-06.jpg|width=400px]] |
 | [[https://github.com/Obijuan/myslides/raw/master/2017-06-01-Aula3i-Fuerteventura-Nosotros-compartimos/wiki/Fuerteventura-maker-07.jpg|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2017-06-01-Aula3i-Fuerteventura-Nosotros-compartimos/wiki/Fuerteventura-maker-08.jpg|width=400px]] |
 
+## Probando los ejemplos
 
-TODO
+Para probar los ejemplos mostrados en la charla, hay que **seguir los siguientes pasos**:
+
+* Instalar Icestudio **0.3-RC1** o superior
+
+* Descargar esta colección: [Demo-Murcia-17.zip](https://github.com/Obijuan/myslides/raw/master/2017-05-20-Murcia-Meetup-Day-Electronica-digital-para-todos-con-FPGAs-libres/Demo-Murcia-17.zip) (No descomprimir el archivo)
+
+* Abrir Icestudio
+
+* **Añadir la colección a Icestudio**: Ir a la opción **Herramientas/Colecciones/Añadir**. Seleccionar el archivo descargado previamente (Demo-Murcia-17.zip)
+
+* **Seleccionar la colección Demo-Murcia-17**: Ir a la opción Select/Collection/Demo-Murcia-17
+
+* **Abrir el primer ejemplo**: Ir a Archivos/Ejemplos/Ejemplos/01_demo_alarm/01_ledon
+
+* **¡Ejemplo listo para cargar en la Icezum Alhambra!**
+
+## Probando Lattuino
+
+## Enlaces a noticias
+
+* [Éxito de público con la celebración del Murcia MEET DAY en CEEIM](https://www.ceeim.es/exito-publico-la-celebracion-del-murcia-meet-day-ceeim/)
+* [Vídeo en Youtube con entrevista a Obijuan](https://www.youtube.com/watch?v=IMuHCUzYNQo)
+* [Así fue Murcia Meetup day](https://www.youtube.com/watch?v=uvAzURddOR0)
+* [Murcia Meetup Day - Juan Manuel Amuedo](https://www.youtube.com/watch?v=DWm9OB0mvsw)
+
+## Más información
+* [App Circuit Scramble](https://play.google.com/store/apps/details?id=com.Suborbital.CircuitScramble&hl=es_419)
+* [Tarjeta Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki)
+* [Icestudio](https://github.com/FPGAwars/icestudio)
+* [Biblioteca de piezas de FreeCAD](https://github.com/FreeCAD/FreeCAD-library)
+* [Soporte Imprimible para Icezum Alhambra](https://github.com/FPGAwars/Icezum-Alhambra-3D-support/wiki)
+* [Alhambra LED](https://github.com/FPGAwars/alhambra-led/wiki). Periférico con led para la Icezum Alhambra
+* [Soporte para Servo Futaba 3003](https://github.com/Obijuan/3D-parts/wiki/Soporte-para-servo-Futaba-3003)
+* [Puntero para Servo Futaba 3003](https://github.com/Obijuan/3D-parts/wiki/Puntero-para-Servo-Futaba-3003)
+* [Alhambra Button](https://github.com/PCBPrints/Alhambra-button/wiki). Periférico con pulsador para la Icezum Alhambra
+* [APIO-ide](https://github.com/FPGAwars/apio-ide)
+* [APIO](https://github.com/FPGAwars/apio)
+* [FPGAs ICE40 de Lattice](http://www.latticesemi.com/Products/FPGAandCPLD/iCE40.aspx)
+* [Proyecto Icestorm](http://www.clifford.at/icestorm/)
+* [Repo github del icestorm](https://github.com/cliffordwolf/icestorm)
+* [Lattice_iCE40 para Platformio](http://platformio.org/platforms/lattice_ice40)
+* [Tarjeta entrenadora Icestick](http://www.latticesemi.com/icestick)
+* [Tarjeta entrenadora Go-board](https://www.nandland.com/blog/go-board-introduction.html)
+* [Tarjeta Entrenadora iCE40-HX8K Beakout Board](http://www.latticesemi.com/en/Products/DevelopmentBoardsAndKits/iCE40HX8KBreakoutBoard.aspx)
+* [Tarjeta Entrenadora Icoboard](http://icoboard.org/icoboard-1-0.html)
+* [Tarjeta Entrenadora Mystorm](https://folknologylabs.wordpress.com/2016/08/17/the-lull-before-the-storm/)
+* [Tarjeta entrenadora iCE40HX1K-EVB (Olimex)](http://iCE40HX1K-EVB/)
+* [Kicad: Herramienta libre de diseño de PCBs](http://kicad-pcb.org/)
+* [FPGAwars](http://fpgawars.github.io/)
+* [Tutorial: Diseño digital para FPGAs, con herramientas libres](https://github.com/Obijuan/open-fpga-verilog-tutorial/wiki)
+* [ACC: Apollo CPU Core](https://github.com/Obijuan/ACC/wiki)
+* [Procesador educativo: Simplez-F](https://github.com/Obijuan/simplez-fpga/wiki/Procesador-SIMPLEZ-F)
+* [Lattuino](https://github.com/INTI-CMNB/Lattuino_IP_Core/tree/10d74d61bc24e0ba2cc1f88758146afeb41382af)
+* [Core AVR para ICE40](https://github.com/INTI-CMNB/AVR_for_iCE40_IP_Core)
+
+## Créditos
+* Proyecto Icestorm, por [Clifford Wolf](https://github.com/cliffordwolf)
+* Apio, por [Jesús Arroyo](https://github.com/Jesus89)
+* Icestudio, por [Jesús Arroyo](https://github.com/Jesus89)
+* Tarjeta Icezum Alhambra v1.1, por [Eladio Delgado](https://twitter.com/EladioDM)
+* Logo de FPGAwars, por Juanillo Pino
+* [Lattuino](https://github.com/INTI-CMNB/Lattuino_IP_Core/tree/10d74d61bc24e0ba2cc1f88758146afeb41382af), por Salvador Tropea
+
+## Agradecimientos
+* A **Marta Cabrera**, de Aula 3i, por invitarme a Fuerteventura a participar de los eventos, acogerme en su casa y enseñarme la Isla. ¡Muchas gracias!
+* A **Rayco León** de Aula 3i, por toda su ayuda en las charlas, y enseñarme la Isla ¡Muchas gracias!
+* A **Pedro Monserrat Cabrera**, por enseñarme la Isla y poder disfrutar de su compañía ¡Muchas gracias!
+
+
 
