@@ -63,7 +63,9 @@ Para probar los ejemplos mostrados en la charla, hay que **seguir los siguientes
 
 La demo de Lattuino es similar a la realizada en la charla de Murcia. [Toda la documentación está accesible desde este enlace](https://github.com/Obijuan/myslides/wiki/2017_05_20:-Murcia-Meetup:-Electr%C3%B3nica-digital-para-todos-con-FPGAs-libres#probando-lattuino)
 
-[VIDEO](https://www.youtube.com/watch?v=dgA6490pq3g)
+En este vídeo, grabajo por **J. Javier Esquiva**, se puede ver la demo de Lattuino en una Icezum Alhambra
+
+[![Click to see the youtube video](http://img.youtube.com/vi/dgA6490pq3g/0.jpg)](https://www.youtube.com/watch?v=dgA6490pq3g)
 
 
 ## Enlaces a noticias
@@ -112,6 +114,6 @@ La demo de Lattuino es similar a la realizada en la charla de Murcia. [Toda la d
 * A **Marta Cabrera**, de Aula 3i, por invitarme a Fuerteventura a participar de los eventos, acogerme en su casa y enseñarme la Isla. ¡Muchas gracias!
 * A **Rayco León** de Aula 3i, por toda su ayuda en las charlas, y enseñarme la Isla ¡Muchas gracias!
 * A **Pedro Monserrat Cabrera**, por enseñarme la Isla y poder disfrutar de su compañía ¡Muchas gracias!
-
+* A **J. Javier Esquiva** por sus fotos y el vídeo de la demo de Lattuino. ¡Muchas gracias!
 
 
