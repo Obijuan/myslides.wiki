@@ -2,7 +2,7 @@
 
 # Mis presentaciones
 
-* **2017/Junio/01**: "Electrónica digital para todos con FPGAs libres". Fuerteventura Maker 2017. Aula 3i ([Más información](https://github.com/Obijuan/myslides/wiki/2017_06_01:-Fuerteventura-Makers:-Electr%C3%B3nica-digital-divertida-con-FPGAs-libres))
+* **2017/Junio/01**: "Electrónica digital para todos con FPGAs libres". Fuerteventura Maker 2017. Aula 3i ([Más información](https://github.com/Obijuan/myslides/wiki/2017_06_01:-Fuerteventura-Makers:-Electr%C3%B3nica-digital-para-todos-divertida-con-FPGAs-libres))
 
 * **2017/Junio/01**: "Nosotros compartimos". Fuerteventura Maker 2017. Aula 3i ([Más información](https://github.com/Obijuan/myslides/wiki/2017_06_01:-Fuerteventura-Makers:-Nosotros-compartimos))
 
