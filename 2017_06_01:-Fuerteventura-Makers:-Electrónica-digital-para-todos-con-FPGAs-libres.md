@@ -24,12 +24,12 @@ La **electrónica digital** es la **base tecnológica** del mundo digital en el 
 
 | Fichero          |   Descripción  
 |------------------|----------------  
-| []()             |  **Presentación**. Formato LibreOffice
-| []() | **Presentación**. Formato PDF   
-| []()   | **Colección** para Icestudio 0.3-RC1 con todos los ejemplos y bloques usados en la charla 
-| [Lattuino_Stick_t26.bin]() | **Bitstream** con **Lattuino** para la placa Icezum Alhambra
-| [Lattuino_Counter.ino]() | **Ejemplo hola mundo 1** para Lattuino: un contador binario de 4 bits
-| [Lattuino_Serial.ino]() | **Ejemplo hola mundo 2** para Lattuino: Envío de una cadena por el puerto serie
+| [2017-06-01-Aula3i-Fuerteventura-Elec-Dig-para-todos-con-FPGAs-libres.odp](https://github.com/Obijuan/myslides/raw/master/2017-06-01-Aula3i-Electronica-digital-divertida-FPGAs-libres/2017-06-01-Aula3i-Fuerteventura-Elec-Dig-para-todos-con-FPGAs-libres.odp)             |  **Presentación**. Formato LibreOffice
+| [2017-06-01-Aula3i-Fuerteventura-Elec-Dig-para-todos-con-FPGAs-libres.pdf](https://github.com/Obijuan/myslides/raw/master/2017-06-01-Aula3i-Electronica-digital-divertida-FPGAs-libres/2017-06-01-Aula3i-Fuerteventura-Elec-Dig-para-todos-con-FPGAs-libres.pdf) | **Presentación**. Formato PDF   
+| [Demo-Fuerteventura-17.zip](https://github.com/Obijuan/myslides/raw/master/2017-06-01-Aula3i-Electronica-digital-divertida-FPGAs-libres/Demo-Fuerteventura-17.zip)   | **Colección** para Icestudio 0.3-RC1 con todos los ejemplos y bloques usados en la charla 
+| [Lattuino_Stick_t26.bin](https://github.com/Obijuan/myslides/raw/master/2017-06-01-Aula3i-Electronica-digital-divertida-FPGAs-libres/demo-lattuino/Lattuino_Stick_t26.bin) | **Bitstream** con **Lattuino** para la placa Icezum Alhambra
+| [Lattuino_Counter.ino](https://github.com/Obijuan/myslides/blob/master/2017-06-01-Aula3i-Electronica-digital-divertida-FPGAs-libres/demo-lattuino/Lattuino_Counter/Lattuino_Counter.ino) | **Ejemplo hola mundo 1** para Lattuino: un contador binario de 4 bits
+| [Lattuino_Serial.ino](https://github.com/Obijuan/myslides/blob/master/2017-06-01-Aula3i-Electronica-digital-divertida-FPGAs-libres/demo-lattuino/Lattuino_Serial/Lattuino_Serial.ino) | **Ejemplo hola mundo 2** para Lattuino: Envío de una cadena por el puerto serie
 
 ## Fotos
 
