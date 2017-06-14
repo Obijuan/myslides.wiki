@@ -28,6 +28,15 @@ La **electrónica digital** es la **base tecnológica** del mundo digital en el 
 | [Lattuino_Counter.ino]() | **Ejemplo hola mundo 1** para Lattuino: un contador binario de 4 bits
 | [Lattuino_Serial.ino]() | **Ejemplo hola mundo 2** para Lattuino: Envío de una cadena por el puerto serie
 
+## Fotos
+
+* [Album de fotos en Google](https://goo.gl/photos/aMgKA4qivgCJGyU37)
+
+| [[https://github.com/Obijuan/myslides/raw/master/2017-06-01-Aula3i-Fuerteventura-Nosotros-compartimos/wiki/Fuerteventura-maker-01.jpg|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2017-06-01-Aula3i-Fuerteventura-Nosotros-compartimos/wiki/Fuerteventura-maker-02.jpg|width=400px]] |
+|--------|--------|
+| [[https://github.com/Obijuan/myslides/raw/master/2017-06-01-Aula3i-Fuerteventura-Nosotros-compartimos/wiki/Fuerteventura-maker-03.jpg|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2017-06-01-Aula3i-Fuerteventura-Nosotros-compartimos/wiki/Fuerteventura-maker-04.jpg|width=400px]] |
+| [[https://github.com/Obijuan/myslides/raw/master/2017-06-01-Aula3i-Fuerteventura-Nosotros-compartimos/wiki/Fuerteventura-maker-05.jpg|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2017-06-01-Aula3i-Fuerteventura-Nosotros-compartimos/wiki/Fuerteventura-maker-06.jpg|width=400px]] |
+| [[https://github.com/Obijuan/myslides/raw/master/2017-06-01-Aula3i-Fuerteventura-Nosotros-compartimos/wiki/Fuerteventura-maker-07.jpg|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2017-06-01-Aula3i-Fuerteventura-Nosotros-compartimos/wiki/Fuerteventura-maker-08.jpg|width=400px]] |
 
 
 TODO
