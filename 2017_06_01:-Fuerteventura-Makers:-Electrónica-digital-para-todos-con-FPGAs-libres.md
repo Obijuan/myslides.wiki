@@ -63,7 +63,7 @@ Para probar los ejemplos mostrados en la charla, hay que **seguir los siguientes
 
 La demo de Lattuino es similar a la realizada en la charla de Murcia. [Toda la documentación está accesible desde este enlace](https://github.com/Obijuan/myslides/wiki/2017_05_20:-Murcia-Meetup:-Electr%C3%B3nica-digital-para-todos-con-FPGAs-libres#probando-lattuino)
 
-VIDEO
+[VIDEO](https://www.youtube.com/watch?v=dgA6490pq3g)
 
 
 ## Enlaces a noticias
