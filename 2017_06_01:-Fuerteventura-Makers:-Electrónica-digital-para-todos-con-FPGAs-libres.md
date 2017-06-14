@@ -47,19 +47,24 @@ Para probar los ejemplos mostrados en la charla, hay que **seguir los siguientes
 
 * Instalar Icestudio **0.3-RC1** o superior
 
-* Descargar esta colección: [Demo-Murcia-17.zip](https://github.com/Obijuan/myslides/raw/master/2017-05-20-Murcia-Meetup-Day-Electronica-digital-para-todos-con-FPGAs-libres/Demo-Murcia-17.zip) (No descomprimir el archivo)
+* Descargar esta colección: [Demo-Fuerteventura-17.zip](https://github.com/Obijuan/myslides/raw/master/2017-06-01-Aula3i-Electronica-digital-divertida-FPGAs-libres/Demo-Fuerteventura-17.zip) (No descomprimir el archivo)
 
 * Abrir Icestudio
 
-* **Añadir la colección a Icestudio**: Ir a la opción **Herramientas/Colecciones/Añadir**. Seleccionar el archivo descargado previamente (Demo-Murcia-17.zip)
+* **Añadir la colección a Icestudio**: Ir a la opción **Herramientas/Colecciones/Añadir**. Seleccionar el archivo descargado previamente (Demo-Fuerteventura-17.zip)
 
-* **Seleccionar la colección Demo-Murcia-17**: Ir a la opción Select/Collection/Demo-Murcia-17
+* **Seleccionar la colección Demo-Fuerteventura-17**: Ir a la opción Select/Collection/Demo-Fuerteventura-17
 
 * **Abrir el primer ejemplo**: Ir a Archivos/Ejemplos/Ejemplos/01_demo_alarm/01_ledon
 
 * **¡Ejemplo listo para cargar en la Icezum Alhambra!**
 
 ## Probando Lattuino
+
+La demo de Lattuino es similar a la realizada en la charla de Murcia. [Toda la documentación está accesible desde este enlace](https://github.com/Obijuan/myslides/wiki/2017_05_20:-Murcia-Meetup:-Electr%C3%B3nica-digital-para-todos-con-FPGAs-libres#probando-lattuino)
+
+VIDEO
+
 
 ## Enlaces a noticias
 
