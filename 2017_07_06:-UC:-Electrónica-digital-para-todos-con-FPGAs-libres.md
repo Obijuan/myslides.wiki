@@ -95,6 +95,14 @@ Otro circuito equivalente es conectar **dos cables** desde un único bit a 1. Au
 
 ![](https://github.com/Obijuan/myslides/raw/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/wiki/03-two-ledson-one-bit-block.png)
 
+* **Ejercicio**: Hacer un circuito que encienda todos los leds impares
+
+**Solución**:
+
+https://github.com/Obijuan/myslides/raw/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/wiki/04-leds-impares.png
+
+TODO
+
 ## Más información
 * [App Circuit Scramble](https://play.google.com/store/apps/details?id=com.Suborbital.CircuitScramble&hl=es_419)
 * [Tarjeta Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki)
