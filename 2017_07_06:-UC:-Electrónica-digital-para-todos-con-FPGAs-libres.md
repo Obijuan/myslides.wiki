@@ -1,7 +1,7 @@
 ![](https://github.com/Obijuan/myslides/raw/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/wiki/2017-07-06-uc-portada.png)
 
 ## Ficha
-* **Título**: Electrónica digital para todos con FPGAs libres
+* **Título**: Electrónica digital para todos con FPGAs libres + Taller de siguelíneas con FPGAs libres
 * **Repositorio**: []()
 * **Demos**: [Ejemplos de icestudio mostrados]()
 * [Transparencias en Slideshare]()
@@ -9,12 +9,16 @@
 * **Organiza**: []()
 * **Lugares**: 
 * **Ponente**: [Juan González Gómez](https://github.com/Obijuan)
-* **Duración**: 1h
+* **Duración**: 1h Charla + 1h taller
 * **Fecha**:  06 de Julio de 2017
 
 ## Resumen
 
+En la **rimera actividad** se dió una **charla introductoria** a la electrónica digital con FPGAs libres, con una **demostración** de la creación de un sistema de alarma:
+
 La **electrónica digital** es la **base tecnológica** del mundo digital en el que vivimos. Con ella se diseñan todos los procesadores, controladores y demás chips digitales con los que se construyen dispositivos como móviles, ordenadores, televisiones, tablets, etc. A pesar de basarse en unos principios simples y fáciles de entender por cualquier persona, **la electrónica digital es poco accesible para el público no técnico**. ¿Sería posible que los niños y los no electrónicos pudiesen diseñar circuitos digitales? En esta charla se hace una demostración del uso de la herramienta libre **Icestudio**, que permite hacer circuitos digitales fácilmente, que se implementan en la placa con FPGA **Icezum Alhambra**. Todo ello es gracias a que por primera vez en 30 años disponemos de **FPGAs libres**
+
+En la **segunda hora** se hizo un **taller de Robots siguelíneas**, usando circuitos digitales implementados con Icestudio en las tarjetas ICezum Alhambra
 
 ## Descargas
 
@@ -60,6 +64,8 @@ La demo de Lattuino es similar a la realizada en la charla de Murcia. [Toda la d
 En este vídeo, grabajo por **J. Javier Esquiva**, se puede ver la demo de Lattuino en una Icezum Alhambra
 
 [![Click to see the youtube video](http://img.youtube.com/vi/dgA6490pq3g/0.jpg)](https://www.youtube.com/watch?v=dgA6490pq3g)
+
+## Taller de robots siguelíneas con FPGAs libres
 
 ## Más información
 * [App Circuit Scramble](https://play.google.com/store/apps/details?id=com.Suborbital.CircuitScramble&hl=es_419)
