@@ -3,7 +3,7 @@
 ## Ficha
 * **Título**: Electrónica digital para todos con FPGAs libres + Taller de robots siguelíneas con FPGAs libres
 * **Repositorio**: [2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres](https://github.com/Obijuan/myslides/tree/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres)
-* **Demos**: [Ejemplos de icestudio mostrados]()
+* **Demos**: [Ejemplos de icestudio mostrados](https://github.com/Obijuan/myslides/tree/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/Demo-uc-17/examples)
 * [Transparencias en Slideshare]()
 * **Evento**: 
 * **Organiza**: []()
