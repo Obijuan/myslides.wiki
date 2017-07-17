@@ -7,14 +7,14 @@
 * [Transparencias en Slideshare](https://es.slideshare.net/obijuan_cube/electrnica-digital-para-todos-con-fpgas-libres-77947869)
 * **Evento**: [Robótica, Arduino y Hardware libre](http://web.unican.es/cursosdeverano/Cursos/Paginas/Detalle-curso.aspx?p_id=2513). Curso de Verano de la Universidad de Cantabria
 * **Organiza**: [Iberobotics](https://www.iberobotics.com/actividades/curso-verano-uc-robotica-arduino-hardware-libre/)
-* **Lugar**:  
+* **Lugar**:  Centro Municipal de Empresas. Pol. Industrial de Trascueto, s/n. Revilla de Camargo
 * **Ponente**: [Juan González Gómez](https://github.com/Obijuan)
 * **Duración**: 1h Charla + 1h taller
 * **Fecha**:  06 de Julio de 2017
 
 ## Resumen
 
-En la **rimera actividad** se dió una **charla introductoria** a la electrónica digital con FPGAs libres, con una **demostración** de la creación de un sistema de alarma:
+En la **primera actividad** se dió una **charla introductoria** a la electrónica digital con FPGAs libres, con una **demostración** de la creación de un sistema de alarma:
 
 La **electrónica digital** es la **base tecnológica** del mundo digital en el que vivimos. Con ella se diseñan todos los procesadores, controladores y demás chips digitales con los que se construyen dispositivos como móviles, ordenadores, televisiones, tablets, etc. A pesar de basarse en unos principios simples y fáciles de entender por cualquier persona, **la electrónica digital es poco accesible para el público no técnico**. ¿Sería posible que los niños y los no electrónicos pudiesen diseñar circuitos digitales? En esta charla se hace una demostración del uso de la herramienta libre **Icestudio**, que permite hacer circuitos digitales fácilmente, que se implementan en la placa con FPGA **Icezum Alhambra**. Todo ello es gracias a que por primera vez en 30 años disponemos de **FPGAs libres**
 
