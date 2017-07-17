@@ -83,6 +83,10 @@ Haremos **circuitos digitales muy básicos** para aprender a manejar **icestudio
 
 Comenzamos con el circuito "hola mundo" que simplemente **enciende un led**:
 
+![](https://github.com/Obijuan/myslides/raw/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/wiki/01-ledon.png)
+
+Con este ejemplo aprendemos a crear pines de salida y a tirar cables. Ahora usaremos una de las características más importantes del hardware: el **paralelismo**. Para encender 2 leds, hacemos un "copy & paste" del circuito original, y cambiamos el LED0 por LED7:
+
 TODO
 
 ## Más información
