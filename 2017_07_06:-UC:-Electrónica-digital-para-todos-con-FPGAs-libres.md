@@ -24,9 +24,9 @@ En la **segunda hora** se hizo un **taller de Robots siguelíneas**, usando circ
 
 | Fichero          |   Descripción  
 |------------------|----------------  
-| []()             |  **Presentación**. Formato LibreOffice
-| []() | **Presentación**. Formato PDF   
-| []()   | **Colección** para Icestudio 0.3-RC1 con todos los ejemplos y bloques usados en la charla 
+| [2017-07-06-Introduccion-FPGAs-Libres.odp](https://github.com/Obijuan/myslides/raw/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/2017-07-06-Introduccion-FPGAs-Libres.odp)             |  **Presentación**. Formato LibreOffice
+| [2017-07-06-Introduccion-FPGAs-Libres.pdf](https://github.com/Obijuan/myslides/raw/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/2017-07-06-Introduccion-FPGAs-Libres.pdf) | **Presentación**. Formato PDF   
+| [Demo-uc-17.zip](https://github.com/Obijuan/myslides/raw/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/Demo-uc-17.zip)   | **Colección** para Icestudio 0.3 con todos los ejemplos y bloques usados en la charla 
 | []() | **Bitstream** con **Lattuino** para la placa Icezum Alhambra
 | []() | **Ejemplo hola mundo 1** para Lattuino: un contador binario de 4 bits
 | []() | **Ejemplo hola mundo 2** para Lattuino: Envío de una cadena por el puerto serie
