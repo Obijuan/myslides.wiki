@@ -11,6 +11,7 @@
 * **Ponente**: [Juan González Gómez](https://github.com/Obijuan)
 * **Duración**: 1h Charla + 1h taller
 * **Fecha**:  06 de Julio de 2017
+* **Destacado**: Este ha sido el primer taller en España (y posiblemente en el mundo) en poner en marcha robots seguidores de Línea con FPGAs libres :-)
 
 ## Resumen
 
