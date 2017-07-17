@@ -91,9 +91,9 @@ Ahora usaremos una de las características más importantes del hardware: el **p
 
 ![](https://github.com/Obijuan/myslides/raw/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/wiki/02-two-ledson.png)
 
-Otro circuito equivalente es conectar **dos cables** desde un único bit a 1. Aunque en el dibujo aparecen como 2 cables conectados, en realidad se trata de 2 cables independientes y hay que tirarlos como sales: desde la parte derecha del bloque 1 hasta la parte izquierda de cada bloque amarillo de salida
+Otro circuito equivalente es conectar **dos cables** desde un único bit a 1. Aunque en el dibujo aparecen como 2 cables conectados, en realidad se trata de 2 cables independientes y hay que tirarlos como tales: desde la parte derecha del bloque 1 hasta la parte izquierda de cada bloque amarillo de salida
 
-TODO
+![](https://github.com/Obijuan/myslides/raw/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/wiki/03-two-ledson-one-bit-block.png)
 
 ## Más información
 * [App Circuit Scramble](https://play.google.com/store/apps/details?id=com.Suborbital.CircuitScramble&hl=es_419)
