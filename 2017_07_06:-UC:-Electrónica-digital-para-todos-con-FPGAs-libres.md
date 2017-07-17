@@ -99,7 +99,7 @@ Otro circuito equivalente es conectar **dos cables** desde un único bit a 1. Au
 
 **Solución**:
 
-https://github.com/Obijuan/myslides/raw/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/wiki/04-leds-impares.png
+![](https://github.com/Obijuan/myslides/raw/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/wiki/04-leds-impares.png)
 
 TODO
 
