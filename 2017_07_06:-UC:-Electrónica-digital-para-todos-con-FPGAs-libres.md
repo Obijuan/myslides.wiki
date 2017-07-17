@@ -68,6 +68,11 @@ La demo de Lattuino es similar a la realizada en la charla de Murcia. [Toda la d
 
 ## Taller de robots siguelíneas con FPGAs libres
 
+El taller se divide en 5 bloques. En el **primero** instalaremos la colección uc-robot, con los componentes y ejemplos de icestudio usados en este taller. En el **segundo** haremos circuitos digitales básicos muy sencilos, para familiarizarnos con [icestudio](https://github.com/FPGAwars/icestudio) y la placa [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki). En la **tercera** parte calibraremos los motores, para que se queden parados (Al ser servos trucados, hay que ajustar su posición de stop). Haremos circuitos básicos de movimiento del robot. En la siguiente parte calibraremos los **sensores de IR** y finalmente, en la **quinta** parte haremos que el robot **siga la línea negra**
+
+
+### Bloque I: Instalando la colección con los ejemplos
+
 El primer paso es instalar esta colección en Icestudio: [uc-robot.zip](https://github.com/Obijuan/myslides/raw/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/uc-robot.zip), que contiene todos los ejemplos y bloques usados en el taller
 
 
