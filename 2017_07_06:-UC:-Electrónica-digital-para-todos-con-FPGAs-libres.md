@@ -68,7 +68,9 @@ La demo de Lattuino es similar a la realizada en la charla de Murcia. [Toda la d
 
 ## Taller de robots siguelíneas con FPGAs libres
 
-TODO
+El primer paso es instalar esta colección en Icestudio: [uc-robot.zip](https://github.com/Obijuan/myslides/raw/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/uc-robot.zip), que contiene todos los ejemplos y bloques usados en el taller
+
+
 
 ## Más información
 * [App Circuit Scramble](https://play.google.com/store/apps/details?id=com.Suborbital.CircuitScramble&hl=es_419)
