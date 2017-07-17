@@ -35,7 +35,7 @@ En la **segunda hora** se hizo un **taller de Robots siguelíneas**, usando circ
 
 ## Fotos
 
-* [Album de fotos en Google](https://photos.app.goo.gl/llQ2ptTyl0rRIxSz2)
+* [Album de fotos completo en Google](https://photos.app.goo.gl/llQ2ptTyl0rRIxSz2)
 
 | [[https://github.com/Obijuan/myslides/raw/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/wiki/curso-uc-01.jpg|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/wiki/curso-uc-02.jpg|width=400px]] |
 |--------|--------|
