@@ -87,6 +87,8 @@ Comenzamos con el circuito "hola mundo" que simplemente **enciende un led**:
 
 Con este ejemplo aprendemos a crear pines de salida y a tirar cables. Ahora usaremos una de las características más importantes del hardware: el **paralelismo**. Para encender 2 leds, hacemos un "copy & paste" del circuito original, y cambiamos el LED0 por LED7:
 
+![](https://github.com/Obijuan/myslides/raw/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/wiki/02-two-ledson.png)
+
 TODO
 
 ## Más información
