@@ -77,7 +77,13 @@ El taller se divide en 5 bloques. En el **primero** instalaremos la colección u
 
 El primer paso es instalar esta colección en Icestudio: [uc-robot.zip](https://github.com/Obijuan/myslides/raw/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/uc-robot.zip), que contiene todos los ejemplos y bloques usados en el taller
 
+### Bloque II: Ejemplos básicos
 
+Haremos **circuitos digitales muy básicos** para aprender a manejar **icestudio** y aprender a sintetizar los circuitos en la placa **Icezum Alhambra**
+
+Comenzamos con el circuito "hola mundo" que simplemente **enciende un led**:
+
+TODO
 
 ## Más información
 * [App Circuit Scramble](https://play.google.com/store/apps/details?id=com.Suborbital.CircuitScramble&hl=es_419)
