@@ -13,6 +13,8 @@
 * **Fecha**:  06 de Julio de 2017
 * **Destacado**: Este ha sido el primer taller en España (y posiblemente en el mundo) en poner en marcha robots seguidores de Línea con FPGAs libres :-)
 
+![](https://github.com/Obijuan/myslides/raw/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/wiki/curso-uc-07.jpg)
+
 ## Resumen
 
 En la **primera actividad** se dió una **charla introductoria** a la electrónica digital con FPGAs libres, con una **demostración** de la creación de un sistema de alarma:
