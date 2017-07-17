@@ -46,29 +46,29 @@ En la **segunda hora** se hizo un **taller de Robots siguelíneas**, usando circ
 
 Para probar los ejemplos mostrados en la charla, hay que **seguir los siguientes pasos**:
 
-* Instalar Icestudio **0.3-RC1** o superior
+* Instalar Icestudio **0.3** o superior
 
-* Descargar esta colección: [Demo-Fuerteventura-17.zip](https://github.com/Obijuan/myslides/raw/master/2017-06-01-Aula3i-Electronica-digital-divertida-FPGAs-libres/Demo-Fuerteventura-17.zip) (No descomprimir el archivo)
+* Descargar esta colección: [Demo-uc-17.zip](https://github.com/Obijuan/myslides/raw/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/Demo-uc-17.zip) (No descomprimir el archivo)
 
 * Abrir Icestudio
 
-* **Añadir la colección a Icestudio**: Ir a la opción **Herramientas/Colecciones/Añadir**. Seleccionar el archivo descargado previamente (Demo-Fuerteventura-17.zip)
+* **Añadir la colección a Icestudio**: Ir a la opción **Herramientas/Colecciones/Añadir**. Seleccionar el archivo descargado previamente (Demo-uc-17.zip)
 
-* **Seleccionar la colección Demo-Fuerteventura-17**: Ir a la opción Select/Collection/Demo-Fuerteventura-17
+* **Seleccionar la colección Demo-uc-17**: Ir a la opción Select/Collection/Demo-uc-17
 
 * **Abrir el primer ejemplo**: Ir a Archivos/Ejemplos/Ejemplos/01_demo_alarm/01_ledon
 
 * **¡Ejemplo listo para cargar en la Icezum Alhambra!**
 
+* Repetir los pasos pero con la colleción del taller: [uc-robot.zip](https://github.com/Obijuan/myslides/raw/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/uc-robot.zip)
+
 ## Probando Lattuino
 
 La demo de Lattuino es similar a la realizada en la charla de Murcia. [Toda la documentación está accesible desde este enlace](https://github.com/Obijuan/myslides/wiki/2017_05_20:-Murcia-Meetup:-Electr%C3%B3nica-digital-para-todos-con-FPGAs-libres#probando-lattuino)
 
-En este vídeo, grabajo por **J. Javier Esquiva**, se puede ver la demo de Lattuino en una Icezum Alhambra
-
-[![Click to see the youtube video](http://img.youtube.com/vi/dgA6490pq3g/0.jpg)](https://www.youtube.com/watch?v=dgA6490pq3g)
-
 ## Taller de robots siguelíneas con FPGAs libres
+
+TODO
 
 ## Más información
 * [App Circuit Scramble](https://play.google.com/store/apps/details?id=com.Suborbital.CircuitScramble&hl=es_419)
@@ -109,5 +109,5 @@ En este vídeo, grabajo por **J. Javier Esquiva**, se puede ver la demo de Lattu
 * [Lattuino](https://github.com/INTI-CMNB/Lattuino_IP_Core/tree/10d74d61bc24e0ba2cc1f88758146afeb41382af), por Salvador Tropea
 
 ## Agradecimientos
-
+* A Ivan Bermejo, Director el curso y CEO de [Iberobotics](https://www.iberobotics.com/) por invitarme a participar en el curso, y por enseñarme Santander. ¡Muchas gracias! :-)
 
