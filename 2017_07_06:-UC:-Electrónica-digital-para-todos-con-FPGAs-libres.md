@@ -116,5 +116,5 @@ El primer paso es instalar esta colección en Icestudio: [uc-robot.zip](https://
 * [Lattuino](https://github.com/INTI-CMNB/Lattuino_IP_Core/tree/10d74d61bc24e0ba2cc1f88758146afeb41382af), por Salvador Tropea
 
 ## Agradecimientos
-* A **Ivan Bermejo**, Director el curso y CEO de [Iberobotics](https://www.iberobotics.com/) por invitarme a participar en el curso, por enseñarme Santander y por toda su ayuda. ¡Muchisimas gracias! :-)
+* A **Ivan Bermejo**, Director el curso y CEO de [Iberobotics](https://www.iberobotics.com/) por invitarme a participar en el curso, por enseñarme Santander y regalarme uno de los robots. ¡Muchisimas gracias! :-)
 * A **Jose Andrés Echevarría**, profesor en el IES Valentín Turienzo, por enseñarme Santander, su ayuda en el taller, y estar todo el rato pendiente de mi. ¡Muchísimas gracias! :-)
