@@ -6,8 +6,8 @@
 * **Demos**: [Ejemplos de icestudio mostrados](https://github.com/Obijuan/myslides/tree/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/Demo-uc-17/examples)
 * [Transparencias en Slideshare](https://es.slideshare.net/obijuan_cube/electrnica-digital-para-todos-con-fpgas-libres-77947869)
 * **Evento**: [Robótica, Arduino y Hardware libre](http://web.unican.es/cursosdeverano/Cursos/Paginas/Detalle-curso.aspx?p_id=2513). Curso de Verano de la Universidad de Cantabria
-* **Organiza**: []()
-* **Lugares**: 
+* **Organiza**: [Iberobotics](https://www.iberobotics.com/actividades/curso-verano-uc-robotica-arduino-hardware-libre/)
+* **Lugar**:  
 * **Ponente**: [Juan González Gómez](https://github.com/Obijuan)
 * **Duración**: 1h Charla + 1h taller
 * **Fecha**:  06 de Julio de 2017
