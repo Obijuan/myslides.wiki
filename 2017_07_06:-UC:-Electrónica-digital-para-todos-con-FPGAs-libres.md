@@ -40,7 +40,7 @@ En la **segunda hora** se hizo un **taller de Robots siguelíneas**, usando circ
 | [[https://github.com/Obijuan/myslides/raw/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/wiki/curso-uc-01.jpg|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/wiki/curso-uc-02.jpg|width=400px]] |
 |--------|--------|
 | [[https://github.com/Obijuan/myslides/raw/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/wiki/curso-uc-03.jpg|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/wiki/curso-uc-04.jpg|width=400px]] |
-| [[https://github.com/Obijuan/myslides/raw/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/wiki/curso-uc-05.jpg|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/wiki/curso-uc-06.jpg|width=400px]] |
+| [[https://github.com/Obijuan/myslides/raw/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/wiki/curso-uc-05.jpg|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/wiki/curso-uc-6.jpg|width=400px]] |
 
 ## Probando los ejemplos
 
