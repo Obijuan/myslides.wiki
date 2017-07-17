@@ -33,7 +33,7 @@ En la **segunda hora** se hizo un **taller de Robots siguelíneas**, usando circ
 
 ## Fotos
 
-* []()
+* [Album de fotos en Google](https://photos.app.goo.gl/llQ2ptTyl0rRIxSz2)
 
 | [[|width=400px]] | [[|width=400px]] |
 |--------|--------|
