@@ -143,4 +143,4 @@ TODO
 
 ## Agradecimientos
 * A **Ivan Bermejo**, Director el curso y CEO de [Iberobotics](https://www.iberobotics.com/) por invitarme a participar en el curso, por enseñarme Santander y regalarme uno de los robots. ¡Muchisimas gracias! :-)
-* A **Jose Andrés Echevarría**, profesor en el IES Valentín Turienzo, por enseñarme Santander, su ayuda en el taller, y estar todo el rato pendiente de mi. ¡Muchísimas gracias! :-)
+* A **Jose Andrés Echevarría**, profesor en el IES Valentín Turienzo, por enseñarme Santander, su ayuda en el taller, y llevarme a todos los sitios. ¡Muchísimas gracias! :-)
