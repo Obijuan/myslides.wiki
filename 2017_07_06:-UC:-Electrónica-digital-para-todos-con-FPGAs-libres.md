@@ -182,6 +182,12 @@ El circuito que implementa este comportamiento es el siguiente:-
 
 La clave está en darse cuenta de que cuando el sensor derecho detecta blanco, hay que parar el motor izquierdo, y cuando el sensor izquierdo detecta blanco, hay que parar el motor derecho. Es decir, que **el sensor derecho controla el motor izquierdo**, y el **sensor izquierdo el motor derecho**
 
+### Vídeo
+
+En este vídeo se puede ver el comportamiento del robot en acción:
+
+[![Click to see the youtube video](http://img.youtube.com/vi/13WkGOZNmq4/0.jpg)](https://www.youtube.com/watch?v=13WkGOZNmq4)
+
 
 ## Más información
 * [App Circuit Scramble](https://play.google.com/store/apps/details?id=com.Suborbital.CircuitScramble&hl=es_419)
