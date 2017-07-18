@@ -166,9 +166,22 @@ Ya tenemos todos los elementos listos para que el robot se pueda mover de forma 
 
 Este comportamiento es muy divertido. Si se coloca sobre una mesa cuya superficie sea detectada como blanco, el robot empezará a moverse. Al llegar al borde, el sensor de IR detectará negro (el negro es equivalente a una distancia muy larga) y se parará. Justo en el momento en el que parece que se va a caer al suelo :-)
 
-Y por último, implementaremos un **algoritmo de seguimiento de la línea negra**.
+Y por último, implementaremos un **algoritmo de seguimiento de la línea negra**. El que usaremos está definido por estos dibujos:
+
+![](https://github.com/Obijuan/myslides/raw/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/wiki/Robot-linea-negra-algoritmo.png)
+
+Cuando los dos sensores están sobre la línea negra, el robot debe avanzar hacia adelante. En un momento dado, hay una curva hacia la izquierda. El sensor derecho sale primero y pasa a leer blanco, mientras que el sensor izquierdo sigue leyendo 1. En ese caso el robot debe girar hacia la derecha, hasta lograr que el sensor derecha vuelva a leer 1. Es giro a la izquierda se consigue moviendo el motor derecho, y que el izquierdo esté parado
+
+El caso de la curva hacia la derecha es el caso contrario. El sensor izquierdo se sale antes y pasa a detectar blanco, mientras que el sensor derecho detecta negro. En ese momento hay que girar a la derecha, activando el motor izquierdo y parando el derecho
+
+Si los dos sensores leen blanco, consideraremos que el robot está fuera de la línea y haremos que se pare
+
+El circuito que implementa este comportamiento es el siguiente:-
 
 ![](https://github.com/Obijuan/myslides/raw/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/wiki/13-robot-sigue-lineas.png)
+
+La clave está en darse cuenta de que cuando el sensor derecho detecta blanco, hay que parar el motor izquierdo, y cuando el sensor izquierdo detecta blanco, hay que parar el motor derecho. Es decir, que **el sensor derecho controla el motor izquierdo**, y el **sensor izquierdo el motor derecho**
+
 
 ## Más información
 * [App Circuit Scramble](https://play.google.com/store/apps/details?id=com.Suborbital.CircuitScramble&hl=es_419)
