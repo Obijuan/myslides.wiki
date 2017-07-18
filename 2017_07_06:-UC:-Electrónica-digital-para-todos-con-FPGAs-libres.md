@@ -133,6 +133,14 @@ Desde el menú **Básico/constante**, colocamos un **bloque constante**, que nos
 
 Empezamos con el valor por defecto: 144. Cargamos el circuito y probamos. Este valor lo vamos modificando hasta que encontremos uno en el que **el motor se queda totalmente parado**. En el caso del servo que estoy usando yo lo he conseguido con el **valor 140**
 
+**Repetimos** el procedimiento para **el otro servo**, conectado a otro pin de la placa, por ejemplo el D1. En mi caso el valor obtenido es **138**
+
+Con los dos motores conectados, y ya calibrados, hacemos el **primer circuito para que el robot se mueva hacia adelante**. Es importante darse cuenta de que los motores están colocados en el robot con diferentes orientaciones (en espejo), de manera que para que el robot avance en línea recta, los motores se mueven en **sentidos diferente** (un lo hace en sentido horario, y el otro en sentido anti-horario). Por ello, los sentidos de giro de ambos motores siempre serán diferentes, y por eso usamos una **puerta NOT**
+
+El circuito es el siguiente:
+
+
+
 ### Bloque IV: Sensores ir
 
 TODO
