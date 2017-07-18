@@ -111,7 +111,21 @@ Modificamos el pulsador 2 añadiendo el componente **Pulsador de Cambio**, y com
 
 ### Bloque III: Motores
 
-TODO
+Los motores que lleva nuestro robot son **servos trucados**. Un servo es un motor que se mueve a una posición determinada, y permanece ahí hasta que le indiquemos la siguiente. Es decir, no tiene rotación continua. Se usan para hacer robots articulados o mover lo alerones de los aviones de radio-control. 
+
+Sin embargo, es posible "trucar" los servos, eliminando su tope interior y modificando el potenciómetro, consiguiendo que lo podamos mover de forma continua. Eso es lo que hemos hecho en nuestro robot
+
+Cuando se usan servos trucados, es necesario **calibrarlos**. Hay que determinar el valor de su **posición de parado**.
+
+El primer paso es hacer un circuito muy básico, para mover/parar el motor. Conectaremos uno de los pulsadores al motor, de manera que al apretarlo el motor gire, y al volver a apretarlo se pare
+
+El controlador del motor que usaremos es el **Motorbit-Custom**. Con él haremos este circuito:
+
+![](https://github.com/Obijuan/myslides/raw/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/wiki/07-Motor-on-off.png)
+
+El controlador tiene **2 bits de entrada**: uno para controlar el **encendido/apagado** del motor. El otro para determinar su **sentido de giro**: horario/antihorario. Este controlador NO permite modificar la velocidad del servo.
+
+Conectamos el servo al **pin D0** y cargamos el circuito. Al apretar SW1 el motor se moverá con más velocidad y al volver a apretarlo se parará o se moverá con menos velocidad. Si no se para completamente, que es lo más normal, significa que **tenemos que calibrarlo**
 
 ### Bloque IV: Sensores ir
 
