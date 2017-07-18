@@ -105,6 +105,10 @@ Para leer información del exterior creamos **pines de entrada**. La tarjeta ice
 
 ![](https://github.com/Obijuan/myslides/raw/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/wiki/05-pulsadores-test.png)
 
+Modificamos el pulsador 2 añadiendo el componente **Pulsador de Cambio**, y comparamos la diferencia de comportamiento. Ahora, al apretar sw2, el led se enciende, igual que antes, pero al soltarlo, el led permanece encendido. Es decir, es un **pulsador que tiene memoria**, a diferencia del sw1.  Si volvemos a realizar la operación, el led se apaga. Con cada operación de apretar-soltar el **led cambia de estado**
+
+![](https://github.com/Obijuan/myslides/raw/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/wiki/06-pulsador-con-memoria-sin-memoria.png)
+
 ## Más información
 * [App Circuit Scramble](https://play.google.com/store/apps/details?id=com.Suborbital.CircuitScramble&hl=es_419)
 * [Tarjeta Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki)
