@@ -109,6 +109,18 @@ Modificamos el pulsador 2 añadiendo el componente **Pulsador de Cambio**, y com
 
 ![](https://github.com/Obijuan/myslides/raw/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/wiki/06-pulsador-con-memoria-sin-memoria.png)
 
+### Bloque III: Motores
+
+TODO
+
+### Bloque IV: Sensores ir
+
+TODO
+
+### Bloque V: Robot siguelíneas
+
+TODO
+
 ## Más información
 * [App Circuit Scramble](https://play.google.com/store/apps/details?id=com.Suborbital.CircuitScramble&hl=es_419)
 * [Tarjeta Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki)
