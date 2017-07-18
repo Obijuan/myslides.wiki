@@ -139,7 +139,9 @@ Con los dos motores conectados, y ya calibrados, hacemos el **primer circuito pa
 
 El circuito es el siguiente:
 
+![](https://github.com/Obijuan/myslides/raw/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/wiki/09-robot-adelante-parado.png)
 
+Si el robot se moviese hacia atrás, en vez de hacia adelante, sólo hay que cambiar el bit 0 por un bit 1. Si cuando debiese estar parado alguno de los motores se mueve, es necesaria una recalibración, cambiando las constantes ST de los motores
 
 ### Bloque IV: Sensores ir
 
