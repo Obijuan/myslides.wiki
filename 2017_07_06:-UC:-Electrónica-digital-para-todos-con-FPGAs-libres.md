@@ -158,9 +158,17 @@ Los **sensores de IR** los leemos igual que si fueran pulsadores. Lo primero es 
 Colocamos debajo de los sensores un papel con negro y blanco y verificamos si a la altura a la que están los sensores los leds se apagan al leer blanco y se encienden al detectar negro. En caso de que no sea así, ajustamos su potenciómetro hasta que ocurra esto
 
 
-### Bloque V: Robot siguelíneas
+### Bloque V: Robot autónomo
 
-TODO
+Ya tenemos todos los elementos listos para que el robot se pueda mover de forma **autónoma**. Implementaremos un primer comportamiento muy sencillo: hacer que el **robot avance** hasta que un **sensor detecte negro**. Es el ejemplo similar al del botón de avance en línea recta, pero ahora con el sensore de IR:
+
+![](https://github.com/Obijuan/myslides/raw/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/wiki/12-robot-stop-negro.png)
+
+Este comportamiento es muy divertido. Si se coloca sobre una mesa cuya superficie sea detectada como blanco, el robot empezará a moverse. Al llegar al borde, el sensor de IR detectará negro (el negro es equivalente a una distancia muy larga) y se parará. Justo en el momento en el que parece que se va a caer al suelo :-)
+
+Y por último, implementaremos un **algoritmo de seguimiento de la línea negra**.
+
+![](https://github.com/Obijuan/myslides/raw/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/wiki/13-robot-sigue-lineas.png)
 
 ## Más información
 * [App Circuit Scramble](https://play.google.com/store/apps/details?id=com.Suborbital.CircuitScramble&hl=es_419)
