@@ -101,7 +101,9 @@ Otro circuito equivalente es conectar **dos cables** desde un único bit a 1. Au
 
 ![](https://github.com/Obijuan/myslides/raw/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/wiki/04-leds-impares.png)
 
-TODO
+Para leer información del exterior creamos **pines de entrada**. La tarjeta icezum alhambra tiene 2 **pulsadores externos**, para hacer pruebas. En este ejemplo los conectamos directamente a dos leds, de manera que al apretar un pulsador se recibe un 1, que se transmite por el cable al led, encendiéndolo. Al soltar el botón, se envía un 0 y el led se apaga
+
+![](https://github.com/Obijuan/myslides/raw/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/wiki/05-pulsadores-test.png)
 
 ## Más información
 * [App Circuit Scramble](https://play.google.com/store/apps/details?id=com.Suborbital.CircuitScramble&hl=es_419)
