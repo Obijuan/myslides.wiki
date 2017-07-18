@@ -151,7 +151,12 @@ Si el robot se moviese hacia atrás, en vez de hacia adelante, sólo hay que cam
 
 ### Bloque IV: Sensores ir
 
-TODO
+Los **sensores de IR** los leemos igual que si fueran pulsadores. Lo primero es **calibrarlos**. Los colocamos en el robot, los conectamos a las entradas digitales D13 y D12 y hacemos un circuito de prueba y calibración, que simplemente saca su valor por los leds
+
+![](https://github.com/Obijuan/myslides/raw/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/wiki/11-Probando-sensores-IR.png)
+
+Colocamos debajo de los sensores un papel con negro y blanco y verificamos si a la altura a la que están los sensores los leds se apagan al leer blanco y se encienden al detectar negro. En caso de que no sea así, ajustamos su potenciómetro hasta que ocurra esto
+
 
 ### Bloque V: Robot siguelíneas
 
