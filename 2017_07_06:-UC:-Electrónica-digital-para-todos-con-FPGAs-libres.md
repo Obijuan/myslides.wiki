@@ -127,6 +127,12 @@ El controlador tiene **2 bits de entrada**: uno para controlar el **encendido/ap
 
 Conectamos el servo al **pin D0** y cargamos el circuito. Al apretar SW1 el motor se moverá con más velocidad y al volver a apretarlo se parará o se moverá con menos velocidad. Si no se para completamente, que es lo más normal, significa que **tenemos que calibrarlo**
 
+Desde el menú **Básico/constante**, colocamos un **bloque constante**, que nos permite introducir valores para la calibración. Le damos el nombre que queramos (por ejemplo ST) y lo conectamos al **parámetro ST** del componente MotorBit-custom
+
+![](https://github.com/Obijuan/myslides/raw/master/2017-07-06-Curso-Verano-UC-Introduccion-FPGAs-libres/wiki/08-Motor-calibracion.png)
+
+Empezamos con el valor por defecto: 144. Cargamos el circuito y probamos. Este valor lo vamos modificando hasta que encontremos uno en el que **el motor se queda totalmente parado**. En el caso del servo que estoy usando yo lo he conseguido con el **valor 140**
+
 ### Bloque IV: Sensores ir
 
 TODO
