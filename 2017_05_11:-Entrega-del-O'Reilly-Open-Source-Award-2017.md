@@ -37,15 +37,10 @@ En este vídeo de la **entrega de los premios**:
 |  Medio  | Descripción
 |---------|------------
 | ![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Rtve-logo.png)        | [Marca España - Juan González, ganador del Óscar de Código Abierto](http://www.rtve.es/alacarta/audios/marca-espana/marca-espana-juan-gonzalez-ganador-del-oscar-codigo-abierto-15-06-17/4066052/). 15-Junio-217. RTVE. Entrevista en el programa de Radio Marca España
+| ![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/La-rueca-logo.png)  | [Entrevistamos a Juan González, trabajador de La Rueca Asociación y primer español galardonado con el O’Reilly Open Source Award por su contribución al software libre}(http://www.larueca.info/entrevista-juan-gonzalez-tecnolab-la-rueca-o-reilly-open-source-award/). 6-Junio-2017. Entrada en el blog de la Rueca Asociación con la entrevista que me hicieron
 
 
-|--------
-| [[Archivo:La-rueca-logo.png|200px]] 
-| 
-* [http://www.larueca.info/entrevista-juan-gonzalez-tecnolab-la-rueca-o-reilly-open-source-award/ Entrevistamos a Juan González, trabajador de La Rueca Asociación y primer español galardonado con el O’Reilly Open Source Award por su contribución al software libre]
-* '''Fecha''': 6-Junio-2017
-* '''Medio''': Blog de La Rueca Asociación
-* '''Explicación''':  Entrada en el blog sobre la entrevista que me hicieron en La Rueca Asociación
+
 |--------
 | [[Archivo:Droid-talks-logo.png|200px]] 
 | 
