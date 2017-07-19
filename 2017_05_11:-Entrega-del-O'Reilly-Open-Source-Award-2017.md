@@ -9,7 +9,7 @@
 
 ## Resumen
 
-El 11 de Mayo de 2017 se anunciaron los 5 ganadores de los [premios O'Reilly Open Source]([O'Reilly Open Source Award 2017]), concedido a personas que destacan por sus ....
+El 11 de Mayo de 2017 se anunciaron los 5 ganadores de los [premios O'Reilly Open Source](https://en.wikipedia.org/wiki/O%27Reilly_Open_Source_Award), concedido a personas que destacan por sus ....
 
 
 ## Fotos
