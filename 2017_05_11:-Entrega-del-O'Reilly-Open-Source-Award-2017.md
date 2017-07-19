@@ -21,9 +21,9 @@ Los premios se entregaron el Jueves, 11 de Mayo, en el escenario principal del c
 
 | [[https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Oreilly-open-source-award-03.jpg|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Oreilly-open-source-award-04.jpg|width=400px]] |
 |--------|--------|
-| [[https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Oreilly-open-source-award-05.jpg|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Oreilly-open-source-award-06.jpg|width=400px]] |
+| [[https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Oreilly-open-source-award-10.jpg|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Oreilly-open-source-award-06.jpg|width=400px]] |
 | [[https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Oreilly-open-source-award-08.jpg|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Oreilly-open-source-award-09.jpg|width=400px]] |
-| [[https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Oreilly-open-source-award-10.jpg|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Oreilly-open-source-award-11.jpg|width=400px]] |
+| [[https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Oreilly-open-source-award-05.jpg|width=400px]] | [[https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Oreilly-open-source-award-11.jpg|width=400px]] |
 
 
 ### Vídeo
