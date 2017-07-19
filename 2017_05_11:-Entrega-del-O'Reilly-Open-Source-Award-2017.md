@@ -60,24 +60,22 @@ La noticia sobre los premios O'Reilly 2017 tuvo **mucha repercusión en los medi
 
 ![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Elperiodico-logo.png)
 
-* [http://www.elperiodico.com/es/noticias/tecnologia/espanol-gana-por-primera-vez-los-premios-software-libre-google-6033791 Un español gana por primera vez los premios de software libre de Google]
-* '''Fecha''': 12-Mayo-2017
-* '''Medio''': elperiodico.com
-* '''Explicación''':  Noticia sobre el premio que gané: O'Reilly Open Source Award :-)
+* [Un español gana por primera vez los premios de software libre de Google](http://www.elperiodico.com/es/noticias/tecnologia/espanol-gana-por-primera-vez-los-premios-software-libre-google-6033791). **12-Mayo-2017**. Noticia en elperiodico.com
 
 
 ![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Abc-es-logo.png) 
-* [http://agencias.abc.es/agencias/noticia.asp?noticia=2497831 Un español gana por primera vez los premios de software libre de Google]
-* '''Fecha''': 12-Mayo-2017
-* '''Medio''': ABC
-* '''Explicación''':  Noticia sobre el premio que gané: O'Reilly Open Source Award :-)
+* [Un español gana por primera vez los premios de software libre de Google](http://agencias.abc.es/agencias/noticia.asp?noticia=2497831). **12-Mayo-2017**. Noticia en el ABC
+
+
 
 ![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Expansion-logo.png)
 
-[http://www.expansion.com/agencia/europa_press/2017/05/11/20170511173455.html El español Juan González, galardonado en los O'Reilly Open Source Award por su contribución al software libre]
-* '''Fecha''': 11-Mayo-2017
-* '''Medio''': Expansión
-* '''Explicación''':  Noticia sobre el premio que gané: O'Reilly Open Source Award :-)
+[El español Juan González, galardonado en los O'Reilly Open Source Award por su contribución al software libre](http://www.expansion.com/agencia/europa_press/2017/05/11/20170511173455.html). **11-Mayo-2017**. Noticia en Expansión
+
+
+
+
+
 
 
 ![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Lavanguardia-logo.png)
