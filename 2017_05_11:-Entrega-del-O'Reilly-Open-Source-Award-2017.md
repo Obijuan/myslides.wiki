@@ -59,7 +59,7 @@ La noticia sobre los premios O'Reilly 2017 tuvo **mucha repercusión en los medi
 [Entrevista Juan Gonzalez (Audio)](http://cope-cdnsta.agilecontent.com//resources/mp3/8/2/1494952255028.mp3). **16-Mayo-2017**. Entrevista en directo en el programa Herrera en Cope, de la cadena Cope
 
 
- [[Archivo:Elconfidencial-logo.png|200px]] 
+![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Elconfidencial-logo.png)
  
 [Obijuan, el primer español en ganar el mayor premio de 'software' libre del mundo](http://www.elconfidencial.com/tecnologia/2017-05-13/juan-gonzalez-obijuan-software-libre-clone-wars_1381985/). **13-Mayo-2017**. Artículo en El confidencial
 
