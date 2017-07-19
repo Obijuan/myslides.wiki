@@ -61,7 +61,7 @@ La noticia sobre los premios O'Reilly 2017 tuvo **mucha repercusión en los medi
 
 ![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/La-rueca-logo.png)
 
- (http://www.larueca.info/juan-gonzalez-oreilly-open-source-award-la-rueca-asociacion/)[Juan González, trabajador de La Rueca, galardonado con el O’Reilly Open Source Award]. **16-Mayo-2017**. Noticia en el blog de La Rueca Asociación
+ [Juan González, trabajador de La Rueca, galardonado con el O’Reilly Open Source Award](http://www.larueca.info/juan-gonzalez-oreilly-open-source-award-la-rueca-asociacion/). **16-Mayo-2017**. Noticia en el blog de La Rueca Asociación
 
 
 | [[Archivo:Cope-logo-2.png|200px]] 
