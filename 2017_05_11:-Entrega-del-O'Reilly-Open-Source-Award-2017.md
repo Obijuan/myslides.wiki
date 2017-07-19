@@ -1,11 +1,11 @@
-![]()
+![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Oreilly-open-source-award-01.jpg)
 
 ## Ficha
-* **Título**: 
+* **Título**: Entrega del O'Reilly Open Source Award 2017
 * **Evento**: []()
 * **Organiza**: 
 * **Lugar**:  
-* **Fecha**:  06 de Julio de 2017
+* **Fecha**:  11 de Mayo de 2017
 * **Destacado**:
 
 ## Resumen
