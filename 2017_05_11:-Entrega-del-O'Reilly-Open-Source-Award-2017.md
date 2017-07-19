@@ -34,6 +34,8 @@ En este vídeo de la **entrega de los premios**:
 
 ## Aparición en medios de comuniación 
 
+La noticia sobre los premios O'Reilly 2017 tuvo **mucha repercusión en los medios**, gracias a la periodista [Covadonga Fernández](https://twitter.com/cuadralab?lang=en)
+
 |  Medio  | Descripción
 |---------|------------
 | ![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Rtve-logo.png)        | [Marca España - Juan González, ganador del Óscar de Código Abierto](http://www.rtve.es/alacarta/audios/marca-espana/marca-espana-juan-gonzalez-ganador-del-oscar-codigo-abierto-15-06-17/4066052/). **15-Junio-217**. RTVE. Entrevista en el programa de Radio Marca España
