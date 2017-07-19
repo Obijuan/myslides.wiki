@@ -2,13 +2,14 @@
 
 ## Ficha
 * **Título**: Entrega del [O'Reilly Open Source Award 2017](https://en.wikipedia.org/wiki/O%27Reilly_Open_Source_Award)
-* **Evento**: []()
-* **Organiza**: 
-* **Lugar**:  
+* **Evento**: [OSCON](https://conferences.oreilly.com/oscon/oscon-tx), Open Source Convention
+* **Organiza**: O'Reilly
+* **Lugar**:  [Austin Convention Center](https://www.austinconventioncenter.com/). Austin, Texas, EEUU
 * **Fecha**:  11 de Mayo de 2017
-* **Destacado**:
 
 ## Resumen
+
+El 11 de Mayo de 2017 se anunciaron los 5 ganadores de los [premios O'Reilly Open Source]([O'Reilly Open Source Award 2017]), concedido a personas que destacan por sus ....
 
 
 ## Fotos
