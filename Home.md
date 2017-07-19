@@ -10,6 +10,8 @@
 
 * **2017/Mayo/20**: "Eelectrónica digital para todos con FPGAs Libres". Murcia Meetup 2017. CEEIM ([Más información](https://github.com/Obijuan/myslides/wiki/2017_05_20:-Murcia-Meetup:-Electr%C3%B3nica-digital-para-todos-con-FPGAs-libres))
 
+* **2017/Mayo/11**: Entrega del premio O'Reilly Open Source award 2017. Austin, Texas ([https://github.com/Obijuan/myslides/wiki/2017_05_11:-Entrega-del-O'Reilly-Open-Source-Award-2017 Más información])
+
 * **2017/Mayo/05**: "Electrónica digital divertida con FPGAs Libres". PEAC. IES Juan de la Cierva. Madrid ([Más información](https://github.com/Obijuan/myslides/wiki/2017_05_05:-PEAC.-IES-Juan-de-la-Cierva:-Electr%C3%B3nica-digital-divertida-con-FPGAs-libres))
 
 * **2017/Abril/27**: "Electrónica digital divertica con FPGAs Libres". Malakabot 2017. IES Politécnico Jesús Marín. Málaga ([Más información](https://github.com/Obijuan/myslides/wiki/2017_04_27:-Malakabot-17:-Electr%C3%B3nica-digital-divertida-con-FPGAs-libres))
