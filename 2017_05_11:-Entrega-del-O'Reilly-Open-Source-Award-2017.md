@@ -25,7 +25,7 @@ Los premios se entregaron el Jueves, 11 de Mayo, en el escenario principal del c
 
 ### Vídeo
 
-En este vídeo se puede ver el comportamiento del robot en acción:
+En este vídeo de la **entrega de los premios**:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/HlsjwbJa6zw/0.jpg)](https://www.youtube.com/watch?v=HlsjwbJa6zw)
 
