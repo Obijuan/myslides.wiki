@@ -41,14 +41,9 @@ La noticia sobre los premios O'Reilly 2017 tuvo **mucha repercusión en los medi
 | ![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Rtve-logo.png)        | [Marca España - Juan González, ganador del Óscar de Código Abierto](http://www.rtve.es/alacarta/audios/marca-espana/marca-espana-juan-gonzalez-ganador-del-oscar-codigo-abierto-15-06-17/4066052/). **15-Junio-217**. RTVE. Entrevista en el programa de Radio Marca España
 | ![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/La-rueca-logo.png)  | [Entrevistamos a Juan González, trabajador de La Rueca Asociación y primer español galardonado con el O’Reilly Open Source Award por su contribución al software libre](http://www.larueca.info/entrevista-juan-gonzalez-tecnolab-la-rueca-o-reilly-open-source-award/). **6-Junio-2017**. Entrada en el blog de la Rueca Asociación con la entrevista que me hicieron
 | ![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Droid-talks-logo.png) | [#06 Mundo Maker con @Obijuan_cube](https://avpodcast.net/droidtalks/obijuan/). **5-Junio-2017**. Entrevista en el podcast de [Droidtalks](https://avpodcast.net/droidtalks/) 
+| ![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Radio-sintonia-logo.png) | [Entrevista Movimiento Maker 1 de Junio de 2017](http://www.ivoox.com/entrevista-movimiento-maker-1-junio-2017-audios-mp3_rf_19020275_1.html). **1-Junio-2017**. Entrevista en directo en el programa **Radio Sintonía de Fuerteventura**, con motivo de las jornadas de makers organizadas allí por Aula3i, y a las que fui invitado a dar varias ponencias ([Más información](https://github.com/Obijuan/myslides/wiki/2017_06_01:-Fuerteventura-Makers:-Electr%C3%B3nica-digital-para-todos-con-FPGAs-libres))
 
 
-| [[Archivo:Radio-sintonia-logo.png|200px]] 
-| 
-* [http://www.ivoox.com/entrevista-movimiento-maker-1-junio-2017-audios-mp3_rf_19020275_1.html Entrevista Movimiento Maker 1 de Junio de 2017]
-* '''Fecha''': 1-Junio-2017
-* '''Medio''': Radio Sintonía Fuerteventura
-* '''Explicación''':  Entrevista en directo en el programa Radio Sintonía de Fuerteventura, con motivo de las jornadas de makers organizadas allí por Aula3i, y a las que fui invitado a dar varias ponencias ([https://github.com/Obijuan/myslides/wiki/2017_06_01:-Fuerteventura-Makers:-Electr%C3%B3nica-digital-para-todos-con-FPGAs-libres Más información])
 |--------
 | [[Archivo:La-rueca-logo.png|200px]] 
 | 
