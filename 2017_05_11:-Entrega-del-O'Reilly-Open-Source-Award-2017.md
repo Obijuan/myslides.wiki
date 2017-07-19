@@ -55,27 +55,10 @@ La noticia sobre los premios O'Reilly 2017 tuvo **mucha repercusión en los medi
 |![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/La-rueca-logo.png) | [Juan González, trabajador de La Rueca, galardonado con el O’Reilly Open Source Award](http://www.larueca.info/juan-gonzalez-oreilly-open-source-award-la-rueca-asociacion/). **16-Mayo-2017**. Noticia en el blog de La Rueca Asociación
 | ![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Cope-logo-2.png) | [Entrevista Juan Gonzalez (Audio)](http://cope-cdnsta.agilecontent.com//resources/mp3/8/2/1494952255028.mp3). **16-Mayo-2017**. Entrevista en directo en el programa Herrera en Cope, de la cadena Cope
 | ![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Elconfidencial-logo.png) | [Obijuan, el primer español en ganar el mayor premio de 'software' libre del mundo](http://www.elconfidencial.com/tecnologia/2017-05-13/juan-gonzalez-obijuan-software-libre-clone-wars_1381985/). **13-Mayo-2017**. Artículo en El confidencial
-
-
-
-![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Elperiodico-logo.png)
-
-* [Un español gana por primera vez los premios de software libre de Google](http://www.elperiodico.com/es/noticias/tecnologia/espanol-gana-por-primera-vez-los-premios-software-libre-google-6033791). **12-Mayo-2017**. Noticia en elperiodico.com
-
-
-![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Abc-es-logo.png) 
-* [Un español gana por primera vez los premios de software libre de Google](http://agencias.abc.es/agencias/noticia.asp?noticia=2497831). **12-Mayo-2017**. Noticia en el ABC
-
-
-
-![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Expansion-logo.png)
-
-[El español Juan González, galardonado en los O'Reilly Open Source Award por su contribución al software libre](http://www.expansion.com/agencia/europa_press/2017/05/11/20170511173455.html). **11-Mayo-2017**. Noticia en Expansión
-
-
-![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Lavanguardia-logo.png)
-
-* [El español Juan González, galardonado en los O'Reilly Open Source Award por su contribución al software libre](http://www.lavanguardia.com/vida/20170511/422501987338/el-espanol-juan-gonzalez-galardonado-en-los-oreilly-open-source-award-por-su-contribucion-al-software-libre.html). **11-Mayo-2017**. Noticia en La Vanguardia
+|![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Elperiodico-logo.png)| [Un español gana por primera vez los premios de software libre de Google](http://www.elperiodico.com/es/noticias/tecnologia/espanol-gana-por-primera-vez-los-premios-software-libre-google-6033791). **12-Mayo-2017**. Noticia en elperiodico.com
+| ![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Abc-es-logo.png) | [Un español gana por primera vez los premios de software libre de Google](http://agencias.abc.es/agencias/noticia.asp?noticia=2497831). **12-Mayo-2017**. Noticia en el ABC
+| ![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Expansion-logo.png) | [El español Juan González, galardonado en los O'Reilly Open Source Award por su contribución al software libre](http://www.expansion.com/agencia/europa_press/2017/05/11/20170511173455.html). **11-Mayo-2017**. Noticia en Expansión
+| ![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Lavanguardia-logo.png)| [El español Juan González, galardonado en los O'Reilly Open Source Award por su contribución al software libre](http://www.lavanguardia.com/vida/20170511/422501987338/el-espanol-juan-gonzalez-galardonado-en-los-oreilly-open-source-award-por-su-contribucion-al-software-libre.html). **11-Mayo-2017**. Noticia en La Vanguardia
 
 
 
