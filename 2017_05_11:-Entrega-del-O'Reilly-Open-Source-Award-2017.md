@@ -58,63 +58,68 @@ La noticia sobre los premios O'Reilly 2017 tuvo **mucha repercusión en los medi
 
 
 
+![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Elperiodico-logo.png)
 
-| [[Archivo:Elperiodico-logo.png|200px]] 
-| 
 * [http://www.elperiodico.com/es/noticias/tecnologia/espanol-gana-por-primera-vez-los-premios-software-libre-google-6033791 Un español gana por primera vez los premios de software libre de Google]
 * '''Fecha''': 12-Mayo-2017
 * '''Medio''': elperiodico.com
 * '''Explicación''':  Noticia sobre el premio que gané: O'Reilly Open Source Award :-)
-|--------
-| [[Archivo:Abc-es-logo.png|200px]] 
-| 
+
+
+![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Abc-es-logo.png) 
 * [http://agencias.abc.es/agencias/noticia.asp?noticia=2497831 Un español gana por primera vez los premios de software libre de Google]
 * '''Fecha''': 12-Mayo-2017
 * '''Medio''': ABC
 * '''Explicación''':  Noticia sobre el premio que gané: O'Reilly Open Source Award :-)
-|--------
-| [[Archivo:Expansion-logo.png|200px]] 
-| 
-* [http://www.expansion.com/agencia/europa_press/2017/05/11/20170511173455.html El español Juan González, galardonado en los O'Reilly Open Source Award por su contribución al software libre]
+
+![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Expansion-logo.png)
+
+[http://www.expansion.com/agencia/europa_press/2017/05/11/20170511173455.html El español Juan González, galardonado en los O'Reilly Open Source Award por su contribución al software libre]
 * '''Fecha''': 11-Mayo-2017
 * '''Medio''': Expansión
 * '''Explicación''':  Noticia sobre el premio que gané: O'Reilly Open Source Award :-)
-|--------
-| [[Archivo:Lavanguardia-logo.png|250px]] 
-|
+
+
+![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Lavanguardia-logo.png)
+
 * [http://www.lavanguardia.com/vida/20170511/422501987338/el-espanol-juan-gonzalez-galardonado-en-los-oreilly-open-source-award-por-su-contribucion-al-software-libre.html El español Juan González, galardonado en los O'Reilly Open Source Award por su contribución al software libre]
 * '''Fecha''': 11-Mayo-2017
 * '''Medio''': La Vanguardia
 * '''Explicación''':  Noticia sobre el premio que gané: O'Reilly Open Source Award :-)
-|--------
-| [[Archivo:La-razon-logo.png|200px]] 
-|
+
+
+![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/La-razon-logo.png)
 * [http://www.larazon.es/tecnologia/obijuan-primer-espanol-galardonado-con-el-o-reilly-open-source-award-DH15125305 Obijuan, primer español galardonado con el O’Reilly Open Source Award]
 * '''Fecha''': 11-Mayo-2017
 * '''Medio''': La Razón
 * '''Explicación''':  Noticia sobre el premio que gané: O'Reilly Open Source Award :-)
-|--------
-| [[Archivo:Meneame-logo.png|200px]] 
-| 
+
+![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Meneame-logo.png)
+
 * [https://www.meneame.net/m/cultura/espanol-juan-gonzalez-galardonado-reilly-open-source-award-libre El español Juan González, galardonado en los O'Reilly Open Source Award por su contribución al software libre]
 * '''Fecha''': 11-Mayo-2017
 * '''Medio''': Meneame
 * '''Explicación''':  Noticia sobre el premio que gané: O'Reilly Open Source Award :-)
-|--------
-| [[Archivo:Europa-press-logo.png|200px]] 
-| 
+
+
+
+![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Europa-press-logo.png) 
+
 * [http://www.europapress.es/portaltic/sector/noticia-espanol-juan-gonzalez-galardonado-oreilly-open-source-award-contribucion-software-libre-20170511173454.html El español Juan González, galardonado en los O'Reilly Open Source Award por su contribución al software libre ]
 * '''Fecha''': 11-Mayo-2017
 * '''Medio''': [http://www.europapress.es/ Europa Press]
 * '''Explicación''':  Noticia sobre el premio que gané: O'Reilly Open Source Award :-)
-|--------
-| [[Archivo:Efe-emprende-logo.png|200px]] 
-|
+
+
+![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Efe-emprende-logo.png)
 * [http://www.efeemprende.com/blog/145245/ Juan González, creador de los robots modulares, primer español galardonado en los O’Reilly Open Source Award]
 * '''Fecha''': 11-Mayo-2017
 * '''Medio''': [http://www.efeemprende.com/ EFE: Emprende]
 * '''Explicación''':  Noticia sobre el premio que gané: O'Reilly Open Source Award :-), en el blog de la periodisca Covadonga Fernández
-|--------
+
+
+
+
 | [[Archivo:Abc-madrid-logo.png|200px]] 
 | 
 * [http://www.abc.es/espana/madrid/abci-obijuan-primer-madrileno-nominado-oscars-software-201705040236_noticia.html «Obijuan» el primer madrileño nominado a los «oscars del software»]
