@@ -29,6 +29,9 @@ En este vídeo de la **entrega de los premios**:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/HlsjwbJa6zw/0.jpg)](https://www.youtube.com/watch?v=HlsjwbJa6zw)
 
+## Aparición en medios de comuniación 
+
+## Muchas gracias, CloneWars, muchas gracias, comunidad
 
 ## Más información
 
