@@ -38,17 +38,9 @@ En este vídeo de la **entrega de los premios**:
 |---------|------------
 | ![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Rtve-logo.png)        | [Marca España - Juan González, ganador del Óscar de Código Abierto](http://www.rtve.es/alacarta/audios/marca-espana/marca-espana-juan-gonzalez-ganador-del-oscar-codigo-abierto-15-06-17/4066052/). **15-Junio-217**. RTVE. Entrevista en el programa de Radio Marca España
 | ![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/La-rueca-logo.png)  | [Entrevistamos a Juan González, trabajador de La Rueca Asociación y primer español galardonado con el O’Reilly Open Source Award por su contribución al software libre](http://www.larueca.info/entrevista-juan-gonzalez-tecnolab-la-rueca-o-reilly-open-source-award/). **6-Junio-2017**. Entrada en el blog de la Rueca Asociación con la entrevista que me hicieron
+| ![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Droid-talks-logo.png) | [#06 Mundo Maker con @Obijuan_cube](https://avpodcast.net/droidtalks/obijuan/). **5-Junio-2017**. Entrevista en el podcast de [Droidtalks](https://avpodcast.net/droidtalks/) 
 
 
-
-|--------
-| [[Archivo:Droid-talks-logo.png|200px]] 
-| 
-* [https://avpodcast.net/droidtalks/obijuan/ #06 Mundo Maker con @Obijuan_cube]
-* '''Fecha''': 5-Junio-2017
-* '''Medio''': [https://avpodcast.net/droidtalks/ droidtalks]
-* '''Explicación''':  Entrevista en el podcast de droidtalks
-|--------
 | [[Archivo:Radio-sintonia-logo.png|200px]] 
 | 
 * [http://www.ivoox.com/entrevista-movimiento-maker-1-junio-2017-audios-mp3_rf_19020275_1.html Entrevista Movimiento Maker 1 de Junio de 2017]
