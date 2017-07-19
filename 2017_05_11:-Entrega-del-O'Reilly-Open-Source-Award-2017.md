@@ -119,44 +119,41 @@ La noticia sobre los premios O'Reilly 2017 tuvo **mucha repercusión en los medi
 
 
 
+![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Abc-madrid-logo.png)
 
-| [[Archivo:Abc-madrid-logo.png|200px]] 
-| 
 * [http://www.abc.es/espana/madrid/abci-obijuan-primer-madrileno-nominado-oscars-software-201705040236_noticia.html «Obijuan» el primer madrileño nominado a los «oscars del software»]
 * '''Fecha''': 4-Mayo-2017
 * '''Medio''': ABC Madrid
 * '''Explicación''':  Noticia sobre mi nominación a los premios O'Reilly Open Source Awards
-|--------
-| [[Archivo:La-razon-logo.png|200px]] 
-| 
+
+
+![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/La-razon-logo.png)
 * [http://www.larazon.es/tecnologia/informatica/obijuan-el-primer-espanol-en-ser-nominado-a-los-o-reilly-open-source-award-ND15079499 «Obijuan», el primer español en ser nominado a los O’Reilly Open Source Award]
 * '''Fecha''': 4-Mayo-2017
 * '''Medio''': La Razón
 * '''Explicación''':  Noticia sobre mi nominación a los premios O'Reilly Open Source Awards
-|--------
-| [[Archivo:Meneame-logo.png|200px]] 
-| 
+
+![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Meneame-logo.png)
 * [https://www.meneame.net/m/tecnolog%C3%ADa/juan-gonzalez-primer-espanol-nominado-reilly-open-source-award Juan González, primer español nominado al O'Reilly Open Source Award por impulsar la robótica y el software libre]
 * '''Fecha''': 4-Mayo-2017
 * '''Medio''': Meneame
 * '''Explicación''':  Noticia sobre mi nominación a los premios O'Reilly Open Source Awards
-|--------
-| [[Archivo:Lavanguardia-logo.png|250px]] 
-| 
+
+
+![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Lavanguardia-logo.png)
 * [http://www.lavanguardia.com/vida/20170503/422253025912/juan-gonzalez-primer-espanol-nominado-al-oreilly-open-source-award-por-impulsar-la-robotica-y-el-software-libre.html Juan González, primer español nominado al O'Reilly Open Source Award por impulsar la robótica y el software libre]
 * '''Fecha''': 3-Mayo-2017
 * '''Medio''': La Vanguardia
 * '''Explicación''': Noticia sobre mi nominación a los premios O'Reilly Open Source Awards  
-|--------
-| [[Archivo:Europa-press-logo.png|200px]] 
-| 
+
+![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Europa-press-logo.png)
 * [http://www.europapress.es/portaltic/sector/noticia-juan-gonzalez-primer-espanol-nominado-oreilly-open-source-award-impulsar-robotica-software-libre-20170503160339.html Juan González, primer español nominado al O'Reilly Open Source Award por impulsar la robótica y el software libre]
 * '''Fecha''': 3-Mayo-2017
 * '''Medio''': [http://www.europapress.es/ Europa Press]
 * '''Explicación''': Noticia sobre mi nominación a los premios O'Reilly Open Source Awards 
-|--------
-| [[Archivo:Efe-emprende-logo.png|200px]] 
-| 
+
+
+![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Efe-emprende-logo.png)
 * [http://www.efeemprende.com/blog/juan-gonzalez-impulsor-la-robotica-educativa-espana-nominado-los-oreilly-open-source-award/ Juan González, impulsor de la robótica educativa en España, nominado a los O’Reilly Open Source Award]
 * '''Fecha''': 3-Mayo-2017
 * '''Medio''': [http://www.efeemprende.com/ EFE: Emprende]
