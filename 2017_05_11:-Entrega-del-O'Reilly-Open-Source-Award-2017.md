@@ -36,7 +36,11 @@ En este vídeo de la **entrega de los premios**:
 
 |  Medio  | Descripción
 |---------|------------
-|   RTVE  | [Marca España - Juan González, ganador del Óscar de Código Abierto](http://www.rtve.es/alacarta/audios/marca-espana/marca-espana-juan-gonzalez-ganador-del-oscar-codigo-abierto-15-06-17/4066052/)15-Junio-2017. Entrevista en el programa de Radio Marca España de Radio
+|   RTVE  
+| RTVE  
+[Marca España - Juan González, ganador del Óscar de Código Abierto](http://www.rtve.es/alacarta/audios/marca-espana/marca-espana-juan-gonzalez-ganador-del-oscar-codigo-abierto-15-06-17/4066052/)  
+15-Junio-2017  
+Entrevista en el programa de Radio Marca España de Radio  
 
 
 
