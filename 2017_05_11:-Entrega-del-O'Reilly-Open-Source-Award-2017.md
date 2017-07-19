@@ -54,21 +54,16 @@ La noticia sobre los premios O'Reilly 2017 tuvo **mucha repercusión en los medi
 |![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Rn5-rne-logo.png) |[Impresoras 3D de código abierto](http://www.rtve.es/alacarta/audios/red-abierta/red-abierta-impresoras-3d-codigo-abierto-18-05-17/4024734/). **18-Mayo-2017**. Entrevista para el programa Red Abierta, de Radio 5, en la Radio Nacional de España
 |![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/La-rueca-logo.png) | [Juan González, trabajador de La Rueca, galardonado con el O’Reilly Open Source Award](http://www.larueca.info/juan-gonzalez-oreilly-open-source-award-la-rueca-asociacion/). **16-Mayo-2017**. Noticia en el blog de La Rueca Asociación
 
+![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Cope-logo-2.png)
 
-| [[Archivo:Cope-logo-2.png|200px]] 
-| 
-* [http://cope-cdnsta.agilecontent.com//resources/mp3/8/2/1494952255028.mp3 Entrevista Juan Gonzalez (Audio)]
-* '''Fecha''': 16-Mayo-2017
-* '''Medio''': Cope
-* '''Explicación''':  Entrevista en directo en el programa Herrera en Cope, de la cadena Cope
-|--------
-| [[Archivo:Elconfidencial-logo.png|200px]] 
-| 
-* [http://www.elconfidencial.com/tecnologia/2017-05-13/juan-gonzalez-obijuan-software-libre-clone-wars_1381985/ Obijuan, el primer español en ganar el mayor premio de 'software' libre del mundo]
-* '''Fecha''': 13-Mayo-2017
-* '''Medio''': El confidencial 
-* '''Explicación''':  Noticia sobre el premio que gané: O'Reilly Open Source Award :-)
-|--------
+[Entrevista Juan Gonzalez (Audio)](http://cope-cdnsta.agilecontent.com//resources/mp3/8/2/1494952255028.mp3). **16-Mayo-2017**. Entrevista en directo en el programa Herrera en Cope, de la cadena Cope
+
+
+ [[Archivo:Elconfidencial-logo.png|200px]] 
+ 
+[Obijuan, el primer español en ganar el mayor premio de 'software' libre del mundo](http://www.elconfidencial.com/tecnologia/2017-05-13/juan-gonzalez-obijuan-software-libre-clone-wars_1381985/). **13-Mayo-2017**. Artículo en El confidencial
+
+
 | [[Archivo:Elperiodico-logo.png|200px]] 
 | 
 * [http://www.elperiodico.com/es/noticias/tecnologia/espanol-gana-por-primera-vez-los-premios-software-libre-google-6033791 Un español gana por primera vez los premios de software libre de Google]
