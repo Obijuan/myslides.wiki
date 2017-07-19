@@ -36,16 +36,9 @@ En este vídeo de la **entrega de los premios**:
 
 |  Medio  | Descripción
 |---------|------------
-|         | RTVE. 15-Junio-217. [Marca España - Juan González, ganador del Óscar de Código Abierto](http://www.rtve.es/alacarta/audios/marca-espana/marca-espana-juan-gonzalez-ganador-del-oscar-codigo-abierto-15-06-17/4066052/). Entrevista en el programa de Radio Marca España de Radio  
+| ![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Rtve-logo.png)        | RTVE. 15-Junio-217. [Marca España - Juan González, ganador del Óscar de Código Abierto](http://www.rtve.es/alacarta/audios/marca-espana/marca-espana-juan-gonzalez-ganador-del-oscar-codigo-abierto-15-06-17/4066052/). Entrevista en el programa de Radio Marca España
 
 
-
-| [[Archivo:Rtve-logo.png|200px]] 
-| 
-* 
-* '''Fecha''': 15-Junio-2017
-* '''Medio''': RTVE
-* '''Explicación''':  e  
 |--------
 | [[Archivo:La-rueca-logo.png|200px]] 
 | 
