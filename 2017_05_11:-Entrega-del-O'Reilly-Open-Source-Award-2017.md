@@ -9,7 +9,11 @@
 
 ## Resumen
 
-El 11 de Mayo de 2017 se anunciaron los 5 ganadores de los [premios O'Reilly Open Source](https://en.wikipedia.org/wiki/O%27Reilly_Open_Source_Award), concedido a personas que destacan por sus ....
+El 11 de Mayo de 2017 se anunciaron los 5 ganadores de los [premios O'Reilly Open Source](https://en.wikipedia.org/wiki/O%27Reilly_Open_Source_Award), concedido a personas reconocidas por su dedicación, innovación, liderazgo y destacada contribución al código abierto. Yo tuve el privilegio de ser uno de ellos :-)
+
+Los premios se entregaron el Jueves, 11 de Mayo, en el escenario principal del congreso internacional OSCON, celebrado en el centro de convenciones de Austin, en Texas
+
+![]()
 
 
 ## Fotos
