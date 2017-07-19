@@ -73,8 +73,17 @@ La noticia sobre los premios O'Reilly 2017 tuvo **mucha repercusión en los medi
 
 ## Muchas gracias, CloneWars, muchas gracias, comunidad
 
-## Más información
+Software libre
+Impresión 3D
+Reprap
+Bowyer
+Prusa
+Clonewars
+Jose Luis Villarejo
 
 ## Agradecimientos
+* Covadonga Fernández
+* Cole
+* Patri
 
 
