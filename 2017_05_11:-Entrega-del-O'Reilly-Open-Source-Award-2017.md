@@ -50,12 +50,7 @@ La noticia sobre los premios O'Reilly 2017 tuvo **mucha repercusión en los medi
 | ![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Noticias-cuatro-logo.png) | Juan González Ganador de los premios O'Reilly Open Source Awards. Noticias Cuatro, 20h (Máxima audiencia). **22-Mayo-2017**. No he conseguido encontrar el enlace al vídeo de las noticias completo. En la web de cuatro están las noticias del día 23 de Mayo, pero las del 22 han desaparecido :-( 
 | ![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Xataka-logo.png) | [Robots controlados por el chip del Apollo 11 o impresoras 3D que se clonan: el legado de Obijuan, ganador del "óscar" al código abierto](https://www.xataka.com/entrevistas/robots-controlados-por-el-chip-del-apollo-11-o-impresoras-3d-que-se-clonan-el-legado-de-obijuan-ganador-del-oscar-al-codigo-abierto). **22-Mayo-2017**. Entrevista en Xataka
 | ![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Etsit-logo.png) | [Juan González, el primer español que gana el premio O'Reilly de software libre](http://www.etsit.upm.es/otros-elementos/noticias.html?tx_news_pi1%5Bnews%5D=625&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Baction%5D=detail&cHash=3c3b0d0e796bef2174ffc453f86e9b5a). **18-Mayo-2017**. Noticia en la web de la Escuela Técnica Superior de Ingenieros de Telecomunicación de la UPM, donde estudié. Me hizo especial ilusión que lo haya publicado ahí :-)
-
-
-
-| [[Archivo:Melodia-fm-logo.png|200px]] 
- 
-Entrevista en directo en el programa "Lo mejor que te puede pasar", presentado por Nuria Roca, en [Melodía FM](http://www.melodia-fm.com/)  (no he encontrado el enlace al podcast). 18-Mayo-2017
+| ![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Melodia-fm-logo.png) | Entrevista en directo en el programa "Lo mejor que te puede pasar", presentado por Nuria Roca, en [Melodía FM](http://www.melodia-fm.com/)  (no he encontrado el enlace al podcast). **18-Mayo-2017**
 
 
 | [[Archivo:Rn5-rne-logo.png|200px]] 
