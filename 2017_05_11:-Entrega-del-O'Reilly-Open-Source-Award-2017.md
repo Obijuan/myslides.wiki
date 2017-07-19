@@ -13,7 +13,7 @@
 
 ## Fotos
 
-* [Album de fotos completo en Google]()
+* [Album de fotos completo en Google](https://photos.app.goo.gl/xA9fgmJnuT6hEL762)
 
 | [[|width=400px]] | [[|width=400px]] |
 |--------|--------|
