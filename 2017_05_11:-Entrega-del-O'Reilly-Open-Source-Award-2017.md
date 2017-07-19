@@ -47,15 +47,10 @@ La noticia sobre los premios O'Reilly 2017 tuvo **mucha repercusión en los medi
 | ![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/E-politecnica-logo.png) | [Juan González, el primer español que gana el premio O’Reilly de software libre](https://www.upm.es/e-politecnica/?p=8702). **24-Mayo-2017**. Noticia en [e-Politécnica](https://www.upm.es/e-politecnica/), el Weblog de la Universidad Politécnica de Madrid |
 | ![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/El-pais-logo2.png) | [El único español ganador de los ‘oscar’ del software](https://elpais.com/elpais/2017/05/22/talento_digital/1495460665_886718.html). **23-Mayo-2017**. Noticia y entrevista en El Pais
 | ![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/El-comercio-logo.png) | [ObiJuan se lleva el premio de software libre más importante del mundo](http://www.elcomercio.es/videos/politica/201705/22/obijuan-lleva-premio-software-5443957514001-mm.html). **22-Mayo-2017**. El Comercio.es. Se hicieron eco del Vídeo que apareció en las noticias de Cuatro de las 20h (Máxima audiencia)
+| ![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Noticias-cuatro-logo.png) | Juan González Ganador de los premios O'Reilly Open Source Awards. Noticias Cuatro, 20h (Máxima audiencia). **22-Mayo-2017**. No he conseguido encontrar el enlace al vídeo de las noticias completo. En la web de cuatro están las noticias del día 23 de Mayo, pero las del 22 han desaparecido :-( 
 
 
-|--------
-| [[Archivo:Noticias-cuatro-logo.png|200px]] 
-| 
-* Juan González Ganador de los premios O'Reilly Open Source Awards. Noticias 4, 20h (Máxima audiencia)
-* '''Fecha''': 22-Mayo-2017
-* '''Medio''': Noticias cuatro (20h)
-* '''Explicación''':  Noticia sobre los premios O'Reilly Open Source, en horario de máxima audiencia (20h). No he conseguido encontrar el enlace al vídeo de las noticias completo. En la web de cuatro están las noticias del día 23 de Mayo, pero las del 22 han desaparecido :-(  
+ 
 |--------
 | [[Archivo:Xataka-logo.png|200px]] 
 | 
