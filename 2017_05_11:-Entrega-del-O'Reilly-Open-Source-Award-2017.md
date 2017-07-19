@@ -51,17 +51,8 @@ La noticia sobre los premios O'Reilly 2017 tuvo **mucha repercusión en los medi
 | ![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Xataka-logo.png) | [Robots controlados por el chip del Apollo 11 o impresoras 3D que se clonan: el legado de Obijuan, ganador del "óscar" al código abierto](https://www.xataka.com/entrevistas/robots-controlados-por-el-chip-del-apollo-11-o-impresoras-3d-que-se-clonan-el-legado-de-obijuan-ganador-del-oscar-al-codigo-abierto). **22-Mayo-2017**. Entrevista en Xataka
 | ![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Etsit-logo.png) | [Juan González, el primer español que gana el premio O'Reilly de software libre](http://www.etsit.upm.es/otros-elementos/noticias.html?tx_news_pi1%5Bnews%5D=625&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Baction%5D=detail&cHash=3c3b0d0e796bef2174ffc453f86e9b5a). **18-Mayo-2017**. Noticia en la web de la Escuela Técnica Superior de Ingenieros de Telecomunicación de la UPM, donde estudié. Me hizo especial ilusión que lo haya publicado ahí :-)
 | ![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Melodia-fm-logo.png) | Entrevista en directo en el programa "Lo mejor que te puede pasar", presentado por Nuria Roca, en [Melodía FM](http://www.melodia-fm.com/)  (no he encontrado el enlace al podcast). **18-Mayo-2017**
-
-
-![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Rn5-rne-logo.png)
-
-[Impresoras 3D de código abierto](http://www.rtve.es/alacarta/audios/red-abierta/red-abierta-impresoras-3d-codigo-abierto-18-05-17/4024734/). **18-Mayo-2017**. Entrevista para el programa Red Abierta, de Radio 5, en la Radio Nacional de España
-
-
-
-![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/La-rueca-logo.png)
-
- [Juan González, trabajador de La Rueca, galardonado con el O’Reilly Open Source Award](http://www.larueca.info/juan-gonzalez-oreilly-open-source-award-la-rueca-asociacion/). **16-Mayo-2017**. Noticia en el blog de La Rueca Asociación
+|![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Rn5-rne-logo.png) |[Impresoras 3D de código abierto](http://www.rtve.es/alacarta/audios/red-abierta/red-abierta-impresoras-3d-codigo-abierto-18-05-17/4024734/). **18-Mayo-2017**. Entrevista para el programa Red Abierta, de Radio 5, en la Radio Nacional de España
+|![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/La-rueca-logo.png) | [Juan González, trabajador de La Rueca, galardonado con el O’Reilly Open Source Award](http://www.larueca.info/juan-gonzalez-oreilly-open-source-award-la-rueca-asociacion/). **16-Mayo-2017**. Noticia en el blog de La Rueca Asociación
 
 
 | [[Archivo:Cope-logo-2.png|200px]] 
