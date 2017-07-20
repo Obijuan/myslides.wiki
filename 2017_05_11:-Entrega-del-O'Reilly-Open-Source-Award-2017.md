@@ -86,6 +86,18 @@ Muchas gracias a toda la comunidad, que compartís vuestros diseños y hacéis e
 * A **Manuel Leobot** por venir a la fiesta y regalarme una EduBásica v2. ¡Muchas gracias!
 
 TODO
+Game maker
+Fernando remiro
+Jose regalado
+Galileo
+Jaime (el gambitero)
+Daniel Cañaveral
+Obijuana
+Mercedes
+Janel y Virginia
+Enrique Norro
+Carlos Lizarbe
+
 
 
 ## Aparición en medios de comuniación 
