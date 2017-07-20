@@ -15,7 +15,7 @@ El 11 de Mayo de 2017 se anunciaron los 5 ganadores de los [premios O'Reilly Ope
 
 Los premios se entregaron el Jueves, 11 de Mayo, en el escenario principal del congreso internacional **OSCON**, celebrado en el centro de convenciones de **Austin**, en **Texas**
 
-Pero en España me aguardaban dos sorpresas más todavía: la entrega de un **libro de Testimonios** en el Meetup Day de Muercia y la **Fiesta sorpresa** en el Makespace Madrid. ¡Muy grande! ¡Gracias! :-D
+Pero en España me aguardaban dos sorpresas más todavía: la entrega de un **libro de Testimonios** en el **Meetup Day de Murcia** y la **Fiesta sorpresa** en el **Makespace Madrid**. ¡Muy grande! ¡Gracias! :-D
 
 ## Viaje a Austin, Texas
 
