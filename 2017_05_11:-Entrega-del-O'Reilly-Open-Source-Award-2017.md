@@ -109,6 +109,8 @@ Me esperaba una sorpresa: al final de la charla de Cole, me hizo entrega de un *
 
 [Album de fotos en Google (Obijuan)](https://photos.app.goo.gl/vjjvVL0WNBOLjcN23)
 
+[Madre, 3D printer, twitter](https://twitter.com/madre3dprinter)
+
 TODO
 
 ## Agradecimientos
