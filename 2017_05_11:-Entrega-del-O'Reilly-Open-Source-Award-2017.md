@@ -33,7 +33,7 @@ En este vídeo de la **entrega de los premios**:
 
 ## Muchas gracias, CloneWars, muchas gracias, comunidad
 
-En este caso me ha tocado a mí ser la cabeza visible y recibir el premio, pero considero que **pertenece a la comunidad**. Hay miles de desarrolladores de software libre en el mundo, que han ido cimentando y creando todo el ecosistema de software libre, que yo uso a diario. Este software libre me permite generar contenidos en **formatos abiertos** y me garantiza que todos los diseños que hago los podrán **estudiar y modificar** cualquier persona del mundo, ahora y en el futuro. Esto es algo muy potente.
+En este caso me ha tocado a mí ser la cabeza visible y recibir el premio, pero considero que **pertenece a la comunidad**. Hay miles de desarrolladores de **software libre** en el mundo, que han ido cimentando y creando todo el ecosistema de software libre, que yo uso a diario. Este software libre me permite generar contenidos en **formatos abiertos** y me garantiza que todos los diseños que hago los podrán **estudiar y modificar** cualquier persona del mundo, ahora y en el futuro. Esto es algo muy potente.
 
 
 
