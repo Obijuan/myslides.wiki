@@ -41,6 +41,10 @@ En este caso me ha tocado a mí ser la cabeza visible y recibir el premio, pero 
 
 Sobre todo ese armamento de Software libre, desarrollado durante décadas, está cimentado el pilar del **hardware libre**, del que han nacido proyectos como **Arduino**, que han hecho que no sólo se comparta el conocimiento en el mundo software, sino también en el mundo electrónico. Y ha enriquecido enormemente el **Patrimonio Tecnológico de la Humanidad**
 
+| ![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/ohw-logo-svg.png) |  ![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/arduino_logo.png)  |
+|-------|-------|
+|       |       |
+
 Sobre ellos, hardware y software libre, **Adrian Bowyer** pudo plantar y cultivar el maravilloso ecosistema **Reprap**: Impresoras 3D libres y autoreplicantes, que democratizaron esta tecnología punta y nos dió alas a los **makers**
 
 
