@@ -107,6 +107,8 @@ Me esperaba una sorpresa: al final de la charla de Cole, me hizo entrega de un *
 
 [Taller en el Makespace Madrid](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid)
 
+[Album de fotos en Google (Obijuan)](https://photos.app.goo.gl/vjjvVL0WNBOLjcN23)
+
 TODO
 
 ## Agradecimientos
