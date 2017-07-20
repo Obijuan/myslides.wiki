@@ -83,7 +83,7 @@ Me esperaba una sorpresa: al final de la charla de Cole, me hizo entrega de un *
 
 ## Fiesta sorpresa en el Makespace
 
-
+[Fiesta Obijuan, Rincón Ingenieril](https://www.rinconingenieril.es/fiesta-obijuan/)
 
 [Taller en el Makespace Madrid](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid)
 
