@@ -111,6 +111,8 @@ Me esperaba una sorpresa: al final de la charla de Cole, me hizo entrega de un *
 
 [Madre, 3D printer, twitter](https://twitter.com/madre3dprinter)
 
+[Album con fotos fiesta Obijuan](https://plus.google.com/u/0/photos/104975009024886678749/album/6440524609952516673?authkey=CP22_8OxnO_1Lw)
+
 TODO
 
 ## Agradecimientos
