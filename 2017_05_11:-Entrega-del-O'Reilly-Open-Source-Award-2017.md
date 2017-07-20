@@ -61,7 +61,7 @@ De ahí nació **Clonewars**, una comunidad hispanohablante de entusiastas de la
 
 El **O'Reilly Open Source Award lo he recibido yo**, como represntante o cabeza visible de nuestros ideales maker de compartir, y como defensor a ultranza del Patrimonio Tecnológico de la Humanidad. Sin embargo, **este premio es de la comunidad en general**, y en particularmente de **Clonewars**. Gracias a **Jose Luis Villarejo**, y al apoyo incondicional de la comunidad, fui nominado, y posteriormente galardonado.
 
-![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Logo-patrimonio-tecnologico-humanidad.jpg)
+[[https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Logo-patrimonio-tecnologico-humanidad.jpg|width=400px]]
 
 Nuestro premio es por **cambiar el mundo** y hacerlo un poquito mejor. Una persona aislada no puede cambiar el mundo, pero una comunidad sí. Las ideas y el conocimiento, en entornos aislados donde se ocultan y restringen, tampoco lo harían posible. Pero al compartir, se difunden y amplifican, y logran hacer que el mundo sea un poquito mejor
 
