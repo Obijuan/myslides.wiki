@@ -52,14 +52,9 @@ La comunidad Reprap creció y se expandió, gracias a las contribuciones de cien
 De ahí nació **Clonewars**, una comunidad hispanohablante de entusiastas de las impresoras 3D y de compartir el conocimiento
 
 |  ![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/logo-reprap.jpg)     |    ![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Clone-Wars-logo.png)   |
+|-------|------------|
+|       |            |
 
-
-Software libre
-Impresión 3D
-Reprap
-Bowyer
-Prusa
-Clonewars
 Jose Luis Villarejo
 
 ## Agradecimientos
