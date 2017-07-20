@@ -47,6 +47,12 @@ Sobre todo ese armamento de Software libre, desarrollado durante décadas, está
 
 Sobre ellos, hardware y software libre, **Adrian Bowyer** pudo plantar y cultivar el maravilloso ecosistema **Reprap**: Impresoras 3D libres y autoreplicantes, que democratizaron esta tecnología punta y nos dió alas a los **makers**
 
+La comunidad Reprap creció y se expandió, gracias a las contribuciones de cientos de entusiastas. Uno de ellos, **Prusa**, destacó por sus geniales aportaciones, que simplificaron enormemente su construcción.
+
+De ahí nació **Clonewars**, una comunidad hispanohablante de entusiastas de las impresoras 3D y de compartir el conocimiento
+
+|  ![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/logo-reprap.jpg)     |    ![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Clone-Wars-logo.png)   |
+
 
 Software libre
 Impresión 3D
