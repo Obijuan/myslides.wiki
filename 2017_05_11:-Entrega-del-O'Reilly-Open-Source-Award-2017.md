@@ -65,7 +65,11 @@ Cualquier proyecto maker publicado con licencia libre y creado con herramientas 
 
 Muchas gracias a toda la comunidad, que compartís vuestros diseños y hacéis el mundo un poquito mejor. **Este es vuestro premio y vuestro reconocimiento**. Gracias.
 
-## Fiesta sorpresa
+## Libro: "Testimonios sobre obijuan", en Murcia
+
+TODO
+
+## Fiesta sorpresa en el Makespace
 
 TODO
 
