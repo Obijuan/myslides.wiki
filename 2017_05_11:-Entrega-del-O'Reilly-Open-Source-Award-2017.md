@@ -35,7 +35,7 @@ En este vídeo de la **entrega de los premios**:
 
 En este caso me ha tocado a mí ser la cabeza visible y recibir el premio, pero considero que **pertenece a la comunidad**. Hay miles de desarrolladores de **software libre** en el mundo, que han ido cimentando y creando todo el ecosistema de software libre, que yo uso a diario. Este software libre me permite generar contenidos en **formatos abiertos** y me garantiza que todos los diseños que hago los podrán **estudiar y modificar** cualquier persona del mundo, ahora y en el futuro. Esto es algo muy potente.
 
-| [[https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/gnulinux-logo.png|width=200px]]     |  [[https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/open-source-logo.png|width=200px]]    |
+| [[https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/gnulinux-logo.png|width=250px]]     |  [[https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/open-source-logo.png|width=250px]]    |
 |------|-------|
 |      |       |
 
