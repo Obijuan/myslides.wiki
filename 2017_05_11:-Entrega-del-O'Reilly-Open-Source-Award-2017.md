@@ -55,12 +55,37 @@ De ahí nació **Clonewars**, una comunidad hispanohablante de entusiastas de la
 |-------|------------|
 |       |            |
 
-Jose Luis Villarejo
+El **O'Reilly Open Source Award lo he recibido yo**, como represntante o cabeza visible de nuestros ideales maker de compartir, y como defensor a ultranza del Patrimonio Tecnológico de la Humanidad. Sin embargo, **este premio es de la comunidad en general**, y en particularmente de **Clonewars**. Gracias a **Jose Luis Villarejo**, y al apoyo incondicional de la comunidad, fui nominado, y posteriormente galardonado.
+
+![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Logo-patrimonio-tecnologico-humanidad.jpg)
+
+Nuestro premio es por **cambiar el mundo** y hacerlo un poquito mejor. Una persona aislada no puede cambiar el mundo, pero una comunidad sí. Las ideas y el conocimiento, en entornos aislados donde se ocultan y restringen, tampoco lo harían posible. Pero al compartir, se difunden y amplifican, y logran hacer que el mundo sea un poquito mejor
+
+Cualquier proyecto maker publicado con licencia libre y creado con herramientas del Patrimonio Tecnológico de la Humanidad, pasará automáticamente a formar parte de él, y se convertirá en **un legado que perdurará para siempre**, y que nos pertenecerá a todos
+
+Muchas gracias a toda la comunidad, que compartís vuestros diseños y hacéis el mundo un poquito mejor. **Este es vuestro premio y vuestro reconocimiento**. Gracias.
 
 ## Agradecimientos
-* Covadonga Fernández
-* Cole
-* Patri
+
+* A toda la **comunidad del software libre**. ¡Muchas gracias!
+* A toda la **comunidad Reprap**, y en particular a la **comunidad de Clonewars**. ¡Muchísimas gracias por vuestro apoyo!
+* A la gente de **O'Reilly**, por toda la organziación de la OSCON y de estos premios. ¡Muchas gracias!
+* A **Audra Montenegro**, de O'Reilly, por todas sus gestiones y ayuda en la OSCON de Austin, Texas. ¡Muchas gracias!
+* A **Andrés Prieto-Moreno**, por todo su apoyo y ayuda. Siempre estás ahí. ¡Muchas gracias!
+* A **Eladio Delgado**, por todo su apoyo y ayuda, y compartir el conocimiento. ¡Muchas gracias!
+* A **Jesús Arroyo**, por su ayuda, y por todas las inspiradoras contribuciones que realiza al Patrimonio. ¡Muchas gracias!
+* A **Jesús Villarejo** (movilujo) por iniciar la campaña de nominación de los premios (#ObiJuanselomerece).. ¡Muchas Gracias!
+* A **Juan Manuel Amuedo** (Cole) por toda su ayuda e implicación en la organización. Eres el catalizador de las actividades y las comunidades ¡Muchas gracias!
+* A **Covadonga Fernández** por todo su apoyo desde el principio y las fantásticas notas de prensa que escribió, que tuvieron una repercusión increíble ¡Muchas gracias!
+* A **Patricia Pisonero** por la fantásticas página de wikipedia que me regaló ¡Muchas gracias!
+* A **César García Saez** por la organización de la "Fiesta de Obijuan" ¡Muchas gracias!
+* A toda la gente del **Makespace Madrid**: por la increible espada láser que me regalaron, que será la que utilizaré en los tutoriales futuros ¡Muchas gracias!
+* A todos los **restauradores de Madre**, que habéis hecho un trabajo arqueológico impresionante: **Julián Caro**, **Julio Galarón**, **Carlos García Saura**, **Santiago López** y **David Estévez**. ¡Muchísimas gracias!
+* A **Enrique Gómez**, por los increibles vídeos que has editado para la "Fiesta de Obijuán". ¡Muchas gracias!
+* A **David Cuartielles** por venir a la fiesta y regalarme a "Joselito" y la Guitar shield. ¡Muchas gracias!
+* A **Manuel Leobot** por venir a la fiesta y regalarme una EduBásica v2. ¡Muchas gracias!
+
+TODO
 
 
 ## Aparición en medios de comuniación 
@@ -101,20 +126,5 @@ La noticia sobre los premios O'Reilly 2017 tuvo **mucha repercusión en los medi
 | ![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Europa-press-logo.png) | [Juan González, primer español nominado al O'Reilly Open Source Award por impulsar la robótica y el software libre](http://www.europapress.es/portaltic/sector/noticia-juan-gonzalez-primer-espanol-nominado-oreilly-open-source-award-impulsar-robotica-software-libre-20170503160339.html). **3-Mayo-2017**. Noticia sobre la nominación, en [Europa Press](http://www.europapress.es/)
 | ![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Efe-emprende-logo.png) | [Juan González, impulsor de la robótica educativa en España, nominado a los O’Reilly Open Source Award](http://www.efeemprende.com/blog/juan-gonzalez-impulsor-la-robotica-educativa-espana-nominado-los-oreilly-open-source-award/). **3-Mayo-2017**. Noticia de la nominación en el blog de la periodista **Covadonga Fernández**
 
-
-## Muchas gracias, CloneWars, muchas gracias, comunidad
-
-Software libre
-Impresión 3D
-Reprap
-Bowyer
-Prusa
-Clonewars
-Jose Luis Villarejo
-
-## Agradecimientos
-* Covadonga Fernández
-* Cole
-* Patri
 
 
