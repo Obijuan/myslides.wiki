@@ -65,6 +65,10 @@ Cualquier proyecto maker publicado con licencia libre y creado con herramientas 
 
 Muchas gracias a toda la comunidad, que compartís vuestros diseños y hacéis el mundo un poquito mejor. **Este es vuestro premio y vuestro reconocimiento**. Gracias.
 
+## Fiesta sorpresa
+
+TODO
+
 ## Agradecimientos
 
 * A toda la **comunidad del software libre**. ¡Muchas gracias!
