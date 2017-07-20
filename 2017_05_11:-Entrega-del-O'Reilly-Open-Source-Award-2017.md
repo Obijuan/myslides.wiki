@@ -65,9 +65,17 @@ Cualquier proyecto maker publicado con licencia libre y creado con herramientas 
 
 Muchas gracias a toda la comunidad, que compartís vuestros diseños y hacéis el mundo un poquito mejor. **Este es vuestro premio y vuestro reconocimiento**. Gracias.
 
-## Libro: "Testimonios sobre obijuan", en Murcia
+## Entrega del Libro: "Testimonios sobre obijuan", en el Murcia Meetup Day
 
-TODO
+El 20 de Mayo de 2017 asistí al **Murcia Meetup Day** a dar una [charla sobre FPGAs libres](https://github.com/Obijuan/myslides/wiki/2017_05_20:-Murcia-Meetup:-Electr%C3%B3nica-digital-para-todos-con-FPGAs-libres).
+
+Me esperaba una sorpresa: al final de la charla de Cole, me hizo entrega de un **libro creado por la comunidad**, con testimonios sobre mí escritos por diferentes personas
+
+[[https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Murcia-meetp-up-day-17-foto-1.jpg|width=400px]]
+
+¡No os podéis ni imaginar la ilusión que me hizo! ¡Muchísimas gracias! :-D
+
+[[https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Murcia-meetp-up-day-17-foto-2.jpg|width=400px]]
 
 ## Fiesta sorpresa en el Makespace
 
