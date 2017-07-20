@@ -100,6 +100,7 @@ TODO
 * A **Enrique Gómez**, por los increibles vídeos que has editado para la "Fiesta de Obijuán". ¡Muchas gracias!
 * A **David Cuartielles** por venir a la fiesta y regalarme a "Joselito" y la Guitar shield. ¡Muchas gracias!
 * A **Manuel Hidalgo (Leobot)** por venir a la fiesta y regalarme una EduBásica v2. ¡Muchas gracias!
+* A todos los que escribieron sus testimonios en el libro que me regalaisteis en Murcia: **Juan Manuel Amuedo (Cole)**, **Manuel Hidalgo (LeoBot)**, **Jose Luis del Olmo (Macnetic)**, **Jose Angel Castañao (Jakolete)**, **Lolo Cortés Núñez**, **Nuria Almodóvar (Calabacita)**, **Nieves Cubo (Nicuma)**, **Patricia Prisionero (Patripi)**, **Diego Trapero**, **Lluis Vilarrúbies (Lluvi)**, **Almudena García (AlmuHS)**, **Federico Coca**, **David Estévez (DEF)**, **Carlos García Saura (CarlosGS)**, **Sjadric Moreno**, **Diego Lale**, **Jordi R Crespo**, **Alberto Valero**, **Juan Marcos Bravoo (Quasito)**, **David Cuartielles**, **Daniel Torres (SrTurtle)**, **Jose Luis Villarejo (movilujo)**, **Jorge Balaguer (Paranoid3D)**, **Luis Trapero**, **Fernando Remiro**, **Andrés Prieto-Moreno**, **Familia Cervilla: Mini, Javi y Cacer**, **Juan Monzón (Exovite)**, **Juan Carlos Gavari (Nayma)**, **Samuel Ureta**, **Jose Ignacio Alonso**, **Fernando Salceda (Klonando)**, **Raul Barral**, **Enrique Vega**, **Eladio Delgado**, **Alejandro Taracido (TCRobotics)**
 
 TODO
 Game maker
