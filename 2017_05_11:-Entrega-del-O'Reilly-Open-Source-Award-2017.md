@@ -36,6 +36,8 @@ Una vez me entregaron el premio, me despedí del resto de ganadores y de la orga
 
 ¡Por la tarde estuve haciendo turismo por Austin, y por supuesto, tomando unas cervezas en los bares típicos de la 6ª avenida!
 
+![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Oreilly-open-source-award-15.jpg)
+
 El viernes 12 regresé a Madrid, en el vuelo de las 12h, también con escala en Washington. A las 8 de la mañana del día 13 (Sábado) ya estaba en Madrid. Fue un viaje relámpago, pero muy muy emocionante. Y llego de nuevas experiencias
 
 
