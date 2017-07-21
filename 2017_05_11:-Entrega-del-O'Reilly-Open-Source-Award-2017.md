@@ -131,6 +131,10 @@ Pero esto sólo era el principio. Uno de los regalos que más me impactó, y que
 
 ![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/fiesta-obijuan-05.jpg)
 
+David también me regaló un guitar shield y un joselito :-)  ¡Muchísimas gracias!
+
+![](https://github.com/Obijuan/myslides/blob/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/fiesta-obijuan-06.jpg)
+
 TODO
 
 Fenderino + Jose Lito (con FOTO)
