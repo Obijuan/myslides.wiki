@@ -133,6 +133,15 @@ Pero esto sólo era el principio. Uno de los regalos que más me impactó, y que
 
 TODO
 
+Fenderino + Jose Lito (con FOTO)
+Edubásica v2 (con Foto)
+Pilas Gamaker
+Tarta G4lile0
+
+Fotos fin de fiesta (madrugada)
+
+Conclusión final
+
 ### Fotos
 
 * [Album de fotos en Google (Obijuan)](https://photos.app.goo.gl/vjjvVL0WNBOLjcN23)
