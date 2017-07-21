@@ -107,15 +107,21 @@ El día 8 de Julio, Jesús Arroyo y yo, teníamos planeado un **taller de FPGAs 
 
 Llegué al Makespace con bastante antelación. Siempre me gusta llegar de los primeros para no ser centro de antención, y estresarme menos. Mientras bajaba a la planta inferior del Makespace, donde sería el taller, iba pensando sobre los ejemplos que veríamos. Estaba absorto en mis pensamiento cuando de repente... **¡Sorpresa!** ¡Empezaron a aparecer personas que estaban escondidas!
 
-[[https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/fiesta-obijuan-01.jpg|width=400px]]
+![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/fiesta-obijuan-01.jpg)
 
-Me regalaron un sable Láser (LibreSaber), fabricado por XXX, XXX del Makespace madrid, sólo hecho con herramientas libres :-)
+Me regalaron un sable Láser (**LibreSaber**), fabricado por XXX, XXX del Makespace madrid, sólo hecho con herramientas libres :-) ¡¡Muchas gracias!!. Ni os imagináis la ilusión que me hizo
 
 Yo estaba desconcertado. En realidad no sabía de qué iba todo eso. ¿Qué hacía toda esta gente aquí? ¿Y por qué me regalaban cosas? Pero... ¿Había taller o no? jajajajaaja
 
-Luego me pusieron el vídeo de "20 segundos para Obijuan", y entonces ya lo entendí. Mis habilidades sociales son reguleras, y tardo en enterarme de estas cosas :-D
+Luego me pusieron el vídeo de "**20 segundos para Obijuan**", y entonces ya lo entendí. Mis habilidades sociales son reguleras, y tardo en enterarme de estas cosas :-D
 
-FOTO
+![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/fiesta-obijuan-02.jpg)
+
+Luego pusieron el vídeo de la restauración de [MADRE](http://www.iearobotics.com/wiki/index.php?title=Impresora_3D:MADRE). Fue la primera impresora libre que hubo en la Asociación de Robótica de la Carlos III (Asrob), y con la que empezamos a enseñar impresión 3D y a parir las impresoras del proyecto Clonewars
+
+[FOTO]
+
+Los vídeos fueron editador por **Enrique Gómez**, de Rincón Ingeniero, y están accesibles desde esta entrada dedicada a la Fiesta sopresa. ¡Muchas gracias!
 
 [Fiesta Obijuan, Rincón Ingenieril](https://www.rinconingenieril.es/fiesta-obijuan/)
 
