@@ -26,13 +26,13 @@ El martes 9 de Mayo, por la mañana salí de Madrid rumbo a Austin, haciendo esc
 El Miércoles empezaba el congreso. Me registré y asistí a la charla plenaria. Estaba petado de gente :-)
 A las 13h tuve una reunión con **Audra Montenegro**, la organizadora de los premios, y **me presentó a los otros ganadores** (sólo había 3, el cuarto no había podido asistir a la entrega de premios en directo). En realidad yo ya sabía que me habían dado el premio, pero tenía totalmente prohibido contarlo (aunque sí que se lo conté a mi gente más cercana).  Estuvimos en el backstage y luego nos llevaron al escenario para hacer un ensayo de la entrega. Allí no dejan nada al azar :-D.  No obstante, ese ensayo fue en secreto, y no podía desvelar nada hasta el día de la entrega de premios.
 
-(FOTO)
+![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Oreilly-open-source-award-14.jpg)
 
 La entrega de los premios fue el Jueves 11, a las 10 de la mañana, hora de Austin. A pesar de saberlo, la verdad es que fue super emocionante. Estar en el backstage, oir tu nombre y salir a recoger un premio, con todos los focos iluminándote, y la gente aplaudiendo... ¡fue toda una expericnecia! Afortunadamente no teníamos que decir ningún discurso :-)
 
 Una vez me entregaron el premio, me despedí del resto de ganadores y de la organización y salí corriendo a la zona de stands para decírselo a la gente de **Bitergia**, y celebrarlo con ellos. La foto oficial tenía que ser con ellos, ¡Faltaría más! **¡Una empresa de Software Libre Española en la OSCON!** :-)
 
-(FOTO)
+![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Oreilly-open-source-award-08.jpg)
 
 ¡Por la tarde estuve haciendo turismo por Austin, y por supuesto, tomando unas cervezas en los bares típicos de la 6ª avenida!
 
