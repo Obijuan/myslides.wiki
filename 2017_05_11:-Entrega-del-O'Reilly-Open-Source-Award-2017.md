@@ -178,7 +178,7 @@ Conclusión final
 * A **Patricia Pisonero** por la fantásticas página de wikipedia que me regaló ¡Muchas gracias!
 * A **César García Saez** por la organización de la "Fiesta de Obijuan" ¡Muchas gracias!
 * A toda la gente del **Makespace Madrid**: por la increible espada láser que me regalaron, que será la que utilizaré en los tutoriales futuros ¡Muchas gracias!
-* A todos los **restauradores de Madre**, que habéis hecho un trabajo arqueológico impresionante: **Julián Caro**, **Julio Galarón**, **Carlos García Saura**, **Santiago López**, **Enrique Gómez**, **David Estévez**, **Javier Isabel**, **Manuel (Siotma)** y **Juan Manuel Amuedo (Cole)**. ¡Muchísimas gracias!
+* A todos los **restauradores de Madre**, que habéis hecho un trabajo arqueológico impresionante: **Julián Caro**, **Julio Galarón**, **Carlos García Saura**, **Santiago López**, **Enrique Gómez**, **David Estévez**, **Javier Isabel**, **Manuel Peña (Siotma)** y **Juan Manuel Amuedo (Cole)**. ¡Muchísimas gracias!
 * A **Enrique Gómez**, por los increibles vídeos que has editado para la "Fiesta de Obijuán". ¡Muchas gracias!
 * A **David Cuartielles** por venir a la fiesta y regalarme a "Joselito" y la Guitar shield. ¡Muchas gracias!
 * A **Manuel Hidalgo (Leobot)** por venir a la fiesta y regalarme una EduBásica v2. ¡Muchas gracias!
