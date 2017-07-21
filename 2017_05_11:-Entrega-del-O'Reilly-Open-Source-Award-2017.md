@@ -21,7 +21,7 @@ Pero en España me aguardaban dos sorpresas más todavía: la entrega de un **li
 
 El martes 9 de Mayo, por la mañana salí de Madrid rumbo a Austin, haciendo escala en Washington (Compañia United Airlines, UA). Llegué a Austin a las 20:30 (del 9 de mayo). Me alojé en el hotel [Hilto Garden Inn Downtown](http://www.hiltonhotels.com/es_XM/estados-unidos/hilton-garden-inn-austin-downtown-convention-center/), situado muy cerca del centro de convenciones de Austin, donde se celebraba la OSCON.
 
-![]()https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Oreilly-open-source-award-13.jpg
+![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Oreilly-open-source-award-13.jpg)
 
 El Miércoles empezaba el congreso. Me registré y asistí a la charla plenaria. Estaba petado de gente :-)
 A las 13h tuve una reunión con **Audra Montenegro**, la organizadora de los premios, y **me presentó a los otros ganadores** (sólo había 3, el cuarto no había podido asistir a la entrega de premios en directo). En realidad yo ya sabía que me habían dado el premio, pero tenía totalmente prohibido contarlo (aunque sí que se lo conté a mi gente más cercana).  Estuvimos en el backstage y luego nos llevaron al escenario para hacer un ensayo de la entrega. Allí no dejan nada al azar :-D.  No obstante, ese ensayo fue en secreto, y no podía desvelar nada hasta el día de la entrega de premios.
