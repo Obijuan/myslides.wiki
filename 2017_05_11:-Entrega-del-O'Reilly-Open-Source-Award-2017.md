@@ -123,6 +123,10 @@ Luego pusieron el vídeo de la restauración de [MADRE](http://www.iearobotics.c
 
 Los vídeos fueron editador por **Enrique Gómez**, de Rincón Ingeniero, y están accesibles desde esta entrada dedicada a la Fiesta sopresa: [Fiesta Obijuan, Rincón Ingenieril](https://www.rinconingenieril.es/fiesta-obijuan/)  ¡Muchas gracias!
 
+Pero esto sólo era el principio. Uno de los regalos que más me impactó, y que hizo que me derrumbase emocionalmente fue [Esta página en wikipedia](https://es.wikipedia.org/wiki/Juan_Gonz%C3%A1lez_G%C3%B3mez), creada por **Patricia Pisonero**. Aparecer en un artículo en la **wikipedia**, la mayor enciclopedia libre jamás creada, significa muchísimo para mí. ¡Muchas gracias!
+
+[Foto]
+
 TODO
 
 ### Fotos
