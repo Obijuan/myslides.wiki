@@ -131,7 +131,7 @@ Pero esto sólo era el principio. Uno de los regalos que más me impactó, y que
 
 ![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/fiesta-obijuan-05.jpg)
 
-David también me regaló un guitar shield y un joselito :-)  ¡Muchísimas gracias!
+David también me regaló un [Fenderino guitar shield](https://abierto.cc/shop/product/30869/Fenderino-Guitar-ShieldArduino-board-included/) y un [Joselito](https://twitter.com/dcuartielles/status/875342881896136704) :-)  ¡Muchísimas gracias!
 
 ![](https://github.com/Obijuan/myslides/blob/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/fiesta-obijuan-06.jpg)
 
