@@ -127,6 +127,10 @@ Pero esto sólo era el principio. Uno de los regalos que más me impactó, y que
 
 ![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/fiesta-obijuan-04.jpg)
 
+**David Cuartielles** había preparado [Este fotomatón](http://makezine.com/projects/raspberry-pi-photo-booth/) con una Raspberry pi para la Hebocom de por la mañana y se lo bajó a la fiesta de por la tarde. ¡Es una idea genial que no puede faltar en las fiestas!. Tocas en la pantalla y te saca fotos en grupo. Las fotos se suben automáticamente a google
+
+![]()
+
 TODO
 
 ### Fotos
