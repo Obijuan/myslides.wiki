@@ -137,7 +137,9 @@ David también me regaló un [Fenderino guitar shield](https://abierto.cc/shop/p
 
 TODO
 
-Edubásica v2 (con Foto)
+![](https://github.com/Obijuan/myslides/blob/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/fiesta-obijuan-07.jpg)
+
+[Edubásica v2](http://www.practicasconarduino.com/edubasica/) (con Foto)
 Pilas Gamaker
 Tarta G4lile0
 
