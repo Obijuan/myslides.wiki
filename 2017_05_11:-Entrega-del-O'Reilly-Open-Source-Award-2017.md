@@ -107,6 +107,8 @@ El día 8 de Julio, Jesús Arroyo y yo, teníamos planeado un **taller de FPGAs 
 
 Llegué al Makespace con bastante antelación. Siempre me gusta llegar de los primeros para no ser centro de antención, y estresarme menos. Mientras bajaba a la planta inferior del Makespace, donde sería el taller, iba pensando sobre los ejemplos que veríamos. Estaba absorto en mis pensamiento cuando de repente... **¡Sorpresa!** ¡Empezaron a aparecer personas que estaban escondidas!
 
+[[https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/fiesta-obijuan-01.jpg|width=400px]]
+
 [Fiesta Obijuan, Rincón Ingenieril](https://www.rinconingenieril.es/fiesta-obijuan/)
 
 [Taller en el Makespace Madrid](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid)
