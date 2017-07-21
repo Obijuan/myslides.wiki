@@ -140,10 +140,20 @@ TODO
 ![](https://github.com/Obijuan/myslides/blob/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/fiesta-obijuan-07.jpg)
 
 [Edubásica v2](http://www.practicasconarduino.com/edubasica/) (con Foto)
-Pilas Gamaker
+
+![](https://github.com/Obijuan/myslides/blob/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/fiesta-obijuan-08.jpg)
+
+Pilas 
+[Gamaker](http://www.gamaker.org/)
+ Vitoria-Gasteiz
+
+
 Tarta G4lile0
+![](https://github.com/Obijuan/myslides/blob/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/fiesta-obijuan-09.jpg)
 
 Fotos fin de fiesta (madrugada)
+
+![](https://github.com/Obijuan/myslides/blob/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/fiesta-obijuan-10.jpg)
 
 Conclusión final
 
