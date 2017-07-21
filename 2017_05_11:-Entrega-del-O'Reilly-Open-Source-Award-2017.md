@@ -149,7 +149,7 @@ Y los **makers de Vitoria-Gasteiz**, [Gamaker](http://www.gamaker.org/), me rega
 
 ![](https://github.com/Obijuan/myslides/blob/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/fiesta-obijuan-08.jpg)
 
-En la fiesta hubo comida, refrescos, cervezas... pero nada comparable a esta **super-tarta de FPGAwars** que trajo G4lile0!! ¡Muchas gracias!
+En la fiesta hubo comida, refrescos, cervezas... pero nada comparable a esta **super-tarta de FPGAwars** que trajo Jose Manuel (G4lile0)!! ¡Muchas gracias!
 
 ![](https://github.com/Obijuan/myslides/blob/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/fiesta-obijuan-09.jpg)
 
@@ -186,26 +186,7 @@ Fue un día increible. Lleno de sorporesas y emociones. Muchísimas gracias a to
 * A **Manuel Hidalgo (Leobot)** por venir a la fiesta y regalarme una EduBásica v2. ¡Muchas gracias!
 * A todos los que escribieron sus testimonios en el libro que me regalaisteis en Murcia: **Juan Manuel Amuedo (Cole)**, **Manuel Hidalgo (LeoBot)**, **Jose Luis del Olmo (Macnetic)**, **Jose Angel Castañao (Jakolete)**, **Lolo Cortés Núñez**, **Nuria Almodóvar (Calabacita)**, **Nieves Cubo (Nicuma)**, **Patricia Prisionero (Patripi)**, **Diego Trapero**, **Lluis Vilarrúbies (Lluvi)**, **Almudena García (AlmuHS)**, **Federico Coca**, **David Estévez (DEF)**, **Carlos García Saura (CarlosGS)**, **Sjadric Moreno**, **Diego Lale**, **Jordi R Crespo**, **Alberto Valero**, **Juan Marcos Bravoo (Quasito)**, **David Cuartielles**, **Daniel Torres (SrTurtle)**, **Jose Luis Villarejo (movilujo)**, **Jorge Balaguer (Paranoid3D)**, **Luis Trapero**, **Fernando Remiro**, **Andrés Prieto-Moreno**, **Familia Cervilla: Mini, Javi y Cacer**, **Juan Monzón (Exovite)**, **Juan Carlos Gavari (Nayma)**, **Samuel Ureta**, **Jose Ignacio Alonso**, **Fernando Salceda (Klonando)**, **Raul Barral**, **Enrique Vega**, **Eladio Delgado**, **Alejandro Taracido (TCRobotics)**
 * A todos los que enviaron sus vídeos para montar el vídeo: "20 segundos para obijuan": **Patricia Pisonero (patripi)**, **Diego Trapero**, **Manuel Martínez**, **Andrés Prieto-Moreno**, **Manuel Hidalgo (Leobot)**, **Juan Carlos Lizarbe**, **Enrique Norro**, **Domingo Llorente**, **Fernando Remiro**, **Federico Coca**, **Blanca Villamia**, **Jose Regalado**, **Juan Feligreras (Juanillo Pillo)**, **Víctor Barahona**, **Fulgencio Bermejo**, **David Estévez**, **Julian Caro**, **Alvaro Villoslada**, **Mercedes Hernández Palomar**, **Juan González Hernández**, **Alicia González Hernández**, **LLuis Vilarubies (Lluvi)**, **Juan Manuel Amuedo (Cole)**. ¡¡Muchas gracias!! :-)
-* A todos los que participaron de la fiesta sorpresa: **Enrique Gómez**, **Carlos García Saura**, **Diego Trapero**, **Fernando Salceda**, **Santiago López**, **Marta Verde**, **Julieta Fernández**, **Luis Martín**, **Julián Caro**, **Julio Galarón**, **Jaime García (elgambitero)**, **Jesús Arroyo**, **César García**, **Patricia Pisonero**, **Jose Luis del Olmo**, **Julio Galarón**, **David Cuartielles**, **Covadonga Fernández**, **David Estévez**, **Fernando Remiro**, **Alfredo Sanchez**, **Javier Isabel**, **Juan Víctores**, **Nieves Cubo (Nicuma)**, **Sara Alvarellos**, **Juana Zorrilla**, **Daniel Cañaveral**, **Jose Regalado**, **Ana Blanco**, **Carla Pérez**, **G4lile0**, **Manuel Hidalgo**, **Ricardo Merino**, **Ana de Prado**, **Manuel Martín**, **Santiago Salvador**, **Jairo Hamburguer** ... (necesito los nombres de los que faltan, que sé que me olvido alguno). ¡¡Muchas gracias!!
-
-
-TODO
-Game maker
-Fernando remiro
-Jose regalado
-Galileo
-Jaime (el gambitero)
-Daniel Cañaveral
-Obijuana
-Mercedes
-Janel y Virginia
-Enrique Norro
-Carlos Lizarbe
-Anita
-Sara Alvarellos
-Nicuma
-
-
+* A todos los que participaron de la fiesta sorpresa: **Enrique Gómez**, **Carlos García Saura**, **Diego Trapero**, **Fernando Salceda**, **Santiago López**, **Marta Verde**, **Julieta Fernández**, **Luis Martín**, **Julián Caro**, **Julio Galarón**, **Jaime García (elgambitero)**, **Jesús Arroyo**, **César García**, **Patricia Pisonero**, **Jose Luis del Olmo**, **Julio Galarón**, **David Cuartielles**, **Covadonga Fernández**, **David Estévez**, **Fernando Remiro**, **Alfredo Sanchez**, **Javier Isabel**, **Juan Víctores**, **Nieves Cubo (Nicuma)**, **Sara Alvarellos**, **Juana Zorrilla**, **Daniel Cañaveral**, **Jose Regalado**, **Ana Blanco**, **Carla Pérez**, **G4lile0**, **Manuel Hidalgo**, **Ricardo Merino**, **Ana de Prado**, **Manuel Martín**, **Santiago Salvador**, **Jairo Hamburguer**, Jose Manuel (G4lile0)... (necesito los nombres de los que faltan, que sé que me olvido alguno). ¡¡Muchas gracias!!
 
 ## Aparición en medios de comuniación 
 
