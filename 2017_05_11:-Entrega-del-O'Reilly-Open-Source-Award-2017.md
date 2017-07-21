@@ -164,7 +164,7 @@ Fue un día increible. Lleno de sorporesas y emociones. Muchísimas gracias a to
 * [Album de fotos en Google (Obijuan)](https://photos.app.goo.gl/vjjvVL0WNBOLjcN23)
 * [Album con fotos fiesta Obijuan](https://plus.google.com/u/0/photos/104975009024886678749/album/6440524609952516673?authkey=CP22_8OxnO_1Lw)
 * [Hebocon y fiesta obijuan](https://photos.google.com/share/AF1QipOWnO30XE-pla44PZ5EOYiBFSudbaMVY2_DXeBIZU_zMK9DfwZbzGLJf0S2IO-noQ?key=UEk1MlUzZDBZSTNCOXZRSnFDdWtKelJhNEloOFJB)
-* [Hebocon Makespace Madrid 2017](https://goo.gl/photos/BdM2ZhUeNrLFUE8j6)
+* [Hebocon Makespace Madrid 2017](https://goo.gl/photos/BdM2ZhUeNrLFUE8j6) (Este album es una risa :-D)
 
 ## Agradecimientos
 
