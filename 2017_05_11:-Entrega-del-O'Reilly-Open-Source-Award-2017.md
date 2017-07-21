@@ -141,6 +141,10 @@ David también me regaló un [Fenderino guitar shield](https://abierto.cc/shop/p
 
 ![](https://github.com/Obijuan/myslides/blob/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/fiesta-obijuan-07.jpg)
 
+**Fernando Remiro** me regaló una copia de su libro **Electrónica digital y microprogramable**, y estaba dedicado :-)  ¡Muchas gracias! Quiero usar los ejercicios y ejemplos propuestos con la FPGA
+
+[[https://github.com/Obijuan/myslides/blob/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/fiesta-obijuan-11.jpg|width=250px]] [[https://github.com/Obijuan/myslides/blob/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/fiesta-obijuan-12.jpg|width=250px]] 
+
 Y los **makers de Vitoria-Gasteiz**, [Gamaker](http://www.gamaker.org/), me regalaron ¡¡esta impresionante caja de pilas de 9v!!! :-)  ¡Muchas gracias!
 
 ![](https://github.com/Obijuan/myslides/blob/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/fiesta-obijuan-08.jpg)
