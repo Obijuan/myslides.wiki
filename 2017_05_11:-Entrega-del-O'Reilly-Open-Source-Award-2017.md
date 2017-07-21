@@ -109,6 +109,14 @@ Llegué al Makespace con bastante antelación. Siempre me gusta llegar de los pr
 
 [[https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/fiesta-obijuan-01.jpg|width=400px]]
 
+Me regalaron un sable Láser (LibreSaber), fabricado por XXX, XXX del Makespace madrid, sólo hecho con herramientas libres :-)
+
+Yo estaba desconcertado. En realidad no sabía de qué iba todo eso. ¿Qué hacía toda esta gente aquí? ¿Y por qué me regalaban cosas? Pero... ¿Había taller o no? jajajajaaja
+
+Luego me pusieron el vídeo de "20 segundos para Obijuan", y entonces ya lo entendí. Mis habilidades sociales son reguleras, y tardo en enterarme de estas cosas :-D
+
+FOTO
+
 [Fiesta Obijuan, Rincón Ingenieril](https://www.rinconingenieril.es/fiesta-obijuan/)
 
 [Taller en el Makespace Madrid](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid)
