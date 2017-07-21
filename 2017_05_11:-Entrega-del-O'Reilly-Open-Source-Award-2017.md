@@ -228,5 +228,13 @@ La noticia sobre los premios O'Reilly 2017 tuvo **mucha repercusión en los medi
 | ![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Europa-press-logo.png) | [Juan González, primer español nominado al O'Reilly Open Source Award por impulsar la robótica y el software libre](http://www.europapress.es/portaltic/sector/noticia-juan-gonzalez-primer-espanol-nominado-oreilly-open-source-award-impulsar-robotica-software-libre-20170503160339.html). **3-Mayo-2017**. Noticia sobre la nominación, en [Europa Press](http://www.europapress.es/)
 | ![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Efe-emprende-logo.png) | [Juan González, impulsor de la robótica educativa en España, nominado a los O’Reilly Open Source Award](http://www.efeemprende.com/blog/juan-gonzalez-impulsor-la-robotica-educativa-espana-nominado-los-oreilly-open-source-award/). **3-Mayo-2017**. Noticia de la nominación en el blog de la periodista **Covadonga Fernández**
 
+## Autor
+
+* [Juan Gonzalez-Gomez](https://github.com/Obijuan) (Obijuan)
+
+## Licencia
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-26-Analizador-Saleae/attribution-share-alike-creative-commons-license.png)
+
 
 
