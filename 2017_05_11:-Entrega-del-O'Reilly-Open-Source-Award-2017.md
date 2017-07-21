@@ -209,7 +209,7 @@ Nicuma
 
 ## Aparición en medios de comuniación 
 
-![]()https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Oreilly-open-source-award-12.jpg
+![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/Oreilly-open-source-award-12.jpg)
 
 La noticia sobre los premios O'Reilly 2017 tuvo **mucha repercusión en los medios**, gracias a la periodista [Covadonga Fernández](https://twitter.com/cuadralab?lang=en)
 
