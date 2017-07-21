@@ -121,9 +121,9 @@ Luego pusieron el vídeo de la restauración de [MADRE](http://www.iearobotics.c
 
 ![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/fiesta-obijuan-03.jpg)
 
-Los vídeos fueron editador por **Enrique Gómez**, de Rincón Ingeniero, y están accesibles desde esta entrada dedicada a la Fiesta sopresa. ¡Muchas gracias!
+Los vídeos fueron editador por **Enrique Gómez**, de Rincón Ingeniero, y están accesibles desde esta entrada dedicada a la Fiesta sopresa: [Fiesta Obijuan, Rincón Ingenieril](https://www.rinconingenieril.es/fiesta-obijuan/)  ¡Muchas gracias!
 
-[Fiesta Obijuan, Rincón Ingenieril](https://www.rinconingenieril.es/fiesta-obijuan/)
+
 
 
 
