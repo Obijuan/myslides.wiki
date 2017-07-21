@@ -111,7 +111,7 @@ Llegué al Makespace con bastante antelación. Siempre me gusta llegar de los pr
 
 ![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/fiesta-obijuan-01.jpg)
 
-Me regalaron un sable Láser (**LibreSaber**), fabricado por **Ricardo Merino**, **Manuel Martín**, **David Cuartielles**  y XXX del Makespace madrid, sólo hecho con herramientas libres :-) ¡¡Muchas gracias!!. Ni os imagináis la ilusión que me hizo
+Me regalaron un sable Láser (**LibreSaber**), fabricado por **Ricardo Merino**, **Manuel Martín**, **David Cuartielles**, **Miguel Iglesias**  y **Javier Fernández** del Makespace madrid, sólo hecho con herramientas libres :-) ¡¡Muchas gracias!!. Ni os imagináis la ilusión que me hizo
 
 Yo estaba desconcertado. En realidad no sabía de qué iba todo eso. ¿Qué hacía toda esta gente aquí? ¿Y por qué me regalaban cosas? Pero... ¿Había taller o no? jajajajaaja
 
@@ -179,7 +179,7 @@ Fue un día increible. Lleno de sorporesas y emociones. Muchísimas gracias a to
 * A **Covadonga Fernández** por todo su apoyo desde el principio y las fantásticas notas de prensa que escribió, que tuvieron una repercusión increíble ¡Muchas gracias!
 * A **Patricia Pisonero** por la fantásticas página de wikipedia que me regaló ¡Muchas gracias!
 * A **César García Saez** por la organización de la "Fiesta de Obijuan" ¡Muchas gracias!
-* A toda la gente del **Makespace Madrid** que construyó y me regaló el **libresabler**, la espada láser totalmente libre, que será la que utilizaré en los tutoriales futuros: **Ricardo Merino**, **Manuel Martín**, **David Cuartielles** y xxx ¡Muchas gracias!
+* A toda la gente del **Makespace Madrid** que construyó y me regaló el **libresabler**, la espada láser totalmente libre, que será la que utilizaré en los tutoriales futuros: **Ricardo Merino**, **Manuel Martín**, **Miguel Iglesias**, **Javier Fernández** y **David Cuartielles** ¡Muchas gracias!
 * A todos los **restauradores de Madre**, que habéis hecho un trabajo arqueológico impresionante: **Julián Caro**, **Julio Galarón**, **Carlos García Saura**, **Santiago López**, **Enrique Gómez**, **David Estévez**, **Javier Isabel**, **Manuel Peña (Siotma)** y **Juan Manuel Amuedo (Cole)**. ¡Muchísimas gracias!
 * A **Enrique Gómez**, por los increibles vídeos que has editado para la "Fiesta de Obijuán". ¡Muchas gracias!
 * A **David Cuartielles** por venir a la fiesta y regalarme a "Joselito" y la Guitar shield. ¡Muchas gracias!
