@@ -117,27 +117,19 @@ Luego me pusieron el vídeo de "**20 segundos para Obijuan**", y entonces ya lo 
 
 ![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/fiesta-obijuan-02.jpg)
 
-Luego pusieron el vídeo de la restauración de [MADRE](http://www.iearobotics.com/wiki/index.php?title=Impresora_3D:MADRE). Fue la primera impresora libre que hubo en la **Asociación de Robótica** de la Carlos III (Asrob), y con la que empezamos a enseñar impresión 3D y a parir las impresoras del **proyecto Clonewars**
+Luego pusieron el vídeo de la restauración de [MADRE](http://www.iearobotics.com/wiki/index.php?title=Impresora_3D:MADRE). Fue la primera impresora libre que hubo en la **Asociación de Robótica** de la Carlos III (Asrob), y con la que empezamos a enseñar impresión 3D y a parir las impresoras del **proyecto Clonewars**. Además de la restauración, crearon la cuenta de Twitter: [Madre, 3D printer](https://twitter.com/madre3dprinter) :-)
 
 ![](https://github.com/Obijuan/myslides/raw/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/fiesta-obijuan-03.jpg)
 
 Los vídeos fueron editador por **Enrique Gómez**, de Rincón Ingeniero, y están accesibles desde esta entrada dedicada a la Fiesta sopresa: [Fiesta Obijuan, Rincón Ingenieril](https://www.rinconingenieril.es/fiesta-obijuan/)  ¡Muchas gracias!
 
-
-
-
-
 TODO
 
-[Album de fotos en Google (Obijuan)](https://photos.app.goo.gl/vjjvVL0WNBOLjcN23)
+### Fotos
 
-[Madre, 3D printer, twitter](https://twitter.com/madre3dprinter)
-
-[Album con fotos fiesta Obijuan](https://plus.google.com/u/0/photos/104975009024886678749/album/6440524609952516673?authkey=CP22_8OxnO_1Lw)
-
-[Hebocon y fiesta obijuan](https://photos.google.com/share/AF1QipOWnO30XE-pla44PZ5EOYiBFSudbaMVY2_DXeBIZU_zMK9DfwZbzGLJf0S2IO-noQ?key=UEk1MlUzZDBZSTNCOXZRSnFDdWtKelJhNEloOFJB)
-
-TODO
+* [Album de fotos en Google (Obijuan)](https://photos.app.goo.gl/vjjvVL0WNBOLjcN23)
+* [Album con fotos fiesta Obijuan](https://plus.google.com/u/0/photos/104975009024886678749/album/6440524609952516673?authkey=CP22_8OxnO_1Lw)
+* [Hebocon y fiesta obijuan](https://photos.google.com/share/AF1QipOWnO30XE-pla44PZ5EOYiBFSudbaMVY2_DXeBIZU_zMK9DfwZbzGLJf0S2IO-noQ?key=UEk1MlUzZDBZSTNCOXZRSnFDdWtKelJhNEloOFJB)
 
 ## Agradecimientos
 
