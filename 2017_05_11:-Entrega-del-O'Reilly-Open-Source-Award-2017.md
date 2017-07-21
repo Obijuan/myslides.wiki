@@ -137,7 +137,6 @@ David también me regaló un [Fenderino guitar shield](https://abierto.cc/shop/p
 
 TODO
 
-Fenderino + Jose Lito (con FOTO)
 Edubásica v2 (con Foto)
 Pilas Gamaker
 Tarta G4lile0
