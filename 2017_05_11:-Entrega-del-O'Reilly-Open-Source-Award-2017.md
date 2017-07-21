@@ -103,6 +103,10 @@ Me esperaba una sorpresa: al final de la charla de Cole, me hizo entrega de un *
 
 ## Fiesta sorpresa en el Makespace
 
+El día 8 de Julio, Jesús Arroyo y yo, teníamos planeado un **taller de FPGAs libres** en el **Makespace de Madrid**, a las 18h de la tarde. Yo llevaba toda la mañana estresado, preparando el taller. Sí, por muchos talleres que de, siempre me estreso mucho, y siempre estoy hasta el último minuto preparando cosas. Mi carácter super introverdito hace que tenga que gastar muchas energías en mis apariciones públicas.
+
+Llegué al Makespace con bastante antelación. Siempre me gusta llegar de los primeros para no ser centro de antención, y estresarme menos. Mientras bajaba a la planta inferior del Makespace, donde sería el taller, iba pensando sobre los ejemplos que veríamos. Estaba absorto en mis pensamiento cuando de repente... **¡Sorpresa!** ¡Empezaron a aparecer personas que estaban escondidas!
+
 [Fiesta Obijuan, Rincón Ingenieril](https://www.rinconingenieril.es/fiesta-obijuan/)
 
 [Taller en el Makespace Madrid](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid)
