@@ -135,20 +135,16 @@ David también me regaló un [Fenderino guitar shield](https://abierto.cc/shop/p
 
 ![](https://github.com/Obijuan/myslides/blob/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/fiesta-obijuan-06.jpg)
 
-TODO
+**Manuel Hidalgo** (Leobot), me regaló una [Edubásica v2](http://www.practicasconarduino.com/edubasica/) ¡Muchas gracias! :-)
 
 ![](https://github.com/Obijuan/myslides/blob/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/fiesta-obijuan-07.jpg)
 
-[Edubásica v2](http://www.practicasconarduino.com/edubasica/) (con Foto)
+Y los **makers de Vitoria-Gasteiz**, [Gamaker](http://www.gamaker.org/), me regalaron ¡¡esta impresionante caja de pilas de 9v!!! :-)  ¡Muchas gracias!
 
 ![](https://github.com/Obijuan/myslides/blob/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/fiesta-obijuan-08.jpg)
 
-Pilas 
-[Gamaker](http://www.gamaker.org/)
- Vitoria-Gasteiz
+En la fiesta hubo comida, refrescos, cervezas... pero nada comparable a esta **super-tarta de FPGAwars** que trajo G4lile0!! ¡Muchas gracias!
 
-
-Tarta G4lile0
 ![](https://github.com/Obijuan/myslides/blob/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/fiesta-obijuan-09.jpg)
 
 Fotos fin de fiesta (madrugada)
