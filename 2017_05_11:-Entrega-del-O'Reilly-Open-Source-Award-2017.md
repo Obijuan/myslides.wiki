@@ -147,11 +147,11 @@ En la fiesta hubo comida, refrescos, cervezas... pero nada comparable a esta **s
 
 ![](https://github.com/Obijuan/myslides/blob/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/fiesta-obijuan-09.jpg)
 
-Fotos fin de fiesta (madrugada)
+Después de la fiesta estuvimos tomando algo, fuera del Makespace, y finalmente, los más atrevidos continuamos nos **fuimos de marcha** hasta que se hizo de dia :-D
 
 ![](https://github.com/Obijuan/myslides/blob/master/2017-05-11-Austin-Texas-O-Reilly-Open-Source-Award/wiki/fiesta-obijuan-10.jpg)
 
-Conclusión final
+Fue un día increible. Lleno de sorporesas y emociones. Muchísimas gracias a todos. Esto se quedará grabado en mi memoria para siempre. Muchas gracias, de verdad :-)
 
 ### Fotos
 
