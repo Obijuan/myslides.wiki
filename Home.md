@@ -2,6 +2,8 @@
 
 # Mis presentaciones
 
+## 2017
+
 * **2017/Nov/11**: "Demos con FPGAs Libres". OSHWDEM, Museo Domus, La coruña ([Más información](https://github.com/Obijuan/myslides/tree/master/2017-11-11-OSHWDEM))  
 
 * **2017/Nov/07**: "Grupo de Robótica de la URJC". Semana de la ciencia en la URJC, Campus de fuenlabrada, Madrid ([Más información](https://github.com/Obijuan/myslides/tree/master/2017-11-07-semana-ciencia-urjc)) (sin wiki)  
@@ -40,6 +42,8 @@
 
 * **2017/Feb/09**: "Electrónica Digital Divertida con FPGAs Libres". Escuela Técnica Superior de Ingeniería y Diseño Industrial (ETSIDI) UPM. Madrid. ([Más información](https://github.com/Obijuan/myslides/wiki/2017_0209:-ETSIDI-Electr%C3%B3nica-Digital-Divertida-con-FPGAs-Libres))
 
+## 2016
+
 * **2016/Dic/21**: "Comparto, luego existo". El Pais con tu Futuro. Kinépolis Madrid. Sala 25 ([Más información](https://github.com/Obijuan/myslides/wiki/2016_12_21:-Comparto,-luego-existo))
 
 * **2016/Dic/10**: "FPGAs Libres". Ourense MakersLab. La Molinera ([Más información](https://github.com/Obijuan/myslides/wiki/2016_12_10:-Ourense-Makerslab,-FPGAs-Libres))
@@ -55,6 +59,13 @@
 * **2016/Sep/24**: "FPGAwars: Explorando el lado libre de las FPGAs".  Madrid Makerfaire. MediaLab Prado  ([Más información](https://github.com/Obijuan/myslides/wiki/2016_09_24-Madrid-Maker-faire:FPGAwars-explorando-el-lado-libre))
 
 * **2016/Sep/23**: "FPGAs Libres". Granada geek. ETSIIT de la Universidad de Granada ([Más información](https://github.com/Obijuan/myslides/wiki/2016_09_23-Granada-Geek-FPGAs-Libres))
+
+## 2016: El retorno del Jedi
+
+El **23 de Septiembre de 2016 volví a la palestra**, a seguir dando charlas. El motivo: durante este tiempo he estado trabajando en algo muy interesante: **Las FPGAs libres**. Es el momento de difundirlo 
+
+## Me he cortado la coleta
+En **septiembre de 2013**, decidí que **la última charla** que daría sería la de **TEDx Valladolid**. El principal motivo es **dar paso a los nuevos makers**, que tengan cosas nuevas que decir. He dado más de 100 charlas y es el momento de pasar el relevo a la sangre nueva. En realidad hubo una última charla, **Makers S.A**, en Enero de 2014. Ya me había comprometido a darla antes del anuncio de mi retirada, así que la dí. No descarto volver en un futuro (seguró que volveré), pero de momento prefiero la tranquilidad de mi laboratorio. **Soy muy introvertido** y me gusta disfrutar en soledad de mis pensamientos y fricadas. Las charlas me estresan bastante :-)
 
 # Presentaciones anteriores
 
