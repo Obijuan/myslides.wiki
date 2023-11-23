@@ -2,7 +2,7 @@
 
 # Mis presentaciones
 
-* **2017/Oct/19**: "...y llegaron las FPGAs Libres". LibreCon 2017, Santiago de Compostela [Más información](https://github.com/Obijuan/myslides/tree/master/2017-10-19-LibreCon-FPGAs-libres) (sin wiki) 
+* **2017/Oct/19**: "...y llegaron las FPGAs Libres". LibreCon 2017, Santiago de Compostela ([Más información](https://github.com/Obijuan/myslides/tree/master/2017-10-19-LibreCon-FPGAs-libres)) (sin wiki) 
 
 * **2017/Oct/06**: "Movimiento Maker. Compartiendo conocimiento: FPGAs Libres". INGENIA'17. XII Jornadas de Ingeniería Industrial Aplicada. Universidad de La Rioja, Logroño ([Más información](https://github.com/Obijuan/myslides/tree/master/2017-10-06-Universidad-Rioja-Logro%C3%B1o-makers)) (sin wiki)  
 
