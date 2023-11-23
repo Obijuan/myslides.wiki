@@ -2,6 +2,10 @@
 
 # Mis presentaciones
 
+## 2018
+
+TODO
+
 ## 2017
 
 * **2017/Nov/28**: Charlas impartidas dentro del Máster de robótica de la Universidad de Cádiz (UCA) ([Más información](https://github.com/Obijuan/myslides/tree/master/2017-11-28-UCA-FPGAs-libres)) (Sin Wiki)
