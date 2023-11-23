@@ -4,6 +4,8 @@
 
 ## 2017
 
+* **2017/Nov/23**: "Grupo de Robótica de la URJC**. European Robotics Week. Hisparob. Universidad Rey Juan Carlos (URJC). Campus de fuenlabrada ([Más información](https://github.com/Obijuan/myslides/tree/master/2017-11-23-Hisparob-ERW2017)) (Sin wiki)
+
 * **2017/Nov/21**: "Electrónica digital divertida con FPGAs Libres". Seminario en Máster de profesorado en la Universidad Rey Juan Carlos (URJC). Campus de fuenlabrada ([Más información](https://github.com/Obijuan/myslides/tree/master/2017-11-21-URJC-innovacion-master-profesorado)) (sin wiki)  
 
 * **2017/Nov/20**: "Electrónica digital divertida con FPGAs Libres". Seminario de grado. ETSI Telecomunicación, Universidad Rey Juan Carlos (URJC). Campus de Fuenlabrada ([Más información](https://github.com/Obijuan/myslides/tree/master/2017-11-20-URJC-fpgas-libres)) (sin wiki)  
