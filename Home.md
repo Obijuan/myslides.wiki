@@ -2,7 +2,7 @@
 
 # Mis presentaciones
 
-** **2017/Oct/29**: "Patrimonio Tecnológico de la Humanidad". Maker Faire Bilbao ([Más información](https://github.com/Obijuan/myslides/tree/master/2017-10-19-LibreCon-FPGAs-libres)) (sin wiki)  
+* **2017/Oct/29**: "Patrimonio Tecnológico de la Humanidad". Maker Faire Bilbao ([Más información](https://github.com/Obijuan/myslides/tree/master/2017-10-29-MakerFaire-Bilbao)) (sin wiki)  
 
 * **2017/Oct/19**: "...y llegaron las FPGAs Libres". LibreCon 2017, Santiago de Compostela ([Más información](https://github.com/Obijuan/myslides/tree/master/2017-10-19-LibreCon-FPGAs-libres)) (sin wiki) 
 
