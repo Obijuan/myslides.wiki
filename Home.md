@@ -1,6 +1,9 @@
 ![](https://github.com/Obijuan/myslides/raw/master/wiki/Tedx-images-1.jpg)
 
 # Mis presentaciones
+
+* **2017/Oct/06**: "Movimiento Maker. Compartiendo conocimiento: FPGAs Libres". INGENIA'17. XII Jornadas de Ingeniería Industrial Aplicada. Universidad de La Rioja, Logroño ([Más información](https://github.com/Obijuan/myslides/tree/master/2017-10-06-Universidad-Rioja-Logro%C3%B1o-makers)) (sin wiki)  
+
 * **2017/Sep/23**: "OpenSource y Electrónica Digital". Taller de FPGAs libres en TEDxValladolid. LAVA, Valladolidad ([Más información](https://github.com/Obijuan/myslides/tree/master/2017-09-23-TEDxValladolid-Taller-Fpgas)) (sin wiki)  
 
 * **2017/Sep/22**: "...y llegaron las FPGAs Libres". Jornadas Sarteco, Málaga ([Más información](https://github.com/Obijuan/myslides/wiki/2017_09_22:-UC:-Sarteco-Malaga-FPGAs-Libres) (wiki no completa))
