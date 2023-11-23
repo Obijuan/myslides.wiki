@@ -27,13 +27,10 @@
 * [Album de fotos en G+](https://photos.google.com/share/AF1QipMJdrnTo-E4ZGeWtOLOh5iHVU2x3YRnRJrPTOuaciR9q_wo0AMEPKNSsiawmkOEvg?key=Q1VkYmw1VXhmTnl4b2h4ckpfeDd4VDFjVFpzYUF3)
 * [Album de fotos de JJmerelo](https://www.flickr.com/photos/atalaya/sets/72157674184002976)
 
-| [[https://github.com/Obijuan/myslides/raw/master/2016-09-23-Granada-geek/wiki/granada-geek-01.png]] | [[https://github.com/Obijuan/myslides/raw/master/2016-09-23-Granada-geek/wiki/granada-geek-02.jpg]] |
+| ![](https://github.com/Obijuan/myslides/raw/master/2016-09-23-Granada-geek/wiki/granada-geek-01.png) | ![](https://github.com/Obijuan/myslides/raw/master/2016-09-23-Granada-geek/wiki/granada-geek-02.jpg) |
 |--------|--------|
-| ![](https://github.com/Obijuan/myslides/raw/master/2016-09-23-Granada-geek/wiki/granada-geek-01.png) | [(Granada-geek-02.png)](https://github.com/Obijuan/myslides/raw/master/2016-09-23-Granada-geek/wiki/granada-geek-02.jpg)
-| [[https://github.com/Obijuan/myslides/raw/master/2016-09-23-Granada-geek/wiki/granada-geek-03.png]] | [[https://github.com/Obijuan/myslides/raw/master/2016-09-23-Granada-geek/wiki/granada-geek-04.jpg]]|
-| [Granada-geek-03.png](https://github.com/Obijuan/myslides/raw/master/2016-09-23-Granada-geek/wiki/granada-geek-03.png) | [Granada-geek-04.jpg](https://github.com/Obijuan/myslides/raw/master/2016-09-23-Granada-geek/wiki/granada-geek-04.jpg)
-| [[https://github.com/Obijuan/myslides/raw/master/2016-09-23-Granada-geek/wiki/granada-geek-05.png]] | [[https://github.com/Obijuan/myslides/raw/master/2016-09-23-Granada-geek/wiki/granada-geek-06.jpg]]
-| [granada-geek-05.png](https://github.com/Obijuan/myslides/raw/master/2016-09-23-Granada-geek/wiki/granada-geek-05.png) | [granada-geek-06.jpg](https://github.com/Obijuan/myslides/raw/master/2016-09-23-Granada-geek/wiki/granada-geek-05.png)
+| ![](https://github.com/Obijuan/myslides/raw/master/2016-09-23-Granada-geek/wiki/granada-geek-03.png) | ![](https://github.com/Obijuan/myslides/raw/master/2016-09-23-Granada-geek/wiki/granada-geek-04.jpg)
+| ![](https://github.com/Obijuan/myslides/raw/master/2016-09-23-Granada-geek/wiki/granada-geek-05.png) | ![](https://github.com/Obijuan/myslides/raw/master/2016-09-23-Granada-geek/wiki/granada-geek-05.png)
 
 ## Más información
 
