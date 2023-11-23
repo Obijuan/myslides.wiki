@@ -2,7 +2,7 @@
 
 # Mis presentaciones
 
-* **2017/Nov/07**: "Grupo de Robótica de la URJC" ([Más información](https://github.com/Obijuan/myslides/tree/master/2017-11-07-semana-ciencia-urjc)) (sin wiki)  
+* **2017/Nov/07**: "Grupo de Robótica de la URJC". Semana de la ciencia en la URJC, Campus de fuenlabrada, Madrid ([Más información](https://github.com/Obijuan/myslides/tree/master/2017-11-07-semana-ciencia-urjc)) (sin wiki)  
 
 * **2017/Oct/29**: "Patrimonio Tecnológico de la Humanidad". Maker Faire Bilbao ([Más información](https://github.com/Obijuan/myslides/tree/master/2017-10-29-MakerFaire-Bilbao)) (sin wiki)  
 
