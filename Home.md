@@ -3,6 +3,11 @@
 # Mis presentaciones
 
 ## 2017
+
+* **2017/Nov/21**: "Electrónica digital divertida con FPGAs Libres". Seminario en Máster de profesorado en la Universidad Rey Juan Carlos (URJC). Campus de fuenlabrada ([Más información](https://github.com/Obijuan/myslides/tree/master/2017-11-21-URJC-innovacion-master-profesorado)) (sin wiki)  
+
+* **2017/Nov/20**: "Electrónica digital divertida con FPGAs Libres". Seminario de grado. ETSI Telecomunicación, Universidad Rey Juan Carlos (URJC). Campus de Fuenlabrada ([Más información](https://github.com/Obijuan/myslides/tree/master/2017-11-20-URJC-fpgas-libres)) (sin wiki)  
+
 * **2017/Nov/17**: "FreeCad: Designing in 3D with Open Source Tools". ICT WORLD, IES Los Cerros. Úbeda, Jaén ([Más información](https://github.com/Obijuan/myslides/tree/master/2017-11-17-Ubeda-ICT-world))  (sin wiki)  
 
 * **2017/Nov/15**: "Electrónica Digital Divertida con FPGAs libres". Universidad Europea de Madrid. Campus de Villaviciosa de Odón (Madrid) ([Más información](https://github.com/Obijuan/myslides/tree/master/2017-11-15-UEM-FPGAs-libres)) (sin wiki)
