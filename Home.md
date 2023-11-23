@@ -3,6 +3,9 @@
 # Mis presentaciones
 
 ## 2017
+* **2017/Nov/17**: "FreeCad: Designing in 3D with Open Source Tools". ICT WORLD, IES Los Cerros. Úbeda, Jaén ([Más información](https://github.com/Obijuan/myslides/tree/master/2017-11-17-Ubeda-ICT-world))  (sin wiki)  
+
+* **2017/Nov/15**: "Electrónica Digital Divertida con FPGAs libres". Universidad Europea de Madrid. Campus de Villaviciosa de Odón (Madrid) ([Más información](https://github.com/Obijuan/myslides/tree/master/2017-11-15-UEM-FPGAs-libres)) (sin wiki)
 
 * **2017/Nov/11**: "Demos con FPGAs Libres". OSHWDEM, Museo Domus, La coruña ([Más información](https://github.com/Obijuan/myslides/tree/master/2017-11-11-OSHWDEM))  
 
