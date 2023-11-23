@@ -1,6 +1,8 @@
 ![](https://github.com/Obijuan/myslides/raw/master/wiki/Tedx-images-1.jpg)
 
 # Mis presentaciones
+* **2017/Sep/09**: "...y llegaron las FPGAs Libres". Jornadas Sarteco, Málaga ([Más información](https://github.com/Obijuan/myslides/wiki/2017_09_22:-UC:-Sarteco-Malaga-FPGAs-Libres) (wiki no completa))
+
 * **2017/Julio/27**: "Electrónica digital para TODOS con FPGAs Libres". Empresa Carto, Madrid ([Más información](https://github.com/Obijuan/myslides/tree/master/2017-07-27-Carto-Electronica-digital-FPGAs-libres)) (sin wiki)
 
 * **2017/Julio/08**: Taller de "Electrónica digital para makers, con FPGAs libres". Makespace Madrid ([Más información](https://github.com/FPGAwars/workshops/wiki/2017_07_08:-Makespace-Madrid))
