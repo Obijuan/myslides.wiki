@@ -2,9 +2,7 @@
 
 # Mis presentaciones
 
-## 2018
-
-TODO
+[Acceso a la nueva página en github, con las charlas](https://obijuan.github.io/charlas_cursos_talleres.html)
 
 ## 2017
 
